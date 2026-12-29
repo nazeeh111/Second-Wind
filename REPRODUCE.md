@@ -13,6 +13,36 @@ python3 -B -m secondwind prioritize .work/simulation.jsonl --objective interacti
 
 The generated reader is `Second Wind.html`. The simulation uses a seeded random walk, a missing marker and a coarse integer scale. It tests a genuine encode and decode but carries no data from a sensor. Use `node tests/interface.cjs` after building the reader to exercise both the offline JavaScript and a local Python child process. Supply Node.js 24 and jsdom 29 on the module path. Tests of PDF intake require Swift with PDFKit on macOS or `pypdf`. `python3 -B -m tests.loopback -v` additionally tests a temporary loopback port if permitted.
 
+## Recheck the combinations of estimates
+
+The [quick check](docs/four.md) uses archived forecasts from [Lago et al.](https://doi.org/10.1016/j.apenergy.2021.116983). Use a writable source checkout. The default demo runs offline. The download flags request only the pinned public inputs and send no notebook information. Keep the raw CSVs and derived proof transcripts under the ignored `.work/` directory.
+
+```sh
+python3 -B -m lab.demo_partners
+node tests/partners.cjs
+python3 -B -m lab.verify_four --download
+python3 -B -m lab.demo_partners --folder .work/partners/data
+```
+
+The first demo is constructed. The second reads 672 earlier and 672 later observations from France. In both, the journal moves from a proven failure to a blend needing four methods. The optimizer can return large exact ratios. The [report](docs/four.md) gives smaller integer recipes, checked separately. The real example's later pass also had three passing individual members.
+
+For a complete rerun of the five-market study, continue in the same checkout. The first command uses the [pinned input list](docs/partners-inputs.json). The later commands are offline. Prepared summaries are compared byte for byte instead of being silently replaced. The full run may take several minutes. Use Node.js 24 for the second implementation. It needs no third-party modules.
+
+```sh
+python3 -B -m lab.partner_study freeze --download
+python3 -B -m lab.partner_study score
+node tests/partners.cjs --study
+python3 -B -m lab.library_study
+python3 -B -m lab.minimal_study
+python3 -B -m lab.library_audit
+python3 -B -m lab.four
+python3 -B -m lab.four_chart
+```
+
+If you already have the five original CSVs, put them in `.work/partners/data` with their original filenames and omit both `--download` flags. An alternative folder can be passed with `--folder PATH` to the Python study and checker commands and as the path after `--study` to Node. The proof transcripts still live under `.work/partners`. Changing the observations, forecasts or reference after freezing a decision invalidates the comparison.
+
+The independent verifiers check 1,533 pairs, 1,820 full or partial libraries, 352 arrivals after failure, 42 transitions requiring more than two methods across two orderings and all 130 complete blocks. Reversing the method order reuses the same data. Review the [pair protocol](docs/partners-plan.md), [library protocol](docs/library-plan.md), [post hoc minimum tests](docs/minimal-plan.md) and [limitations](docs/four.md).
+
 ## Recheck a real observation
 
 These commands fetch nine original public NStED observation tables and a pinned public observing schedule. No local observations, query terms or project names are sent. The retrieval procedure checks each file against the saved digest before preparing local inputs. If you already have copies, use `python3 -B -m lab.observations --folder PATH` with the original table names and `outputs_20261228.csv`. Generated inputs are kept in the ignored `.work/observations/` directory.

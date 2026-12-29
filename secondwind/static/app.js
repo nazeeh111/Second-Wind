@@ -13,6 +13,7 @@
     dialog = el("dialog");
   const icons = {
     book: "M5 3h14a1 1 0 0 1 1 1v16H6a3 3 0 0 1-3-3V5a2 2 0 0 1 2-2Zm-2 14a3 3 0 0 1 3-3h14M8 3v11",
+    weights: "M3 6h17M3 12h17M3 18h17M7 4v4m9 2v4M9 16v4",
     lab: "M9 3h6M10 3v6l-6 10a1.4 1.4 0 0 0 1.3 2h13.4a1.4 1.4 0 0 0 1.3-2L14 9V3M7.5 14H16",
     library: "M4 4v16M8 5v15M12 4v16M16 4l4 15",
     history: "M3 11a9 9 0 1 1 3 8M3 4v7h7M12 7v6l4 2",
@@ -308,7 +309,7 @@
     <option value="private" ${state.space === "private" ? "selected" : ""}>My research</option>
     <option value="examples" ${state.space === "examples" ? "selected" : ""}>Examples</option></select>`
     }
-    <nav aria-label="Research tools">${navButton("notebook", "Notebook", "book")}${navButton("pairs", "Combinations", "source")}${navButton("priority", "Trial priorities", "file")}${navButton("lab", "Retry lab", "lab")}
+    <nav aria-label="Research tools">${navButton("notebook", "Notebook", "book")}${navButton("pairs", "Combinations", "source")}${navButton("partners", "Estimates", "weights")}${navButton("priority", "Trial priorities", "file")}${navButton("lab", "Retry lab", "lab")}
     ${navButton("evidence", "Evidence", "library")}${navButton("activity", "Activity", "history")}</nav>
     ${pin ? `<div class="group">Projects</div><nav aria-label="Projects">${pin}</nav>` : ""}
     ${group.length > 8 ? button("nav", "All projects", "notebook", "nav") : ""}`;
@@ -342,6 +343,7 @@
     const pages = {
       case: casePage,
       lab: labPage,
+      partners: partnerPage,
       pairs: pairView,
       priority: queuePage,
       sky: skyPage,
@@ -563,7 +565,7 @@
       ) +
       (state.latest.health.inbox
         ? `<section class="panel inset"><h2>Watched folder</h2><p class="wrap">${esc(state.latest.health.inbox)}</p>
-      <p class="micro">Drop a .wind.md project, text PDF, lab CSV, plain note, JSON, JSONL, RIS, RSS or Atom file here. Imported files stay on disk. ${state.latest.health.feeds.length ? "Also reading " + esc(state.latest.health.feeds.join(", ")) + "." : "No remote feeds are enabled."}</p>${state.latest.health.timings ? `<p class="micro">Schedule · ${esc(state.latest.health.timings.date)} · ${state.latest.health.timings.matched} matched · ${state.latest.health.timings.flagged.length} flagged · ${state.latest.health.timings.absent.length} absent</p>` : ""}</section>`
+      <p class="micro">Drop a .partners.csv table, .wind.md project, text PDF, lab CSV, plain note, JSON, JSONL, RIS, RSS or Atom file here. Imported files stay on disk. ${state.latest.health.feeds.length ? "Also reading " + esc(state.latest.health.feeds.join(", ")) + "." : "No remote feeds are enabled."}</p>${state.latest.health.timings ? `<p class="micro">Schedule · ${esc(state.latest.health.timings.date)} · ${state.latest.health.timings.matched} matched · ${state.latest.health.timings.flagged.length} flagged · ${state.latest.health.timings.absent.length} absent</p>` : ""}</section>`
         : "") +
       (changes.length
         ? `<section class="panel inset"><h2>Decision changes</h2>${changes.join("")}</section>`
@@ -1358,7 +1360,8 @@
   });
   function transitNotes(fit) {
     if (!fit) return "";
-    if (fit.tail === null) return "A comparison requires at least three readings across two separate orbits.";
+    if (fit.tail === null)
+      return "A comparison requires at least three readings across two separate orbits.";
     return `<strong>${percentSky(fit.tail)}</strong> of adequately sampled timings show a signal this strong or stronger. The review cutoff is 5%.`;
   }
   function transitStory(r) {
@@ -1610,7 +1613,10 @@
         p?.trials?.find((t) => t.verdict === { passed: "pass", failed: "fail" }[r.status]) ||
         p?.trials?.at(-1);
     const packet =
-      i.id === "packet" && state.space === "examples" && r.status === "passed" && state.lab?.examples?.rescue;
+      i.id === "packet" &&
+      state.space === "examples" &&
+      r.status === "passed" &&
+      state.lab?.examples?.rescue;
     const measured = packet?.trial;
     const sub = packet
       ? `Both methods exceeded the limit alone. Combined, they preserved all ${packet.words.length} readings.`
@@ -1727,6 +1733,239 @@
     <p class="micro">The last column averages the chosen size minus the best size across all stranded packets. Trying everything sets the ceiling.</p>
     ${z ? `<div class="divider"><h3>What the failures suggested next</h3><p>On a different year of data, ${z.n} packets with missing readings defeated the full original search. Separating missing positions and restoring exact scales opened a fit for ${z.possible} under at least one change. ${z.joint_only} required both.</p></div>` : ""}
     <div class="divider">${source("https://doi.org/10.24432/C5RK5G", "Source measurements · Song Chen, UCI")}</div></section>`;
+  }
+  let partnerStudy = 0,
+    partnerStage = 1,
+    ownEstimates = null;
+  const exampleEstimates =
+    "id,group,observed,budget,Optical,Thermal\nA1,Cold,10,0.6,11,10\nA2,Warm,10,0.6,10,11";
+  const exampleCheck =
+    "id,group,observed,budget,Optical,Thermal\nB1,Cold,12,0.6,13,12\nB2,Warm,12,0.6,12,13";
+  const proportion = (v) => (v * 100).toLocaleString("en-US", { maximumFractionDigits: 3 }) + "%";
+  const shortValue = (n) =>
+    n === 0
+      ? "0"
+      : Math.abs(n) < 0.0001 || Math.abs(n) >= 1000000
+        ? n.toExponential(3)
+        : n.toLocaleString("en-US", { maximumFractionDigits: 6 });
+  const period = (days) =>
+    days
+      .map((v) =>
+        new Date(v + "T00:00:00Z").toLocaleDateString("en-GB", {
+          day: "numeric",
+          month: "short",
+          year: "numeric",
+          timeZone: "UTC",
+        }),
+      )
+      .join(" – ");
+
+  function differenceChart(c, stage) {
+    const future = stage === 2,
+      s = future ? c.later : c.original;
+    const rows = future
+      ? []
+      : c.methods.slice(0, stage === 0 ? -1 : undefined).map((m, i) => [m, c.singles[i]]);
+    if (stage) rows.push(["Four together", s.measured]);
+    if (future) rows.push(["All eight", s.eight]);
+    const largest = Math.max(...rows.flatMap(([, v]) => v.map((x, i) => Math.abs(x - s.target[i]))));
+    const graph = ([label, values]) => {
+      const cell = (x, i) => {
+        const gap = x - s.target[i],
+          amount = (50 * Math.abs(gap)) / (largest || 1);
+        const side = gap > 0 ? "over" : "under";
+        const val = (gap > 0 ? "+" : "") + gap.toFixed(4);
+        return `<div class="errBar ${side}"><div class="errTrack" aria-hidden="true"><b style="width:${amount}%"></b></div><span title="Mean error ${x.toFixed(8)}">${val}</span></div>`;
+      };
+      return `<div class="gapRow ${label === "Four together" ? "heroMix" : ""}"><span>${esc(label)}</span>${values.map(cell).join("")}</div>`;
+    };
+    return `<figure class="gapPlot"><figcaption><h2>Mean absolute error against the limit</h2><p class="micro">${period(future ? c.following : c.days)} · 672 hours</p></figcaption>
+      <div class="gapRow gapHead"><span>Method</span><span>First 12 hours</span><span>Last 12 hours</span></div>
+      ${rows.map(graph).join("")}
+      <div class="gapRow gapBase"><span>Limit</span><span>${s.target[0].toFixed(4)}</span><span>${s.target[1].toFixed(4)}</span></div>
+      <p class="micro">Bars start at zero. A minus sign means lower error than the reference. Positive values miss the limit. Both halves must pass.</p>
+      </figure>`;
+  }
+  function studyStory(c) {
+    const stage = partnerStage,
+      incoming = c.methods.at(-1),
+      sum = c.weights.reduce((a, b) => a + b, 0);
+    const mix = c.weights
+      .map((weight, i) =>
+        weight
+          ? `<div class="shareRow"><span>${esc(c.methods[i])}</span><div><b style="width:${(100 * weight) / sum}%"></b></div><span>${weight} / ${sum}</span></div>`
+          : "",
+      )
+      .join("");
+    const headline =
+      stage === 0
+        ? "No mixture can pass"
+        : stage === 1
+          ? "Four methods needed"
+          : c.later.passed
+            ? "Both halves passed"
+            : "The recipe missed";
+    const text =
+      stage === 0
+        ? `Even the best fixed combination of the first ${c.methods.length - 1} methods must exceed at least one limit by about ${shortValue(c.prior_gap)} or more. The test applies to the recorded hours.`
+        : stage === 1
+          ? `${esc(incoming)} misses at least one limit on its own. With that method available, this recipe works. Every smaller combination fails.`
+          : `We kept the recipe fixed and moved forward 28 days. The average of all eight forecasts ${c.later.eight_passed ? "passed both limits." : "missed at least one limit."}`;
+    const proofRows = c.triples
+      .map(
+        (t) =>
+          `<tr><td>${t.methods.map((i) => esc(c.methods[i])).join(" + ")}</td><td>+${shortValue(t.lower_bound)}</td></tr>`,
+      )
+      .join("");
+    return `<div class="segments stages" aria-label="Observation period">${["Before arrival", "Add " + incoming, "Next 28 days"].map((v, i) => showOption("partnerStage", String(i), v, stage === i)).join("")}</div>
+       <div class="columns partnerColumns">
+         <section class="panel inset primary">${differenceChart(c, stage)}</section>
+         <section class="panel inset side"><p class="micro">Step ${stage + 1} of 3</p>
+           <h2 class="mixResult">${headline}</h2><p>${text}</p>
+           ${stage ? `<div class="divider"><h3>Parts in the fixed mixture</h3>${mix}</div>` : ""}
+           ${stage === 1 ? `<p class="micro copy">The earlier failure requires at least about ${proportion(c.at_least)} from the new method. This recipe uses ${proportion(c.weights.at(-1) / sum)}.</p>` : ""}
+           <div class="actions copy">${button("partnerStage", stage === 2 ? "Return to the failure" : "Continue " + icon("arrow"), String((stage + 1) % 3), "compact")}</div>
+         </section>
+       </div>
+       <section class="panel inset">
+       <h2>Why four is the minimum</h2>
+       <p class="copy">Each method estimates the same hourly price. We set the error limit to the published LEAR ensemble’s mean absolute error in each half of the day. One set of nonnegative weights must sum to one and work for every hour.</p>
+       <details class="boundsTable"><summary>Inspect the ${c.triples.length} excluded triples</summary>
+       <p class="copy">Each number is a proven lower bound on the extra error in the worse half, rounded for display. Each bound covers all possible weights, including zero. That covers all pairs and single methods too.</p>
+       <div class="tablewrap"><table><thead><tr><th>Available methods</th><th>Excess of at least</th></tr></thead><tbody>${proofRows}</tbody></table></div>
+       <p class="micro">The proof assigns signs to the recorded errors. A signed sum can never exceed the sum of their absolute values. If each method already exceeds the allowance with the same signed test, every weighted average must exceed it too.</p></details>
+       <details><summary>What the experiment establishes</summary>
+       <p class="copy">These are the three cases that needed four methods in one replay of five electricity markets. Arrival follows file order. Only one recipe passed its next 28 days. This is a retrospective check on a specified collection of methods.</p>
+       <p>In a separate comparison, two failed forecasts passed together in 12 of 65 later blocks while both still failed alone. Equal pairs selected for low error did this in 9. Averaging all eight forecasts passed 58 blocks overall. Use the full average as a serious alternative.</p>
+       <p class="micro">Run <code>python3 -m lab.verify_four --download</code> from the source directory to check the original decimal data. ${source("https://doi.org/10.1016/j.apenergy.2021.116983", "Forecast benchmark · Lago et al.")}</p>
+       </details></section>`;
+  }
+  function estimatesForm() {
+    form(
+      "Test estimates on the same rows",
+      "estimatesForm",
+      `<p>Use a single unit throughout. Put a reference estimate or a nonnegative error budget in the fourth column. Each group must meet its own average error limit.</p>
+       ${field("label", "Study name", "Bench calibration", true, ownEstimates?.label || "Calibration")}
+       <label>Earlier estimates · CSV<input type="file" accept=".csv" name="earlierFile"></label>
+       ${field("earlier", "Or paste the earlier table", exampleEstimates, false, ownEstimates?.text || "", "area")}
+       <label>Later test · optional CSV<input type="file" accept=".csv" name="laterFile"></label>
+       ${field("later", "Or paste a later table with different row IDs", "Use the same group labels", false, ownEstimates?.later || "", "area")}
+       <p class="micro">Use a file or paste each table. Keep all columns complete. Use up to six decimal places and plain labels without commas. Row IDs must be unique. Confirm that later observations are independent.</p>
+       <div class="actions copy">${button("fillEstimates", "Load a worked example", "", "compact")}</div>`,
+      "Find combinations",
+    );
+  }
+  async function runEstimates(data) {
+    const value = async (key) => {
+      const file = data.get(key + "File"),
+        pasted = String(data.get(key) || "").trim();
+      if (!file?.size) return pasted;
+      if (pasted) throw Error("Choose a file or paste the table, one per section.");
+      if (file.size > 8000000) throw Error("Use files of at most 8 MB.");
+      return file.text();
+    };
+    const label = String(data.get("label")).trim();
+    if (!/^[A-Za-z0-9][A-Za-z0-9 ._+-]{0,69}$/.test(label))
+      throw Error("Use a short study name beginning with a letter or number.");
+    const text = await value("earlier"),
+      later = await value("later");
+    const P = window.SecondWindPartners;
+    const panel = P.table(text);
+    if (panel.ids.size * panel.methods.length * (panel.methods.length - 1) > 2000000)
+      throw Error(
+        "Use fewer methods for the interactive check. The partners command handles larger tables.",
+      );
+    const result = P.search(panel);
+    const next = later ? P.table(later) : null;
+    const test = next && result.best ? P.evaluate(result, next) : null;
+    if (next && !result.best && offline)
+      throw Error("No qualifying pair. Remove the later table to inspect the earlier failures.");
+    let full = null;
+    if (!offline) {
+      full = await api("partners", { text });
+      if (next && full.status === "feasible") full = await api("partners", { text, later });
+    }
+    ownEstimates = { label, text, later, result, test, full };
+    dialog.close();
+    navigate("partners");
+  }
+  function userStory(own) {
+    const { label, result, test, full } = own,
+      { panel, best, pairs, singles } = result;
+    const P = window.SecondWindPartners,
+      pairName = (p) => esc(panel.methods[p.a]) + " + " + esc(panel.methods[p.b]);
+    const interval = (p) =>
+      p.ok
+        ? proportion(P.number(p.lo)) + " – " + proportion(P.number(p.hi))
+        : p.blockers.map(esc).join(" / ");
+    const selected = best ? pairName(best) : "No qualifying pair";
+    const scoreline = (n) =>
+      `<td class="${n.ok ? "good" : "bad"}">${shortValue(n.mean)} · ${n.ok ? "pass" : "miss"}</td>`;
+    const comparison = (rows) =>
+      `<div class="tablewrap"><table><thead><tr><th>Group</th><th>Limit</th><th>${esc(panel.methods[best.a])}</th><th>${esc(panel.methods[best.b])}</th><th>Pair</th></tr></thead><tbody>${rows.map((cells) => `<tr><td>${esc(cells[0].name)}</td><td>${shortValue(cells[0].limit)}</td>${cells.map(scoreline).join("")}</tr>`).join("")}</tbody></table></div>`;
+    return `<div class="spread partnerSummary"><h2>${esc(label)} · ${panel.ids.size} earlier rows</h2>${button("clearEstimates", "Clear my tables", "", "compact")}</div>
+      <section class="panel inset">
+      <h2>${selected}</h2>
+      ${
+        best
+          ? `<p class="copy">The first method may contribute ${interval(best)}. This is the widest passing range among pairs where both methods failed. We fixed its share at <strong>${P.show(best.w)}</strong> (${proportion(P.number(best.w))}) before checking any later rows.</p>
+      ${comparison(panel.groups.map((g) => [P.score(g, best.a), P.score(g, best.b), P.score(g, best.a, best.b, best.w)]))}
+      ${test ? `<div class="divider"><h3>${test.recovered ? "Both needed on later rows" : test.pass[2] ? "Pair passed, a member also passed" : "Pair missed on later rows"}</h3>${comparison(test.scores)}</div>` : ""}`
+          : `<p class="copy">No two rejected methods passed every group together. Methods that already pass are excluded from the pair search.</p>`
+      }
+      <details><summary>See all ${singles.length} methods and ${pairs.length} eligible pairs</summary>
+      ${singles
+        .map(
+          (s) =>
+            `<p class="copy"><strong>${esc(s.method)}</strong> · ${
+              s.ok
+                ? "Passed"
+                : "Missed " +
+                  s.scores
+                    .filter((c) => !c.ok)
+                    .map((c) => esc(c.name))
+                    .join(", ")
+            }</p>`,
+        )
+        .join("")}
+      ${pairs.map((p) => `<div class="pairline"><span>${pairName(p)}</span><span>${p.ok ? "First share" : "Blocked by"} · ${interval(p)}</span></div>`).join("")}
+      </details></section>
+      <section class="panel inset">
+      <h2>Minimum across all methods</h2>
+      ${
+        !full
+          ? `<p class="copy">This offline reader checks pairs. To test the complete library and remember future arrivals, open the local notebook and import <code>${esc(label)}.partners.csv</code>.</p>`
+          : full.status === "feasible"
+            ? `<p class="copy">The earlier rows need at least ${full.minimum} method${full.minimum === 1 ? "" : "s"}. The first solution of that size can differ from the widest pair above.</p>
+      <div class="wrap copy">${full.mixture.map((m) => `<p><strong>${esc(m.method)}</strong> × ${esc(m.weight)}</p>`).join("")}</div>
+      ${full.later ? `<p class="copy">The minimum recipe ${full.later.pass ? "passed" : "missed"} on ${full.later.observations} later rows. Each member was also checked on its own. ${full.later.passing_members.length} passed individually.</p>` : ""}`
+            : `<p class="copy">${full.status === "blocked" ? "Every fixed mixture must miss at least one group by about " + shortValue(full.excess) + " or more on these rows." : "The search stopped at its limit. The result is undecided."}</p>`
+      }
+      ${
+        canWrite() && state.space === "private" && full && full.status !== "undecided"
+          ? `<div class="actions divider">${button("archiveEstimates", "Record earlier test", "", "main")}</div><p class="micro copy">Saves the minimum or rejection with its proof. The original table stays in your file. Append methods in ${esc(label)}.partners.csv and import again to recheck it.</p>`
+          : ""
+      }
+      </section>`;
+  }
+  function partnerPage() {
+    const cases = state.lab?.four || [];
+    return (
+      top(
+        "Combining estimates",
+        ownEstimates
+          ? "A fixed blend must meet every group’s mean absolute error limit."
+          : "Can several methods that missed a target still meet it together?",
+        button("estimates", ownEstimates ? "Edit my tables" : "Use my estimates", "", "main"),
+      ) +
+      (ownEstimates
+        ? userStory(ownEstimates)
+        : cases.length
+          ? `<div class="spread caseChoice"><label>Archived test <select id="partnerCase" aria-label="Archived test">${cases.map((c, i) => `<option value="${i}" ${partnerStudy === i ? "selected" : ""}>${c.market === "FR" ? "France" : "PJM"} · ${period(c.days)}</option>`).join("")}</select></label>
+        <span class="micro">Retrospective · archived forecasts</span></div>` +
+            studyStory(cases[partnerStudy])
+          : empty("No saved study", "Test your own estimates here."))
+    );
   }
   function labPage() {
     if (!state.lab) return empty("No lab data", "Run the evaluation to build the examples.");
@@ -1990,7 +2229,9 @@
       label = "Record a test";
       submit = "Save test";
       const plan = target.plans[0];
-      const end = i.accept?.length ? i.accept : plan.proof.filter((x) => x.owner === i.id).map((x) => x.need);
+      const end = i.accept?.length
+        ? i.accept
+        : plan.proof.filter((x) => x.owner === i.id).map((x) => x.need);
       fields +=
         select(
           "using",
@@ -2277,7 +2518,9 @@
         : null;
     const matches = [],
       extra = [];
-    for (const { record: e } of state.book.history.filter((h) => h.record.type === "evidence" && h.active)) {
+    for (const { record: e } of state.book.history.filter(
+      (h) => h.record.type === "evidence" && h.active,
+    )) {
       const b = features(e.title + " " + e.text, "remedy");
       let lex = 0,
         role = 0,
@@ -2431,6 +2674,8 @@
   async function submit(f) {
     const data = new FormData(f);
     switch (f.id) {
+      case "estimatesForm":
+        return runEstimates(data);
       case "priorityForm": {
         const file = data.get("file");
         if (!file?.size || file.size > 8000000) throw Error("Use a packet file up to 8 MB.");
@@ -2511,6 +2756,27 @@
       navigate(a === "case" ? "case" : id, a === "case" ? id : null);
       return;
     }
+    if (a === "estimates") return estimatesForm();
+    if (a === "partnerStage") {
+      partnerStage = Number(id);
+      render();
+      el("view").querySelector(".stages [aria-pressed=true]")?.focus({ preventScroll: true });
+      return;
+    }
+    if (a === "fillEstimates") {
+      const f = el("estimatesForm").elements;
+      f.earlierFile.value = f.laterFile.value = "";
+      f.earlier.value = exampleEstimates;
+      f.later.value = exampleCheck;
+      f.label.value = "Example estimates";
+      return;
+    }
+    if (a === "clearEstimates") {
+      ownEstimates = null;
+      return navigate("partners");
+    }
+    if (a === "archiveEstimates" && ownEstimates && canWrite() && state.space === "private")
+      return commit("import", { file: ownEstimates.label + ".partners.csv", text: ownEstimates.text });
     if (a === "passages") return unfinished();
     if (a === "fromPassage")
       return fromPassage(
@@ -2841,6 +3107,13 @@
   });
   document.addEventListener("change", (ev) => {
     const f = ev.target;
+    if (f.id === "partnerCase") {
+      partnerStudy = Number(f.value);
+      partnerStage = 1;
+      render();
+      el("partnerCase")?.focus({ preventScroll: true });
+      return;
+    }
     if (f.id === "yearFit") {
       yearFit = f.value;
       shown = 10;
@@ -2860,6 +3133,7 @@
     if (f.id === "space")
       guarded(async () => {
         ownQueue = null;
+        ownEstimates = null;
         state.space = f.value;
         state.latest = null;
         state.through = null;

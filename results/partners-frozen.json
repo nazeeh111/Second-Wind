@@ -1,0 +1,2215 @@
+{
+  "methods": [
+    "DNN 1",
+    "DNN 2",
+    "DNN 3",
+    "DNN 4",
+    "LEAR 56",
+    "LEAR 84",
+    "LEAR 1092",
+    "LEAR 1456"
+  ],
+  "files": {
+    "BE": "112c5e17774151784bb4aa5f031e3633c9d3595b18baae7945fb64878970c28d",
+    "DE": "1577f8ae0851fb536e654b69608c94840a9813aa5776d04691dd5ec1a2a3ea13",
+    "FR": "671d65842180fd7fc0f603eca6281f4ddc581983cbfb4991e97e291d5d88ab08",
+    "NP": "683fd04acca5b0593eaf5afeb06b6d9bfae1f9efb8d4ac7555c1182382674849",
+    "PJM": "35c4ce9426dfd43857c8067e86f746c22ad3ab3e45b88a691fbf4cb49b13e998"
+  },
+  "decisions": [
+    {
+      "market": "BE",
+      "run": "rolling",
+      "start": 280,
+      "split": 364,
+      "stop": 392,
+      "single": 2,
+      "failed": [
+        0,
+        1,
+        4,
+        5,
+        6
+      ],
+      "pairs": 10,
+      "ruled_out": 2,
+      "feasible": 6,
+      "learned": 39,
+      "pick": [
+        1,
+        6,
+        "195602306820650900/364342371822346147"
+      ],
+      "equal": [
+        1,
+        6,
+        "1/2"
+      ],
+      "proof_sha256": "f513a358d0c1db54e860360287172130d96ba0ac9c88f4725231020ae09672e3"
+    },
+    {
+      "market": "BE",
+      "run": "rolling",
+      "start": 308,
+      "split": 392,
+      "stop": 420,
+      "single": 1,
+      "failed": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 15,
+      "ruled_out": 6,
+      "feasible": 4,
+      "learned": 39,
+      "pick": [
+        0,
+        5,
+        "44309458602188185/68046401965828432"
+      ],
+      "equal": [
+        0,
+        5,
+        "1/2"
+      ],
+      "proof_sha256": "9ba75b0fb8517d955a8c502ae36d777c501f27c8b390753e223e6eecfb0e2491"
+    },
+    {
+      "market": "BE",
+      "run": "rolling",
+      "start": 336,
+      "split": 420,
+      "stop": 448,
+      "single": 1,
+      "failed": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 15,
+      "ruled_out": 4,
+      "feasible": 10,
+      "learned": 54,
+      "pick": [
+        0,
+        5,
+        "245233590669249205/501799522153932808"
+      ],
+      "equal": [
+        0,
+        5,
+        "1/2"
+      ],
+      "proof_sha256": "a8786e19a4cc8bda51eed256f1ad741af8caf6b8d82ee89270f5e5e37f195989"
+    },
+    {
+      "market": "BE",
+      "run": "rolling",
+      "start": 364,
+      "split": 448,
+      "stop": 476,
+      "single": 3,
+      "failed": [
+        0,
+        2,
+        6,
+        7
+      ],
+      "pairs": 6,
+      "ruled_out": 5,
+      "feasible": 0,
+      "learned": 5,
+      "pick": null,
+      "equal": null,
+      "proof_sha256": "a60123a8100b804fb9890999e27055801e17fd114551083df2a7c2775186dcab"
+    },
+    {
+      "market": "BE",
+      "run": "rolling",
+      "start": 392,
+      "split": 476,
+      "stop": 504,
+      "single": 3,
+      "failed": [
+        0,
+        1,
+        2,
+        6,
+        7
+      ],
+      "pairs": 10,
+      "ruled_out": 5,
+      "feasible": 4,
+      "learned": 19,
+      "pick": [
+        0,
+        1,
+        "59652969407864779/136666353391922328"
+      ],
+      "equal": [
+        0,
+        1,
+        "1/2"
+      ],
+      "proof_sha256": "1c7a4a12082dfd19b689d139893b5b376746e54388eb4faf26105cb174e1542c"
+    },
+    {
+      "market": "BE",
+      "run": "rolling",
+      "start": 420,
+      "split": 504,
+      "stop": 532,
+      "single": 3,
+      "failed": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 21,
+      "ruled_out": 6,
+      "feasible": 11,
+      "learned": 78,
+      "pick": [
+        0,
+        1,
+        "1181787850913236045/2201738770874190552"
+      ],
+      "equal": [
+        0,
+        1,
+        "1/2"
+      ],
+      "proof_sha256": "b81c313631b8a9696ac0ef190f80638a641aeed0048c7e115bca94811854d27a"
+    },
+    {
+      "market": "BE",
+      "run": "rolling",
+      "start": 448,
+      "split": 532,
+      "stop": 560,
+      "single": 3,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 8,
+      "feasible": 6,
+      "learned": 73,
+      "pick": [
+        0,
+        3,
+        "904445200834458869/1752745428638520948"
+      ],
+      "equal": [
+        0,
+        3,
+        "1/2"
+      ],
+      "proof_sha256": "217ea164e3e902520044c2c2a3108487d248491f2b6803c8fb4583e08d37d04e"
+    },
+    {
+      "market": "BE",
+      "run": "rolling",
+      "start": 476,
+      "split": 560,
+      "stop": 588,
+      "single": 0,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 15,
+      "feasible": 0,
+      "learned": 26,
+      "pick": null,
+      "equal": null,
+      "proof_sha256": "ed18147def85e0eb0e8e7b16f5c08433a68144746d9e3d41808c50705b5fb693"
+    },
+    {
+      "market": "BE",
+      "run": "rolling",
+      "start": 504,
+      "split": 588,
+      "stop": 616,
+      "single": 3,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 10,
+      "feasible": 1,
+      "learned": 47,
+      "pick": [
+        3,
+        5,
+        "4748464528903825/7482312617558628"
+      ],
+      "equal": null,
+      "proof_sha256": "c1c9336e3707c7e5fe7a8a01b029c325a42a24df43d6e2cd4d74a418885c7ffd"
+    },
+    {
+      "market": "BE",
+      "run": "rolling",
+      "start": 532,
+      "split": 616,
+      "stop": 644,
+      "single": 3,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 10,
+      "feasible": 1,
+      "learned": 40,
+      "pick": [
+        5,
+        7,
+        "27033437210087/66064839411328"
+      ],
+      "equal": null,
+      "proof_sha256": "efb8b0a27319d51a1e97ec590f72fbe92c82f8dd345bd48c21a06999ea0c87b8"
+    },
+    {
+      "market": "BE",
+      "run": "rolling",
+      "start": 560,
+      "split": 644,
+      "stop": 672,
+      "single": 7,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 9,
+      "feasible": 5,
+      "learned": 62,
+      "pick": [
+        5,
+        7,
+        "15312643227362/40328451634723"
+      ],
+      "equal": [
+        3,
+        7,
+        "1/2"
+      ],
+      "proof_sha256": "01e0f4516264293a149b2406b385b329b9a8998432f605009bdfb9117fe6f80a"
+    },
+    {
+      "market": "BE",
+      "run": "rolling",
+      "start": 588,
+      "split": 672,
+      "stop": 700,
+      "single": 3,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 4,
+      "feasible": 16,
+      "learned": 88,
+      "pick": [
+        3,
+        7,
+        "179798490934700/318094068868863"
+      ],
+      "equal": [
+        3,
+        7,
+        "1/2"
+      ],
+      "proof_sha256": "8a9fe68b7fa65d7203f0ee8bfb22738f1eb154d2e890884ca227ea9f565d5cd0"
+    },
+    {
+      "market": "BE",
+      "run": "rolling",
+      "start": 616,
+      "split": 700,
+      "stop": 728,
+      "single": 3,
+      "failed": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 21,
+      "ruled_out": 5,
+      "feasible": 12,
+      "learned": 66,
+      "pick": [
+        0,
+        7,
+        "1694293968617614425/3154248785357400464"
+      ],
+      "equal": [
+        0,
+        7,
+        "1/2"
+      ],
+      "proof_sha256": "1e71a11a414db88a2b6b858585b23d30e45cb462a2ff13de135c14c013e43bca"
+    },
+    {
+      "market": "BE",
+      "run": "annual",
+      "start": 0,
+      "split": 364,
+      "stop": 728,
+      "single": 2,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 2,
+      "feasible": 20,
+      "learned": 134,
+      "pick": [
+        2,
+        3,
+        "1076925084467651039/1976093843728237458"
+      ],
+      "equal": [
+        3,
+        7,
+        "1/2"
+      ],
+      "proof_sha256": "944e098089d314ceda6cd1c904b48ccb05d2e4e170ac76f03f4ae201e1e37204"
+    },
+    {
+      "market": "DE",
+      "run": "rolling",
+      "start": 280,
+      "split": 364,
+      "stop": 392,
+      "single": 2,
+      "failed": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 21,
+      "ruled_out": 1,
+      "feasible": 19,
+      "learned": 86,
+      "pick": [
+        0,
+        7,
+        "31196115743636425/60173574674170208"
+      ],
+      "equal": [
+        1,
+        6,
+        "1/2"
+      ],
+      "proof_sha256": "bd95df76160d46a26be75cb024fd809f88bf3779c72ccd2db2cddb507c592786"
+    },
+    {
+      "market": "DE",
+      "run": "rolling",
+      "start": 308,
+      "split": 392,
+      "stop": 420,
+      "single": 7,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 4,
+      "feasible": 16,
+      "learned": 83,
+      "pick": [
+        2,
+        7,
+        "100336389840219510/213418775175984163"
+      ],
+      "equal": [
+        2,
+        6,
+        "1/2"
+      ],
+      "proof_sha256": "87e96df913a407a8d0b9e3dd88206bc4f35ccb147505afc381d8e89f5c44ccb9"
+    },
+    {
+      "market": "DE",
+      "run": "rolling",
+      "start": 336,
+      "split": 420,
+      "stop": 448,
+      "single": 2,
+      "failed": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "pairs": 15,
+      "ruled_out": 4,
+      "feasible": 7,
+      "learned": 51,
+      "pick": [
+        3,
+        7,
+        "353526939733365/870555134260799"
+      ],
+      "equal": [
+        3,
+        7,
+        "1/2"
+      ],
+      "proof_sha256": "aca139b6c7211a9a011ab4a7a6c546e1ab3a8ea772d40006af48666009800e37"
+    },
+    {
+      "market": "DE",
+      "run": "rolling",
+      "start": 364,
+      "split": 448,
+      "stop": 476,
+      "single": 7,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 2,
+      "feasible": 17,
+      "learned": 101,
+      "pick": [
+        2,
+        7,
+        "730339446218110700/1621474555376955433"
+      ],
+      "equal": [
+        2,
+        7,
+        "1/2"
+      ],
+      "proof_sha256": "4c818bf961ae2521724c66d21b7ddfd00fae11c58f416cff32098000d66e5f95"
+    },
+    {
+      "market": "DE",
+      "run": "rolling",
+      "start": 392,
+      "split": 476,
+      "stop": 504,
+      "single": 0,
+      "failed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 21,
+      "ruled_out": 3,
+      "feasible": 12,
+      "learned": 97,
+      "pick": [
+        2,
+        6,
+        "1785716021295140/3390348709073433"
+      ],
+      "equal": [
+        3,
+        5,
+        "1/2"
+      ],
+      "proof_sha256": "ccad7e4bb46fd7ebb2b2c209e6f939fbb34a8edc6ddfc2100c669e4b215e124c"
+    },
+    {
+      "market": "DE",
+      "run": "rolling",
+      "start": 420,
+      "split": 504,
+      "stop": 532,
+      "single": 3,
+      "failed": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 21,
+      "ruled_out": 3,
+      "feasible": 12,
+      "learned": 91,
+      "pick": [
+        1,
+        6,
+        "601590850138825625/1232842989650336328"
+      ],
+      "equal": [
+        1,
+        6,
+        "1/2"
+      ],
+      "proof_sha256": "b94bb2512947c717361de68e72cf3d7ac2512e1e49bc8ff2facff30b31a76a53"
+    },
+    {
+      "market": "DE",
+      "run": "rolling",
+      "start": 448,
+      "split": 532,
+      "stop": 560,
+      "single": 3,
+      "failed": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 21,
+      "ruled_out": 2,
+      "feasible": 8,
+      "learned": 77,
+      "pick": [
+        1,
+        6,
+        "6823795528182025/14034607253247552"
+      ],
+      "equal": [
+        1,
+        7,
+        "1/2"
+      ],
+      "proof_sha256": "b4ec0e310895ae8d7fdb3d0034ab31c7d7a20b24fc57fb894f6a2104f3d46f4f"
+    },
+    {
+      "market": "DE",
+      "run": "rolling",
+      "start": 476,
+      "split": 560,
+      "stop": 588,
+      "single": 3,
+      "failed": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 21,
+      "ruled_out": 7,
+      "feasible": 3,
+      "learned": 52,
+      "pick": [
+        1,
+        7,
+        "19907165189524675/37785637579519652"
+      ],
+      "equal": [
+        1,
+        7,
+        "1/2"
+      ],
+      "proof_sha256": "fcc0dfd413199d3bcbcd00bf43b38b558f0b12d87782bbf77153970871d53c0e"
+    },
+    {
+      "market": "DE",
+      "run": "rolling",
+      "start": 504,
+      "split": 588,
+      "stop": 616,
+      "single": 3,
+      "failed": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 21,
+      "ruled_out": 4,
+      "feasible": 13,
+      "learned": 78,
+      "pick": [
+        0,
+        5,
+        "98407322838940180/150751616736048987"
+      ],
+      "equal": [
+        2,
+        5,
+        "1/2"
+      ],
+      "proof_sha256": "095da547e08068765518a5c27707b9cb7a846f017be5dd14eb774fe7cd396fec"
+    },
+    {
+      "market": "DE",
+      "run": "rolling",
+      "start": 532,
+      "split": 616,
+      "stop": 644,
+      "single": 3,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 5,
+      "feasible": 13,
+      "learned": 115,
+      "pick": [
+        3,
+        5,
+        "109717909766187175/165754726696660704"
+      ],
+      "equal": [
+        3,
+        5,
+        "1/2"
+      ],
+      "proof_sha256": "004ab302f9f111b00486afaf627ae9dd3359fdeb388eb4ea439725207cbf1fe3"
+    },
+    {
+      "market": "DE",
+      "run": "rolling",
+      "start": 560,
+      "split": 644,
+      "stop": 672,
+      "single": 2,
+      "failed": [
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 10,
+      "ruled_out": 2,
+      "feasible": 6,
+      "learned": 38,
+      "pick": [
+        1,
+        7,
+        "17348091047009307/31789212786619376"
+      ],
+      "equal": [
+        1,
+        7,
+        "1/2"
+      ],
+      "proof_sha256": "1220302939fbd7c563c2fdb345233101dc080159b325437e418bfbf5f1fe9834"
+    },
+    {
+      "market": "DE",
+      "run": "rolling",
+      "start": 588,
+      "split": 672,
+      "stop": 700,
+      "single": 3,
+      "failed": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 6,
+      "ruled_out": 2,
+      "feasible": 2,
+      "learned": 21,
+      "pick": [
+        5,
+        7,
+        "11105654072/24596286705"
+      ],
+      "equal": [
+        5,
+        7,
+        "1/2"
+      ],
+      "proof_sha256": "4fd5fc47b1c9e6aa2d8ad1d927d9d16b79ef4f6f4001a67bdee6c694c1919cae"
+    },
+    {
+      "market": "DE",
+      "run": "rolling",
+      "start": 616,
+      "split": 700,
+      "stop": 728,
+      "single": 3,
+      "failed": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 6,
+      "ruled_out": 2,
+      "feasible": 1,
+      "learned": 14,
+      "pick": [
+        5,
+        7,
+        "5766587577659/15025399293732"
+      ],
+      "equal": null,
+      "proof_sha256": "1deca6166d2ff0cedd8aaa6d47bd05723eb41157ec8efbefcb23c22a8250384b"
+    },
+    {
+      "market": "DE",
+      "run": "annual",
+      "start": 0,
+      "split": 364,
+      "stop": 728,
+      "single": 0,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 7,
+      "feasible": 7,
+      "learned": 86,
+      "pick": [
+        2,
+        4,
+        "499372295200599875/832105428502658063"
+      ],
+      "equal": [
+        2,
+        4,
+        "1/2"
+      ],
+      "proof_sha256": "24dfbfdfa0266fd92209c494595215c73986e6528a46d944e473bfaa77dfac2a"
+    },
+    {
+      "market": "FR",
+      "run": "rolling",
+      "start": 280,
+      "split": 364,
+      "stop": 392,
+      "single": 2,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 6,
+      "feasible": 13,
+      "learned": 94,
+      "pick": [
+        0,
+        2,
+        "22738891509560195/49986504585028144"
+      ],
+      "equal": [
+        0,
+        2,
+        "1/2"
+      ],
+      "proof_sha256": "d411955823032f7a234f7c5b47a46f6edebaa2b2d92e5a8169e2b3f1d59ba55c"
+    },
+    {
+      "market": "FR",
+      "run": "rolling",
+      "start": 308,
+      "split": 392,
+      "stop": 420,
+      "single": 2,
+      "failed": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 21,
+      "ruled_out": 3,
+      "feasible": 6,
+      "learned": 77,
+      "pick": [
+        0,
+        1,
+        "70125563834255054/126284069328993225"
+      ],
+      "equal": [
+        0,
+        3,
+        "1/2"
+      ],
+      "proof_sha256": "206f4276728280c98adfb4ef43a7e60cbdb8f94c0403f8f504308791a82bd5da"
+    },
+    {
+      "market": "FR",
+      "run": "rolling",
+      "start": 336,
+      "split": 420,
+      "stop": 448,
+      "single": 1,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 6,
+      "feasible": 18,
+      "learned": 106,
+      "pick": [
+        1,
+        5,
+        "387143399851839650/745386103936051239"
+      ],
+      "equal": [
+        1,
+        5,
+        "1/2"
+      ],
+      "proof_sha256": "1fb5bd90725408a2fb4d35bbd98358d10478a5b65bc2138b1506b7b3df031edf"
+    },
+    {
+      "market": "FR",
+      "run": "rolling",
+      "start": 364,
+      "split": 448,
+      "stop": 476,
+      "single": 5,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 7,
+      "feasible": 16,
+      "learned": 89,
+      "pick": [
+        1,
+        5,
+        "31359096720187150/68288386938681279"
+      ],
+      "equal": [
+        2,
+        5,
+        "1/2"
+      ],
+      "proof_sha256": "5b2b325dd4777f0c3383cb7f1d131507e6a3f2f1643576ff7f7336735315bdb3"
+    },
+    {
+      "market": "FR",
+      "run": "rolling",
+      "start": 392,
+      "split": 476,
+      "stop": 504,
+      "single": 1,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 8,
+      "feasible": 14,
+      "learned": 94,
+      "pick": [
+        1,
+        4,
+        "5073480935333910/8608777266515947"
+      ],
+      "equal": [
+        2,
+        4,
+        "1/2"
+      ],
+      "proof_sha256": "05beaa209cfb25c4d7e1ab78e2db4280d6f22ca8a04cdc2252005e334dc6ff04"
+    },
+    {
+      "market": "FR",
+      "run": "rolling",
+      "start": 420,
+      "split": 504,
+      "stop": 532,
+      "single": 1,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 14,
+      "feasible": 4,
+      "learned": 51,
+      "pick": [
+        1,
+        2,
+        "4361579862808659/8107371962095643"
+      ],
+      "equal": [
+        1,
+        2,
+        "1/2"
+      ],
+      "proof_sha256": "521f1f08be7056ec93247d22b9d95353d0060792d1aeebcceda1e5f5b931df6c"
+    },
+    {
+      "market": "FR",
+      "run": "rolling",
+      "start": 448,
+      "split": 532,
+      "stop": 560,
+      "single": 1,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 16,
+      "feasible": 0,
+      "learned": 22,
+      "pick": null,
+      "equal": null,
+      "proof_sha256": "fa3e4d28bac394f91ae6cd9208b44ec2721548266c3cfcb08decd8808698a377"
+    },
+    {
+      "market": "FR",
+      "run": "rolling",
+      "start": 476,
+      "split": 560,
+      "stop": 588,
+      "single": 1,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 12,
+      "feasible": 7,
+      "learned": 82,
+      "pick": [
+        2,
+        6,
+        "73662965017946775/139926855961897043"
+      ],
+      "equal": [
+        2,
+        7,
+        "1/2"
+      ],
+      "proof_sha256": "d55709cd795dca945d1ba88d145581eec1cc62859087ad1c4f60dab1e9a2ddea"
+    },
+    {
+      "market": "FR",
+      "run": "rolling",
+      "start": 504,
+      "split": 588,
+      "stop": 616,
+      "single": 6,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 8,
+      "feasible": 4,
+      "learned": 66,
+      "pick": [
+        2,
+        7,
+        "39782499272509925/78222882711918616"
+      ],
+      "equal": [
+        2,
+        7,
+        "1/2"
+      ],
+      "proof_sha256": "f215ea2c8009d9f2133e6dc0ef84425b32c1cc5a748790728641c33f7a59736a"
+    },
+    {
+      "market": "FR",
+      "run": "rolling",
+      "start": 532,
+      "split": 616,
+      "stop": 644,
+      "single": 7,
+      "failed": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "pairs": 10,
+      "ruled_out": 2,
+      "feasible": 5,
+      "learned": 35,
+      "pick": [
+        2,
+        6,
+        "54787626473310865/131451442312374154"
+      ],
+      "equal": [
+        3,
+        6,
+        "1/2"
+      ],
+      "proof_sha256": "449750c1d782276d59f01b46cae35823581c35a29d7964f65f860115260d9f21"
+    },
+    {
+      "market": "FR",
+      "run": "rolling",
+      "start": 560,
+      "split": 644,
+      "stop": 672,
+      "single": 7,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "pairs": 21,
+      "ruled_out": 3,
+      "feasible": 14,
+      "learned": 66,
+      "pick": [
+        1,
+        6,
+        "218527716684793825/446974257147497296"
+      ],
+      "equal": [
+        1,
+        6,
+        "1/2"
+      ],
+      "proof_sha256": "f17df5c69870fe7067f9abadc5cfc0481732624d78dbc5d921be52813a04e0d3"
+    },
+    {
+      "market": "FR",
+      "run": "rolling",
+      "start": 588,
+      "split": 672,
+      "stop": 700,
+      "single": 7,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 6,
+      "feasible": 11,
+      "learned": 73,
+      "pick": [
+        1,
+        7,
+        "167838097941364825/390488099780758626"
+      ],
+      "equal": [
+        1,
+        6,
+        "1/2"
+      ],
+      "proof_sha256": "9ec35141540526d6fb5262533c4fc49858fbe5439702599f182ec12a1269ecd8"
+    },
+    {
+      "market": "FR",
+      "run": "rolling",
+      "start": 616,
+      "split": 700,
+      "stop": 728,
+      "single": 7,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 13,
+      "feasible": 3,
+      "learned": 31,
+      "pick": [
+        5,
+        7,
+        "222082203942807/807347480992544"
+      ],
+      "equal": null,
+      "proof_sha256": "f014dfe78944e312a5e7eb66a42799399b1cd24cb366a69f1787db580c79fc90"
+    },
+    {
+      "market": "FR",
+      "run": "annual",
+      "start": 0,
+      "split": 364,
+      "stop": 728,
+      "single": 2,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 2,
+      "feasible": 8,
+      "learned": 124,
+      "pick": [
+        1,
+        2,
+        "58448719734093067/126050725694594826"
+      ],
+      "equal": [
+        2,
+        6,
+        "1/2"
+      ],
+      "proof_sha256": "5a37763aad117541dc4b42aa6df348f6b1f45d60ead09394868edaca17be7455"
+    },
+    {
+      "market": "NP",
+      "run": "rolling",
+      "start": 280,
+      "split": 364,
+      "stop": 392,
+      "single": 7,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "pairs": 21,
+      "ruled_out": 7,
+      "feasible": 4,
+      "learned": 50,
+      "pick": [
+        4,
+        6,
+        "7733705051405/27501443990988"
+      ],
+      "equal": [
+        3,
+        6,
+        "1/2"
+      ],
+      "proof_sha256": "76846eb911ee78832845dc4d0bf0b5a11825b893d18714ddf0468500397f420f"
+    },
+    {
+      "market": "NP",
+      "run": "rolling",
+      "start": 308,
+      "split": 392,
+      "stop": 420,
+      "single": 7,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 5,
+      "feasible": 16,
+      "learned": 104,
+      "pick": [
+        2,
+        7,
+        "107024998449235/247400386299584"
+      ],
+      "equal": [
+        0,
+        7,
+        "1/2"
+      ],
+      "proof_sha256": "d8b5d8a0b963f02ae0fbec46e25d0cb655a10dc6175cdce52ec0a9c9b55a18d9"
+    },
+    {
+      "market": "NP",
+      "run": "rolling",
+      "start": 336,
+      "split": 420,
+      "stop": 448,
+      "single": 6,
+      "failed": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pairs": 10,
+      "ruled_out": 5,
+      "feasible": 3,
+      "learned": 24,
+      "pick": [
+        2,
+        5,
+        "8621771443144720/12328291465608169"
+      ],
+      "equal": [
+        2,
+        5,
+        "1/2"
+      ],
+      "proof_sha256": "44e47175f2350570c3a8e213ae6cf94ce93089f7c8e62292fac93b70cd639182"
+    },
+    {
+      "market": "NP",
+      "run": "rolling",
+      "start": 364,
+      "split": 448,
+      "stop": 476,
+      "single": 6,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 8,
+      "feasible": 14,
+      "learned": 92,
+      "pick": [
+        2,
+        6,
+        "17788189409983925/38360151947926732"
+      ],
+      "equal": [
+        2,
+        6,
+        "1/2"
+      ],
+      "proof_sha256": "20f8e5db0f73b02cd4792d59ea53a047d439d4f851e0d30cc7a987a34804c673"
+    },
+    {
+      "market": "NP",
+      "run": "rolling",
+      "start": 392,
+      "split": 476,
+      "stop": 504,
+      "single": 6,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 10,
+      "feasible": 6,
+      "learned": 68,
+      "pick": [
+        2,
+        6,
+        "2086276675821105/4349851883438692"
+      ],
+      "equal": [
+        2,
+        6,
+        "1/2"
+      ],
+      "proof_sha256": "f584d27f463174d0e6131d4b8af5738a89ea46e9413ddd320b704b8f745baeb1"
+    },
+    {
+      "market": "NP",
+      "run": "rolling",
+      "start": 420,
+      "split": 504,
+      "stop": 532,
+      "single": 2,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 14,
+      "feasible": 1,
+      "learned": 33,
+      "pick": [
+        3,
+        4,
+        "76783049834238725/184713762359895459"
+      ],
+      "equal": [
+        3,
+        4,
+        "1/2"
+      ],
+      "proof_sha256": "73a4b6083d3eec1e2f1c310df6874ac295982bc2a71065aaf38c270d7406997b"
+    },
+    {
+      "market": "NP",
+      "run": "rolling",
+      "start": 448,
+      "split": 532,
+      "stop": 560,
+      "single": 2,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 16,
+      "feasible": 3,
+      "learned": 37,
+      "pick": [
+        2,
+        4,
+        "176013228474210/313490215948723"
+      ],
+      "equal": [
+        2,
+        5,
+        "1/2"
+      ],
+      "proof_sha256": "451fdc417dd80fd36c6068392952bda887c5dcc49697107ff681de8752e8ff68"
+    },
+    {
+      "market": "NP",
+      "run": "rolling",
+      "start": 476,
+      "split": 560,
+      "stop": 588,
+      "single": 2,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 10,
+      "feasible": 13,
+      "learned": 72,
+      "pick": [
+        2,
+        5,
+        "486946661736346025/934474256826978348"
+      ],
+      "equal": [
+        2,
+        5,
+        "1/2"
+      ],
+      "proof_sha256": "08243ab6ce440bef9281d63fd9778095054560e24836bed5a778c5f7f2093d95"
+    },
+    {
+      "market": "NP",
+      "run": "rolling",
+      "start": 504,
+      "split": 588,
+      "stop": 616,
+      "single": 2,
+      "failed": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 15,
+      "ruled_out": 4,
+      "feasible": 7,
+      "learned": 34,
+      "pick": [
+        3,
+        5,
+        "394702618874986075/978326837151318876"
+      ],
+      "equal": [
+        3,
+        5,
+        "1/2"
+      ],
+      "proof_sha256": "9832e9506cfad6146731bfebe7d3d97bc88c0c01274eb9050243d07e78c8748e"
+    },
+    {
+      "market": "NP",
+      "run": "rolling",
+      "start": 532,
+      "split": 616,
+      "stop": 644,
+      "single": 2,
+      "failed": [
+        1,
+        3,
+        6,
+        7
+      ],
+      "pairs": 6,
+      "ruled_out": 4,
+      "feasible": 0,
+      "learned": 4,
+      "pick": null,
+      "equal": null,
+      "proof_sha256": "61325633b8fa1c4f8991c463933b06ba1caa9abb1d9c6d97bbebc5849e0e7da9"
+    },
+    {
+      "market": "NP",
+      "run": "rolling",
+      "start": 560,
+      "split": 644,
+      "stop": 672,
+      "single": 2,
+      "failed": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 15,
+      "ruled_out": 5,
+      "feasible": 9,
+      "learned": 49,
+      "pick": [
+        3,
+        4,
+        "6905158401628005/16419920677138072"
+      ],
+      "equal": [
+        3,
+        5,
+        "1/2"
+      ],
+      "proof_sha256": "4f993245404de7b8be9108ecdd1bf25f3fe8675a7b403bb7d9c894891e9af10c"
+    },
+    {
+      "market": "NP",
+      "run": "rolling",
+      "start": 588,
+      "split": 672,
+      "stop": 700,
+      "single": 2,
+      "failed": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 21,
+      "ruled_out": 7,
+      "feasible": 11,
+      "learned": 71,
+      "pick": [
+        0,
+        4,
+        "179647607711384000/302450331752298227"
+      ],
+      "equal": [
+        0,
+        4,
+        "1/2"
+      ],
+      "proof_sha256": "ffc9fb8d5a40fc52e3c1ede3016d973bcf1272c8a0ee4ce2b829194b72494b10"
+    },
+    {
+      "market": "NP",
+      "run": "rolling",
+      "start": 616,
+      "split": 700,
+      "stop": 728,
+      "single": 2,
+      "failed": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 21,
+      "ruled_out": 9,
+      "feasible": 4,
+      "learned": 47,
+      "pick": [
+        0,
+        5,
+        "74554208027140900/119609358841140069"
+      ],
+      "equal": [
+        0,
+        5,
+        "1/2"
+      ],
+      "proof_sha256": "e87f6d4c9abb31a1fe2f449032574ae5c42d0d83013e72ab8aa26ec9a65d9aa5"
+    },
+    {
+      "market": "NP",
+      "run": "annual",
+      "start": 0,
+      "split": 364,
+      "stop": 728,
+      "single": 7,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 3,
+      "feasible": 15,
+      "learned": 126,
+      "pick": [
+        2,
+        7,
+        "20307875358493675/40597957590490696"
+      ],
+      "equal": [
+        2,
+        7,
+        "1/2"
+      ],
+      "proof_sha256": "3820f385848847875f45d09c8e4282f078d0027016f754ca89f57ecd78af7abf"
+    },
+    {
+      "market": "PJM",
+      "run": "rolling",
+      "start": 280,
+      "split": 364,
+      "stop": 392,
+      "single": 2,
+      "failed": [
+        0,
+        1,
+        4,
+        5,
+        7
+      ],
+      "pairs": 10,
+      "ruled_out": 1,
+      "feasible": 5,
+      "learned": 36,
+      "pick": [
+        0,
+        7,
+        "29474887788592717/59149086799030354"
+      ],
+      "equal": [
+        1,
+        7,
+        "1/2"
+      ],
+      "proof_sha256": "85e110929721e7e9e36a0dc610e613f9339faba2cf365cdd076c2fc088ef13dc"
+    },
+    {
+      "market": "PJM",
+      "run": "rolling",
+      "start": 308,
+      "split": 392,
+      "stop": 420,
+      "single": 2,
+      "failed": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "pairs": 15,
+      "ruled_out": 1,
+      "feasible": 8,
+      "learned": 44,
+      "pick": [
+        3,
+        6,
+        "973018065811906573/2094542594880404962"
+      ],
+      "equal": [
+        3,
+        6,
+        "1/2"
+      ],
+      "proof_sha256": "192de8b8858a7d124180669c3b5df9080067514b5fcf89dc144229848d5f94d6"
+    },
+    {
+      "market": "PJM",
+      "run": "rolling",
+      "start": 336,
+      "split": 420,
+      "stop": 448,
+      "single": 2,
+      "failed": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 21,
+      "ruled_out": 2,
+      "feasible": 14,
+      "learned": 72,
+      "pick": [
+        3,
+        7,
+        "22441782699518269/49839546788350326"
+      ],
+      "equal": [
+        3,
+        6,
+        "1/2"
+      ],
+      "proof_sha256": "f1b92215823a6d44b0ee00e1b24921fd05928b6fbaab60481900615ef3d9a4dc"
+    },
+    {
+      "market": "PJM",
+      "run": "rolling",
+      "start": 364,
+      "split": 448,
+      "stop": 476,
+      "single": 2,
+      "failed": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 21,
+      "ruled_out": 1,
+      "feasible": 14,
+      "learned": 71,
+      "pick": [
+        3,
+        7,
+        "1289976965444806479/3080901628636044863"
+      ],
+      "equal": [
+        3,
+        6,
+        "1/2"
+      ],
+      "proof_sha256": "f83124dfb5c81070db8dc32246ee9d0d8b76824852016414e2aa11b0341141aa"
+    },
+    {
+      "market": "PJM",
+      "run": "rolling",
+      "start": 392,
+      "split": 476,
+      "stop": 504,
+      "single": 3,
+      "failed": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 21,
+      "ruled_out": 2,
+      "feasible": 13,
+      "learned": 74,
+      "pick": [
+        2,
+        6,
+        "386565819378714071/787373984326920988"
+      ],
+      "equal": [
+        2,
+        6,
+        "1/2"
+      ],
+      "proof_sha256": "b1311ade832d0d4b8fb6fd0005fead664da17120aba2ea4e3e242a012514f633"
+    },
+    {
+      "market": "PJM",
+      "run": "rolling",
+      "start": 420,
+      "split": 504,
+      "stop": 532,
+      "single": 3,
+      "failed": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 21,
+      "ruled_out": 2,
+      "feasible": 18,
+      "learned": 90,
+      "pick": [
+        0,
+        6,
+        "130796749132289135/267059139434261796"
+      ],
+      "equal": [
+        0,
+        6,
+        "1/2"
+      ],
+      "proof_sha256": "3b97117a554781cc85a6870baa92b6a5f24b94d68667939e135dd45680247c14"
+    },
+    {
+      "market": "PJM",
+      "run": "rolling",
+      "start": 448,
+      "split": 532,
+      "stop": 560,
+      "single": 3,
+      "failed": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "pairs": 15,
+      "ruled_out": 1,
+      "feasible": 10,
+      "learned": 72,
+      "pick": [
+        2,
+        6,
+        "1061389528203019/2125377832213188"
+      ],
+      "equal": [
+        2,
+        6,
+        "1/2"
+      ],
+      "proof_sha256": "a0fedac7ae75839ddcb46ba526ca718bd915078cb0650ebff514f818744c46b0"
+    },
+    {
+      "market": "PJM",
+      "run": "rolling",
+      "start": 476,
+      "split": 560,
+      "stop": 588,
+      "single": 1,
+      "failed": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 21,
+      "ruled_out": 1,
+      "feasible": 17,
+      "learned": 89,
+      "pick": [
+        3,
+        7,
+        "117939132135315881/237814277603644434"
+      ],
+      "equal": [
+        3,
+        7,
+        "1/2"
+      ],
+      "proof_sha256": "32f9600ccc0914145e02f8b7433a9d8667506a8ab1e5658a70c994a3438f1161"
+    },
+    {
+      "market": "PJM",
+      "run": "rolling",
+      "start": 504,
+      "split": 588,
+      "stop": 616,
+      "single": 1,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 4,
+      "feasible": 11,
+      "learned": 100,
+      "pick": [
+        1,
+        7,
+        "264737470913243097/520387557354105368"
+      ],
+      "equal": [
+        3,
+        7,
+        "1/2"
+      ],
+      "proof_sha256": "d8a6199cbe7dea52ba25ec864f267a8f6dc15ead4ab969decf3385a74d1182e9"
+    },
+    {
+      "market": "PJM",
+      "run": "rolling",
+      "start": 532,
+      "split": 616,
+      "stop": 644,
+      "single": 1,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 9,
+      "feasible": 4,
+      "learned": 56,
+      "pick": [
+        1,
+        4,
+        "26526478815974520/50793641203147337"
+      ],
+      "equal": [
+        1,
+        4,
+        "1/2"
+      ],
+      "proof_sha256": "1214b004e3ba7c68dad1bd48f4e5c7c375c74191d58fee7e93032ef364356c06"
+    },
+    {
+      "market": "PJM",
+      "run": "rolling",
+      "start": 560,
+      "split": 644,
+      "stop": 672,
+      "single": 6,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 6,
+      "feasible": 3,
+      "learned": 58,
+      "pick": [
+        2,
+        6,
+        "34575748473084776/84446904299238345"
+      ],
+      "equal": [
+        3,
+        5,
+        "1/2"
+      ],
+      "proof_sha256": "6b718b61f53cee2417aa65f8dc018cbbe1edea99a0fcf2b21773b84974d67391"
+    },
+    {
+      "market": "PJM",
+      "run": "rolling",
+      "start": 588,
+      "split": 672,
+      "stop": 700,
+      "single": 2,
+      "failed": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 21,
+      "ruled_out": 3,
+      "feasible": 12,
+      "learned": 73,
+      "pick": [
+        3,
+        6,
+        "10618212695829303/20826876474201872"
+      ],
+      "equal": [
+        3,
+        6,
+        "1/2"
+      ],
+      "proof_sha256": "92372dbf8b29983b6411394eaf010c9268a08030dd40080b4670ec25299f05ae"
+    },
+    {
+      "market": "PJM",
+      "run": "rolling",
+      "start": 616,
+      "split": 700,
+      "stop": 728,
+      "single": 3,
+      "failed": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 21,
+      "ruled_out": 5,
+      "feasible": 13,
+      "learned": 73,
+      "pick": [
+        1,
+        6,
+        "16679876365331251/39301317071584600"
+      ],
+      "equal": [
+        1,
+        6,
+        "1/2"
+      ],
+      "proof_sha256": "ba6e1231f080f195726f4e8885feecdd4a3e0ff63879f5e349d7690b276c192e"
+    },
+    {
+      "market": "PJM",
+      "run": "annual",
+      "start": 0,
+      "split": 364,
+      "stop": 728,
+      "single": 1,
+      "failed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs": 28,
+      "ruled_out": 3,
+      "feasible": 8,
+      "learned": 121,
+      "pick": [
+        1,
+        6,
+        "39354510426589207/74227149886798176"
+      ],
+      "equal": [
+        1,
+        6,
+        "1/2"
+      ],
+      "proof_sha256": "fa4d4e547c031c6f4e27020aa784140d1b250579deefc30fe47933f1d774393b"
+    }
+  ]
+}

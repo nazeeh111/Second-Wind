@@ -1,0 +1,14 @@
+{
+  "decisions": "2fe3e9424aafb41844954f1aa97578f279124acfbedd859c433e0ef5b5ba77a9",
+  "files": {
+    "docs/partners-plan.md": "6bf120a551beaa3c64d74b82279e64b6f8daf2dc95e35a89d2a7bbf0357ae38d",
+    "docs/partners-inputs.json": "f2a238993d38397cea5d285bb29067c22f361f4199c0c7b820602018e91efdac",
+    "lab/partner_study.py": "af657023775e6fdae910b9d53b1fad6a18341d3fe2a37012ebc533fcf455da8c",
+    "secondwind/partners.py": "a301ecd1821eacb7394182c31198bcaf9757611e19e765d7b6814dd50746a4da"
+  },
+  "local_packets": [
+    "8a4db586fb5aa7686fb95bec9ac6c4314a1ea1239f31c8314e38bd6e102c46e5",
+    "f2576973bb567734f665ca43b6cd9d7ebb190b2fadb8f10b0b34b042e5497e9a",
+    "0660b0efa8c2456386483a6a937e3803ff33e8194ec126becd1770efc7e2f71b"
+  ]
+}

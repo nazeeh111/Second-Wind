@@ -1,5 +1,7 @@
 # What a failed experiment can remember
 
+**New measured case.** A [signed error test](library.md) can reject future additions to a library without repeating a full search. A [five-market replay](four.md) found 36 such exclusions in one ordering and none in reverse. This limits the claim to a particular search and arrival pattern.
+
 Suppose a laboratory shelves an instrument because its clocks drift. Five years later, a timing system for particle accelerators becomes available. A useful memory should do four things before it interrupts someone.
 
 1. Find the old failure even though the new paper uses a different vocabulary.

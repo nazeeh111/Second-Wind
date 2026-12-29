@@ -1,0 +1,697 @@
+{
+  "full": {
+    "2": 53,
+    "1": 70,
+    "3": 7
+  },
+  "changes": [
+    {
+      "market": "BE",
+      "day": 84,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 3,
+      "methods": [
+        7,
+        5,
+        4
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "BE",
+      "day": 112,
+      "order": "reverse",
+      "prefix": 3,
+      "minimum": 3,
+      "methods": [
+        7,
+        6,
+        5
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "BE",
+      "day": 140,
+      "order": "forward",
+      "prefix": 3,
+      "minimum": 3,
+      "methods": [
+        0,
+        1,
+        2
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "BE",
+      "day": 168,
+      "order": "forward",
+      "prefix": 5,
+      "minimum": 3,
+      "methods": [
+        0,
+        1,
+        4
+      ],
+      "stable": [
+        2,
+        1000,
+        10000
+      ]
+    },
+    {
+      "market": "BE",
+      "day": 168,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 3,
+      "methods": [
+        7,
+        6,
+        4
+      ],
+      "stable": [
+        2
+      ]
+    },
+    {
+      "market": "BE",
+      "day": 224,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 3,
+      "methods": [
+        7,
+        5,
+        4
+      ],
+      "stable": [
+        2,
+        1000,
+        10000
+      ]
+    },
+    {
+      "market": "BE",
+      "day": 336,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 3,
+      "methods": [
+        7,
+        5,
+        4
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "BE",
+      "day": 476,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 4,
+      "methods": [
+        7,
+        6,
+        5,
+        4
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "BE",
+      "day": 588,
+      "order": "forward",
+      "prefix": 7,
+      "minimum": 3,
+      "methods": [
+        1,
+        5,
+        6
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "BE",
+      "day": 588,
+      "order": "reverse",
+      "prefix": 3,
+      "minimum": 3,
+      "methods": [
+        7,
+        6,
+        5
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "BE",
+      "day": 616,
+      "order": "forward",
+      "prefix": 6,
+      "minimum": 3,
+      "methods": [
+        1,
+        2,
+        5
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "DE",
+      "day": 168,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 3,
+      "methods": [
+        6,
+        5,
+        4
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "DE",
+      "day": 448,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 4,
+      "methods": [
+        7,
+        6,
+        5,
+        4
+      ],
+      "stable": [
+        2
+      ]
+    },
+    {
+      "market": "DE",
+      "day": 616,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 4,
+      "methods": [
+        7,
+        6,
+        5,
+        4
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "DE",
+      "day": 672,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 3,
+      "methods": [
+        7,
+        6,
+        4
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "FR",
+      "day": 0,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 3,
+      "methods": [
+        7,
+        5,
+        4
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "FR",
+      "day": 196,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 4,
+      "methods": [
+        7,
+        6,
+        5,
+        4
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "FR",
+      "day": 252,
+      "order": "forward",
+      "prefix": 7,
+      "minimum": 3,
+      "methods": [
+        0,
+        4,
+        6
+      ],
+      "stable": [
+        2,
+        1000,
+        10000
+      ]
+    },
+    {
+      "market": "FR",
+      "day": 252,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 3,
+      "methods": [
+        7,
+        6,
+        4
+      ],
+      "stable": [
+        2,
+        1000,
+        10000
+      ]
+    },
+    {
+      "market": "FR",
+      "day": 308,
+      "order": "forward",
+      "prefix": 5,
+      "minimum": 4,
+      "methods": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "FR",
+      "day": 336,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 4,
+      "methods": [
+        7,
+        6,
+        5,
+        4
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "FR",
+      "day": 504,
+      "order": "forward",
+      "prefix": 5,
+      "minimum": 4,
+      "methods": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "FR",
+      "day": 644,
+      "order": "forward",
+      "prefix": 5,
+      "minimum": 3,
+      "methods": [
+        1,
+        2,
+        4
+      ],
+      "stable": [
+        2,
+        1000,
+        10000
+      ]
+    },
+    {
+      "market": "NP",
+      "day": 0,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 3,
+      "methods": [
+        7,
+        5,
+        4
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "NP",
+      "day": 84,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 3,
+      "methods": [
+        6,
+        5,
+        4
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "NP",
+      "day": 168,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 3,
+      "methods": [
+        7,
+        5,
+        4
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "NP",
+      "day": 420,
+      "order": "forward",
+      "prefix": 5,
+      "minimum": 3,
+      "methods": [
+        0,
+        3,
+        4
+      ],
+      "stable": [
+        2,
+        1000,
+        10000
+      ]
+    },
+    {
+      "market": "NP",
+      "day": 476,
+      "order": "forward",
+      "prefix": 5,
+      "minimum": 3,
+      "methods": [
+        1,
+        2,
+        4
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "NP",
+      "day": 476,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 3,
+      "methods": [
+        6,
+        5,
+        4
+      ],
+      "stable": [
+        2,
+        1000,
+        10000
+      ]
+    },
+    {
+      "market": "PJM",
+      "day": 84,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 3,
+      "methods": [
+        7,
+        6,
+        4
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "PJM",
+      "day": 196,
+      "order": "forward",
+      "prefix": 3,
+      "minimum": 3,
+      "methods": [
+        0,
+        1,
+        2
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "PJM",
+      "day": 196,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 3,
+      "methods": [
+        6,
+        5,
+        4
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "PJM",
+      "day": 224,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 3,
+      "methods": [
+        7,
+        5,
+        4
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "PJM",
+      "day": 252,
+      "order": "forward",
+      "prefix": 6,
+      "minimum": 4,
+      "methods": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "stable": [
+        2
+      ]
+    },
+    {
+      "market": "PJM",
+      "day": 252,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 4,
+      "methods": [
+        7,
+        6,
+        5,
+        4
+      ],
+      "stable": [
+        2
+      ]
+    },
+    {
+      "market": "PJM",
+      "day": 280,
+      "order": "forward",
+      "prefix": 7,
+      "minimum": 3,
+      "methods": [
+        0,
+        5,
+        6
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "PJM",
+      "day": 280,
+      "order": "reverse",
+      "prefix": 3,
+      "minimum": 3,
+      "methods": [
+        7,
+        6,
+        5
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "PJM",
+      "day": 420,
+      "order": "forward",
+      "prefix": 5,
+      "minimum": 3,
+      "methods": [
+        0,
+        3,
+        4
+      ],
+      "stable": [
+        2,
+        1000,
+        10000
+      ]
+    },
+    {
+      "market": "PJM",
+      "day": 420,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 4,
+      "methods": [
+        7,
+        6,
+        5,
+        4
+      ],
+      "stable": [
+        2
+      ]
+    },
+    {
+      "market": "PJM",
+      "day": 560,
+      "order": "forward",
+      "prefix": 6,
+      "minimum": 3,
+      "methods": [
+        0,
+        1,
+        5
+      ],
+      "stable": [
+        2,
+        1000,
+        10000
+      ]
+    },
+    {
+      "market": "PJM",
+      "day": 560,
+      "order": "reverse",
+      "prefix": 4,
+      "minimum": 4,
+      "methods": [
+        7,
+        6,
+        5,
+        4
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    },
+    {
+      "market": "PJM",
+      "day": 672,
+      "order": "forward",
+      "prefix": 5,
+      "minimum": 3,
+      "methods": [
+        0,
+        3,
+        4
+      ],
+      "stable": [
+        2,
+        1000
+      ]
+    }
+  ],
+  "proof_sha256": "097cc06c9ccfae0c2f75c2a18dfb3e21b4e803c0e7dec585e28d90e36014f09d"
+}

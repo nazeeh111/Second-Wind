@@ -1,0 +1,346 @@
+{
+  "rolling": {
+    "total": {
+      "blocks": 65,
+      "interval": {
+        "attempted": 61,
+        "pass": 30,
+        "both_failed": 41,
+        "recovered": 12
+      },
+      "equal": {
+        "attempted": 57,
+        "pass": 25,
+        "both_failed": 37,
+        "recovered": 9
+      },
+      "same_pair_half": {
+        "attempted": 61,
+        "pass": 26,
+        "both_failed": 41,
+        "recovered": 10
+      },
+      "best_single": 20,
+      "all_eight": 58,
+      "dnn": 37,
+      "none_individual": 28,
+      "interval_only": 4,
+      "equal_only": 1,
+      "interval_no_single": 5
+    },
+    "markets": {
+      "BE": {
+        "blocks": 13,
+        "interval": {
+          "attempted": 11,
+          "pass": 7,
+          "both_failed": 8,
+          "recovered": 4
+        },
+        "equal": {
+          "attempted": 9,
+          "pass": 6,
+          "both_failed": 5,
+          "recovered": 2
+        },
+        "same_pair_half": {
+          "attempted": 11,
+          "pass": 6,
+          "both_failed": 8,
+          "recovered": 3
+        },
+        "best_single": 3,
+        "all_eight": 11,
+        "dnn": 9,
+        "none_individual": 6,
+        "interval_only": 2,
+        "equal_only": 0,
+        "interval_no_single": 1
+      },
+      "DE": {
+        "blocks": 13,
+        "interval": {
+          "attempted": 13,
+          "pass": 6,
+          "both_failed": 9,
+          "recovered": 3
+        },
+        "equal": {
+          "attempted": 12,
+          "pass": 6,
+          "both_failed": 8,
+          "recovered": 2
+        },
+        "same_pair_half": {
+          "attempted": 13,
+          "pass": 6,
+          "both_failed": 9,
+          "recovered": 3
+        },
+        "best_single": 5,
+        "all_eight": 13,
+        "dnn": 9,
+        "none_individual": 4,
+        "interval_only": 1,
+        "equal_only": 0,
+        "interval_no_single": 2
+      },
+      "FR": {
+        "blocks": 13,
+        "interval": {
+          "attempted": 12,
+          "pass": 4,
+          "both_failed": 8,
+          "recovered": 1
+        },
+        "equal": {
+          "attempted": 11,
+          "pass": 4,
+          "both_failed": 7,
+          "recovered": 2
+        },
+        "same_pair_half": {
+          "attempted": 12,
+          "pass": 3,
+          "both_failed": 8,
+          "recovered": 1
+        },
+        "best_single": 3,
+        "all_eight": 12,
+        "dnn": 7,
+        "none_individual": 7,
+        "interval_only": 0,
+        "equal_only": 1,
+        "interval_no_single": 1
+      },
+      "NP": {
+        "blocks": 13,
+        "interval": {
+          "attempted": 12,
+          "pass": 7,
+          "both_failed": 8,
+          "recovered": 3
+        },
+        "equal": {
+          "attempted": 12,
+          "pass": 5,
+          "both_failed": 8,
+          "recovered": 2
+        },
+        "same_pair_half": {
+          "attempted": 12,
+          "pass": 5,
+          "both_failed": 8,
+          "recovered": 2
+        },
+        "best_single": 6,
+        "all_eight": 13,
+        "dnn": 5,
+        "none_individual": 6,
+        "interval_only": 1,
+        "equal_only": 0,
+        "interval_no_single": 1
+      },
+      "PJM": {
+        "blocks": 13,
+        "interval": {
+          "attempted": 13,
+          "pass": 6,
+          "both_failed": 8,
+          "recovered": 1
+        },
+        "equal": {
+          "attempted": 13,
+          "pass": 4,
+          "both_failed": 9,
+          "recovered": 1
+        },
+        "same_pair_half": {
+          "attempted": 13,
+          "pass": 6,
+          "both_failed": 8,
+          "recovered": 1
+        },
+        "best_single": 3,
+        "all_eight": 9,
+        "dnn": 7,
+        "none_individual": 5,
+        "interval_only": 0,
+        "equal_only": 0,
+        "interval_no_single": 0
+      }
+    }
+  },
+  "annual": {
+    "total": {
+      "blocks": 5,
+      "interval": {
+        "attempted": 5,
+        "pass": 5,
+        "both_failed": 3,
+        "recovered": 3
+      },
+      "equal": {
+        "attempted": 5,
+        "pass": 4,
+        "both_failed": 3,
+        "recovered": 2
+      },
+      "same_pair_half": {
+        "attempted": 5,
+        "pass": 5,
+        "both_failed": 3,
+        "recovered": 3
+      },
+      "best_single": 0,
+      "all_eight": 5,
+      "dnn": 5,
+      "none_individual": 2,
+      "interval_only": 1,
+      "equal_only": 0,
+      "interval_no_single": 2
+    },
+    "markets": {
+      "BE": {
+        "blocks": 1,
+        "interval": {
+          "attempted": 1,
+          "pass": 1,
+          "both_failed": 0,
+          "recovered": 0
+        },
+        "equal": {
+          "attempted": 1,
+          "pass": 1,
+          "both_failed": 0,
+          "recovered": 0
+        },
+        "same_pair_half": {
+          "attempted": 1,
+          "pass": 1,
+          "both_failed": 0,
+          "recovered": 0
+        },
+        "best_single": 0,
+        "all_eight": 1,
+        "dnn": 1,
+        "none_individual": 0,
+        "interval_only": 0,
+        "equal_only": 0,
+        "interval_no_single": 0
+      },
+      "DE": {
+        "blocks": 1,
+        "interval": {
+          "attempted": 1,
+          "pass": 1,
+          "both_failed": 1,
+          "recovered": 1
+        },
+        "equal": {
+          "attempted": 1,
+          "pass": 1,
+          "both_failed": 1,
+          "recovered": 1
+        },
+        "same_pair_half": {
+          "attempted": 1,
+          "pass": 1,
+          "both_failed": 1,
+          "recovered": 1
+        },
+        "best_single": 0,
+        "all_eight": 1,
+        "dnn": 1,
+        "none_individual": 0,
+        "interval_only": 0,
+        "equal_only": 0,
+        "interval_no_single": 0
+      },
+      "FR": {
+        "blocks": 1,
+        "interval": {
+          "attempted": 1,
+          "pass": 1,
+          "both_failed": 1,
+          "recovered": 1
+        },
+        "equal": {
+          "attempted": 1,
+          "pass": 0,
+          "both_failed": 1,
+          "recovered": 0
+        },
+        "same_pair_half": {
+          "attempted": 1,
+          "pass": 1,
+          "both_failed": 1,
+          "recovered": 1
+        },
+        "best_single": 0,
+        "all_eight": 1,
+        "dnn": 1,
+        "none_individual": 1,
+        "interval_only": 1,
+        "equal_only": 0,
+        "interval_no_single": 1
+      },
+      "NP": {
+        "blocks": 1,
+        "interval": {
+          "attempted": 1,
+          "pass": 1,
+          "both_failed": 0,
+          "recovered": 0
+        },
+        "equal": {
+          "attempted": 1,
+          "pass": 1,
+          "both_failed": 0,
+          "recovered": 0
+        },
+        "same_pair_half": {
+          "attempted": 1,
+          "pass": 1,
+          "both_failed": 0,
+          "recovered": 0
+        },
+        "best_single": 0,
+        "all_eight": 1,
+        "dnn": 1,
+        "none_individual": 0,
+        "interval_only": 0,
+        "equal_only": 0,
+        "interval_no_single": 0
+      },
+      "PJM": {
+        "blocks": 1,
+        "interval": {
+          "attempted": 1,
+          "pass": 1,
+          "both_failed": 1,
+          "recovered": 1
+        },
+        "equal": {
+          "attempted": 1,
+          "pass": 1,
+          "both_failed": 1,
+          "recovered": 1
+        },
+        "same_pair_half": {
+          "attempted": 1,
+          "pass": 1,
+          "both_failed": 1,
+          "recovered": 1
+        },
+        "best_single": 0,
+        "all_eight": 1,
+        "dnn": 1,
+        "none_individual": 1,
+        "interval_only": 0,
+        "equal_only": 0,
+        "interval_no_single": 1
+      }
+    }
+  }
+}

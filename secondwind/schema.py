@@ -9,7 +9,7 @@ from decimal import Decimal
 ID = re.compile(r"[a-z0-9][a-z0-9_.:-]{0,119}")
 FIELDS = {
     "idea": "title field kind observation cause rival test needs alternatives source origin accept salvage system excludes requires packet photometry",
-    "evidence": "title field text source grade offers requires excludes failed system until orbit planet from_lead",
+    "evidence": "title field text source grade offers requires excludes failed system until orbit planet from_lead panel",
     "trial": "idea using verdict text source observed system route",
     "review": "idea target useful text",
     "contrast": "study protocol field method_a method_b metric unit op target case arm value source",
@@ -193,6 +193,11 @@ def validate(event):
     for k in ("needs", "offers", "requires", "observed", "accept", "salvage"):
         if k in event:
             measures(event[k], k in ("needs", "requires", "accept"))
+    if "panel" in event:
+        from .panels import validate_receipt
+
+        check(event.get("grade") == "measured", "A panel requires a measured result.")
+        validate_receipt(event["panel"])
     if "photometry" in event or "planet" in event or "orbit" in event:
         from .transits import validate_attachment
 

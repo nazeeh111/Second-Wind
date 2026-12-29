@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="564" viewBox="0 0 1060 564" role="img" aria-labelledby="name caption">
+<title id="name">A fifth forecast unlocked a solution requiring four methods</title>
+<desc id="caption">France, November 8 to December 5, 2015. All individuals miss at least one reference limit. A fixed blend of DNN 1, 2, 3 and LEAR 56 is below both. Positive numbers mean excess mean absolute error.</desc>
+<rect width="1060" height="564" rx="12" fill="#f6f8fb"/>
+<g font-family="system-ui, sans-serif" fill="#172132">
+<text x="40" y="52" font-size="31" font-weight="600">The method that missed both limits helped.</text>
+<text x="40" y="88" font-size="21" fill="#465874">France · 672 archived hours · 8 Nov – 5 Dec 2015</text>
+<g font-size="21" font-weight="500">
+<text x="40" y="144">Forecast</text>
+<text x="426" y="144" text-anchor="middle">First 12 hours</text>
+<text x="827" y="144" text-anchor="middle">Last 12 hours</text>
+</g>
+<rect x="24" width="1012" y="407" height="50" rx="5" fill="#e1ecff"/>
+<path d="M40 158 H1020 M40 355 H1020" stroke="#c6cfdd"/>
+<path d="M365 158 V456 M760 158 V456" stroke="#6e7989" stroke-dasharray="4 4"/>
+
+<text x="40" y="194" font-size="21" font-weight="400">DNN 1</text>
+<rect x="328.885" y="179" width="36.115" height="16" fill="#1e63b4"/>
+<text x="615" y="194" text-anchor="end" font-family="ui-monospace, monospace" font-size="21" fill="#1e63b4">-0.2491</text>
+<rect x="760.000" y="179" width="32.552" height="16" fill="#a24b1a"/>
+<text x="1010" y="194" text-anchor="end" font-family="ui-monospace, monospace" font-size="21" fill="#a24b1a">+0.2245</text>
+<text x="40" y="243" font-size="21" font-weight="400">DNN 2</text>
+<rect x="345.802" y="228" width="19.198" height="16" fill="#1e63b4"/>
+<text x="615" y="243" text-anchor="end" font-family="ui-monospace, monospace" font-size="21" fill="#1e63b4">-0.1324</text>
+<rect x="760.000" y="228" width="88.770" height="16" fill="#a24b1a"/>
+<text x="1010" y="243" text-anchor="end" font-family="ui-monospace, monospace" font-size="21" fill="#a24b1a">+0.6122</text>
+<text x="40" y="292" font-size="21" font-weight="400">DNN 3</text>
+<rect x="365.000" y="277" width="1.514" height="16" fill="#a24b1a"/>
+<text x="615" y="292" text-anchor="end" font-family="ui-monospace, monospace" font-size="21" fill="#a24b1a">+0.0104</text>
+<rect x="760.000" y="277" width="35.277" height="16" fill="#a24b1a"/>
+<text x="1010" y="292" text-anchor="end" font-family="ui-monospace, monospace" font-size="21" fill="#a24b1a">+0.2433</text>
+<text x="40" y="341" font-size="21" font-weight="400">DNN 4</text>
+<rect x="311.375" y="326" width="53.625" height="16" fill="#1e63b4"/>
+<text x="615" y="341" text-anchor="end" font-family="ui-monospace, monospace" font-size="21" fill="#1e63b4">-0.3698</text>
+<rect x="760.000" y="326" width="111.671" height="16" fill="#a24b1a"/>
+<text x="1010" y="341" text-anchor="end" font-family="ui-monospace, monospace" font-size="21" fill="#a24b1a">+0.7701</text>
+<text x="40" y="390" font-size="21" font-weight="400">LEAR 56</text>
+<rect x="365.000" y="375" width="99.852" height="16" fill="#a24b1a"/>
+<text x="615" y="390" text-anchor="end" font-family="ui-monospace, monospace" font-size="21" fill="#a24b1a">+0.6886</text>
+<rect x="760.000" y="375" width="127.151" height="16" fill="#a24b1a"/>
+<text x="1010" y="390" text-anchor="end" font-family="ui-monospace, monospace" font-size="21" fill="#a24b1a">+0.8769</text>
+<text x="40" y="439" font-size="21" font-weight="600">Four together</text>
+<rect x="311.277" y="424" width="53.723" height="16" fill="#1e63b4"/>
+<text x="615" y="439" text-anchor="end" font-family="ui-monospace, monospace" font-size="21" fill="#1e63b4">-0.3705</text>
+<rect x="759.000" y="424" width="1.000" height="16" fill="#1e63b4"/>
+<text x="1010" y="439" text-anchor="end" font-family="ui-monospace, monospace" font-size="21" fill="#1e63b4">-0.0027</text>
+<g fill="#3f5066" font-size="20">
+<text x="40" y="500">Mean absolute error minus the LEAR ensemble limit in each half of the day.</text>
+<text x="40" y="532">A negative value passes. No blend of three of the five passes both.</text>
+</g></g></svg>

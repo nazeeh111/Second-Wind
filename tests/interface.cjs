@@ -208,6 +208,7 @@ async function checkReader(f, desktop) {
     try {
       view = await fixture(bridge);
       await checkReader(view, bridge);
+      await require("./estimates.cjs")(view, bridge);
       console.log(local ? "Desktop bridge passed" : "Standalone notebook passed");
     } catch (error) {
       console.error(view?.one("#view")?.textContent.slice(0, 310));

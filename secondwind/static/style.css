@@ -366,3 +366,34 @@ dialog summary+p{margin-top:6px}
    .clocktable .pill,.starstable .pill{font-size:11px;white-space:normal;text-align:center}
 }
 .projectbrief{padding:16px;background:var(--hover);max-height:50dvh;overflow:auto;white-space:pre-wrap}
+
+/* Signed distances from the published reference. Each half uses the same scale. */
+.caseChoice,.partnerSummary{margin-bottom:20px}
+.caseChoice label{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0}
+.caseChoice select{width:auto;max-width:100%;font-weight:500;padding:6px 12px}
+.partnerColumns .mixResult{font-size:21px;letter-spacing:-.025em;margin:4px 0 12px}
+.shareRow{display:grid;grid-template-columns:minmax(64px,30%) 1fr 48px;gap:8px;align-items:center;min-height:32px;font-size:13px}
+.shareRow span:last-child{text-align:right}
+.shareRow div,.shareRow b{height:8px;background:var(--hover)}
+.shareRow b{display:block;background:var(--signal)}
+.gapPlot figcaption{margin-bottom:20px}
+.gapPlot figcaption p{margin-top:4px}
+.gapRow{display:grid;grid-template-columns:108px minmax(0,1fr) minmax(0,1fr);align-items:center;gap:16px;min-height:44px;font-size:13px;border-bottom:1px solid var(--rule)}
+.gapRow>span:first-child{font-weight:500}
+.gapHead,.gapBase{font-size:12px;color:var(--muted)}
+.gapHead>span:not(:first-child),.gapBase>span:not(:first-child){text-align:right}
+.gapBase{margin-bottom:8px;border:none}
+.errBar{display:grid;align-items:center;text-align:right;grid-template-columns:minmax(28px,1fr) 64px;gap:4px}
+.errTrack{position:relative;height:20px;border-bottom:1px solid transparent}
+.errTrack:before{content:"";position:absolute;top:0;left:50%;height:20px;border-left:1px solid #778391}
+.errTrack b{display:block;position:absolute;height:10px;top:5px;min-width:1px}
+.over .errTrack b{left:50%;background:#ac562d}
+.under .errTrack b{right:50%;background:#417bc2}
+.errBar.over span{color:#914019}
+.errBar.under span{color:#144e91}
+.heroMix{background:#edf4fe;border-color:#dce7f7}
+.heroMix>span{padding-left:4px}
+.boundsTable td:last-child,.boundsTable th:last-child{text-align:right}
+#estimatesForm textarea{font:13px/1.5 ui-monospace,monospace;min-height:96px;white-space:pre;overflow:auto}
+@media(max-width:1250px){.partnerColumns .primary,.partnerColumns .side{grid-column:span 12}.shareRow{max-width:420px}}
+@media(max-width:690px){.gapRow{grid-template-columns:80px minmax(0,1fr) minmax(0,1fr);gap:8px;min-height:52px}.gapHead,.gapBase{min-height:44px}.errBar{grid-template-columns:1fr;gap:0;font-size:12px}.errTrack{height:16px}.errTrack:before{height:16px}.errTrack b{top:4px;height:8px}.caseChoice label{gap:4px;max-width:100%}.caseChoice select{font-size:13px}.stages{display:flex;flex-wrap:wrap}.stages .segment{font-size:12px;padding:6px 8px;min-height:36px}}

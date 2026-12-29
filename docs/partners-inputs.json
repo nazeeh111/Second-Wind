@@ -1,0 +1,37 @@
+{
+  "repository": "jeslago/epftoolbox",
+  "commit": "47d6e0629f65ebd19d3c12cb5689dbad0c2ea078",
+  "article": "https://doi.org/10.1016/j.apenergy.2021.116983",
+  "files": [
+    {
+      "id": "BE",
+      "path": "forecasts/Forecasts_BE_DNN_LEAR_ensembles.csv",
+      "size": 2793612,
+      "sha": "de14cbef687fecfa5fc537cd7cac8e0cd58b40be"
+    },
+    {
+      "id": "DE",
+      "path": "forecasts/Forecasts_DE_DNN_LEAR_ensembles.csv",
+      "size": 2784008,
+      "sha": "5271812fb38e813ea308a4af058e13f23426d14a"
+    },
+    {
+      "id": "FR",
+      "path": "forecasts/Forecasts_FR_DNN_LEAR_ensembles.csv",
+      "size": 2795937,
+      "sha": "7e2b29e2c65b7488a226e0c3785e095dd2296b36"
+    },
+    {
+      "id": "NP",
+      "path": "forecasts/Forecasts_NP_DNN_LEAR_ensembles.csv",
+      "size": 2798803,
+      "sha": "7f341b1b06bad6d2433f7916bad466b58df9d2bc"
+    },
+    {
+      "id": "PJM",
+      "path": "forecasts/Forecasts_PJM_DNN_LEAR_ensembles.csv",
+      "size": 2918282,
+      "sha": "062b881d18a9531bb64a87b19cf6d85af09a1a8f"
+    }
+  ]
+}

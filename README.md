@@ -6,9 +6,11 @@ A local research notebook for failed experiments, abandoned designs and unanswer
 
 [Ten-page research report](output/pdf/Second-Wind.pdf) · [Use your own data](docs/use.md) · [Experiments](docs/results.md) · [Model cards](docs/models.md) · [Reproduce](REPRODUCE.md)
 
+**See a recorded failure change.** Run `python3 -B -m lab.demo_partners` in this checkout. It creates a disposable example notebook and verifies a four-method combination offline. [Jump to the original observations and proof](docs/four.md).
+
 ## Start locally
 
-The application needs Python 3.11 or newer with SQLite and zlib. No account, model service or GPU is required.
+Use Python 3.11 or newer with SQLite and zlib. Run these commands from the extracted project directory. No account, model service or GPU is required.
 
 ```sh
 python3 -B -m secondwind serve --port 0
@@ -22,13 +24,38 @@ Open the printed local address. On macOS you can also run **Open Second Wind.com
 
 **Watch two failed changes work together.** In **My research → Retry lab**, try the simulated packet and save the failure. Enable the two local methods. Check the original bytes, both individual attempts and the joint result under Activity. The lab restores every input word. For real experimental outcomes, see **Combinations** and **Trial priorities → Forward replay**.
 
+## Reopen a failed calibration
+
+Three sensor estimates miss a shared tolerance. A fourth method misses it too. Can it change which mixtures are possible? This offline exercise generates the tables, runs two inbox checks, saves a proof and checks the resulting mixture on separate observations.
+
+```sh
+python3 -B -m lab.demo_partners
+python3 -B -m secondwind --db .work/sensor-demo/notebook.sqlite3 since 3
+```
+
+The project moves from **failed** to **passed**. The constructed example needs all four methods. [Try your own estimates](docs/partners.md) or open **Estimates** in the notebook for real cases.
+
+## A result you can check from the source data
+
+In a French electricity forecast archive, no mixture of the first four methods met both error limits. A fifth forecast missed both limits on its own. Adding it made a four-method solution possible. A signed inequality rules out every triple even when its weights vary continuously.
+
+[![Mean absolute error compared with two limits. All five individuals miss a limit. A blend of four passes both.](docs/four.svg)](docs/four.md)
+
+The result holds for the specified 672 hours and collection of methods. Across five markets the replay found three such four-method cases. Only one of the three simple recipes passed the following 28 days. In a separate 65-block comparison, averaging all eight methods passed 58 times. The work demonstrates how to identify necessary components on recorded data. Prospective performance remains open.
+
+```sh
+python3 -B -m lab.verify_four --download
+```
+
+This independent check fetches two [pinned public forecast files](https://github.com/jeslago/epftoolbox/tree/47d6e0629f65ebd19d3c12cb5689dbad0c2ea078/forecasts) and verifies all 40 triple exclusions and three passing recipes at the original decimal precision. [Read the findings](docs/four.md) · [Inspect the proof](docs/library.md) · [Reproduce all five markets](REPRODUCE.md)
+
 ## What is different about this memory?
 
 - A project remembers the deciding observation, uncertainty, units, operating conditions, prerequisites, exclusions and alternative solutions. Different devices cannot satisfy a same-device test by accident.
 - New sources are matched by terms, possible mechanisms and earlier reviewed examples. The three lists remain separate because a held-out literature check found that combining them reduced recall.
 - The planner supplies hypothetical values in a separate calculation to find the smallest missing measurements that could change a decision. It can compare a pair with either measurement alone.
 - Evidence and decisions retain both effective date and arrival order. A correction can remove support even from a previously successful test. Reversing a withdrawal can restore it.
-- Two bounded adapters can perform real local checks, covering lossless telemetry packets and transit windows in archived starlight. All other physical tests stay with the researcher. Imported articles cannot run code.
+- Local tests cover fixed mixtures of estimates, lossless telemetry packets and transit windows in archived starlight. All other physical tests stay with the researcher. Imported articles cannot run code.
 
 ## What we measured
 

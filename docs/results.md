@@ -1,5 +1,7 @@
 # What came back to life?
 
+**Additional study in 0.2.** [Minimum combinations in archived forecasts](four.md) reports the later tests, explicit counterexamples and independent proof checks. The [research report](../output/pdf/Second-Wind.pdf) covers the earlier studies.
+
 The [reproduction guide](../REPRODUCE.md) identifies the inputs and intermediate files needed to repeat the analysis. Filenames in plain code refer to locally generated material.
 
 Two unrelated archives tested different parts of Second Wind. A later orbit makes an old brightness record testable. A new pair of engineering changes makes a previously infeasible byte limit attainable. The experiments use historical data. Success here does not establish prospective discovery or general scientific judgment.

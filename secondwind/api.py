@@ -27,6 +27,7 @@ CONTENTS = {
     "/app.js": "app.js",
     "/policy.js": "policy.js",
     "/sky.js": "sky.js",
+    "/partners.js": "partners.js",
     "/OFL.txt": "OFL.txt",
     "/Geist.ttf": "Geist.ttf",
     "/mark.svg": "mark.svg",
@@ -43,7 +44,7 @@ def laboratory():
         "examples": examples(),
         "priorities": json.loads((WEIGHTS / "priorities.json").read_text()),
     }
-    for k in ("summary", "followup", "recovery", "allocation", "sky", "chronology"):
+    for k in ("summary", "followup", "recovery", "allocation", "sky", "chronology", "four"):
         if (DATA / (k + ".json")).is_file():
             data[k] = json.loads((DATA / (k + ".json")).read_text())
     return data
@@ -73,7 +74,10 @@ def html_file(embedded=None):
     )
     doc = doc.replace('<script src="/policy.js" defer></script>', "")
     doc = doc.replace('<script src="/sky.js" defer></script>', "")
-    code = chr(10).join((STATIC / k).read_text() for k in ("policy.js", "sky.js", "app.js"))
+    doc = doc.replace('<script src="/partners.js" defer></script>', "")
+    code = chr(10).join(
+        (STATIC / k).read_text() for k in ("policy.js", "sky.js", "partners.js", "app.js")
+    )
     doc = doc.replace('<script src="/app.js" defer></script>', "")
     return doc.replace("</body>", "<script>" + init + code + "</script>\n</body>")
 
@@ -125,6 +129,15 @@ class Workspace:
         endpoint = path.path
         if obj is not None:
             check(isinstance(obj, dict), "Expected a JSON object.")
+            if endpoint == "/api/partners":
+                from .panels import fit, holdout, parse
+
+                table = parse(obj["text"])
+                report, memo = fit(table)
+                if "later" in obj:
+                    check(memo, "The earlier selection has no verified mixture.")
+                    report["later"] = holdout(table, memo, parse(obj["later"]))
+                return report
             if endpoint == "/api/trial":
                 test = trial(obj["words"], obj["budget"], all_pairs=True)
                 if obj.get("followup"):
@@ -187,6 +200,11 @@ class Workspace:
                     and len(obj["text"].encode()) <= MAX_FILE,
                     "Import a file of at most 8 MB.",
                 )
+                if obj["file"].lower().endswith(".partners.csv"):
+                    from .panels import record
+
+                    check(space == "private", "Record estimates in My research.")
+                    return record(book, obj["file"], obj["text"], expected)
                 data = parse_file(Path(Path(obj["file"]).name), obj["text"])
                 return book.add(data, expected, imported=True)
             if endpoint == "/api/archive-trial":

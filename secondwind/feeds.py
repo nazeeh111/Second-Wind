@@ -169,6 +169,10 @@ def import_file(book, path):
         from .papers import import_pdf
 
         return import_pdf(book, path.name, raw)
+    if path.name.lower().endswith(".partners.csv"):
+        from .panels import record
+
+        return record(book, path.name, raw.decode("utf-8-sig"))
     return book.add(parse_file(path, raw.decode("utf-8-sig")), imported=True)
 
 

@@ -44,6 +44,13 @@ def parser():
         if name == "serve":
             s.add_argument("--port", type=int, default=8765)
             s.add_argument("--open", action="store_true")
+    q = sub.add_parser("partners", help="Find and verify a minimum blend of archived estimates")
+    q.add_argument("file", type=Path)
+    q.add_argument(
+        "--prior", type=Path, help="Replay a receipt on the same rows with optional new columns"
+    )
+    q.add_argument("--save", type=Path, help="Write a new local proof receipt")
+    q.add_argument("--later", type=Path, help="Check the frozen blend on distinct observations")
     q = sub.add_parser("prioritize", help="Rank an archive using original packet measurements")
     q.add_argument("file", type=Path)
     q.add_argument("--objective", choices=("repair", "interaction"), required=True)
@@ -61,7 +68,9 @@ def parser():
     )
     diff.add_argument("revision", type=int)
     diff.add_argument("--through", type=int)
-    diff.add_argument("--earlier", help="Optional source availability date at the earlier revision")
+    diff.add_argument(
+        "--earlier", help="Optional source availability date at the earlier revision"
+    )
     diff.add_argument("--as-of", help="Optional final source availability date")
     delta = sub.add_parser("changes", help="Compare two evidence dates, including expiry")
     delta.add_argument("earlier")
@@ -84,6 +93,10 @@ def cli(args):
     a = p.parse_args(args)
     if not a.cmd:
         a = p.parse_args([*args, "serve"])
+    if a.cmd == "partners":
+        from .panels import analyze
+
+        return analyze(a.file, a.prior, a.later, a.save)
     if a.cmd == "prioritize":
         from .allocation import read_rank
 
@@ -91,7 +104,10 @@ def cli(args):
     if a.cmd == "suggest":
         from .discovery import possible_requirements
 
-        return {"hypothesis": suggestion(a.text), "proposed_targets": possible_requirements(a.text)}
+        return {
+            "hypothesis": suggestion(a.text),
+            "proposed_targets": possible_requirements(a.text),
+        }
     if a.cmd == "try":
         raw = a.file.read_text().strip()
         vals = (

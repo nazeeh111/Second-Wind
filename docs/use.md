@@ -1,5 +1,7 @@
 # Working with Second Wind
 
+**Numerical estimates.** [Prepare your own table](partners.md), preserve the exact proof and test new methods or later measurements.
+
 ## Three ways in
 
 - The portable reader generated with `python3 -B -m lab.edition` includes only public examples, model weights and local interaction logic. It can rank a private packet file in the current window. Export a selection or a project draft before closing. It has no background watcher.
