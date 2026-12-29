@@ -1,0 +1,30 @@
+{
+  "later": {
+    "first": "2016-03-01T00:00:00",
+    "offset_hours": 26304,
+    "packets": 4352,
+    "sha256": "c66c45a5ce168cc24188b558930dd1a82674463a603edad11ab50c5847366d1b",
+    "stations": [
+      "Aotizhongxin",
+      "Changping",
+      "Dingling",
+      "Dongsi",
+      "Guanyuan",
+      "Gucheng",
+      "Huairou",
+      "Nongzhanguan"
+    ]
+  },
+  "source": {
+    "first": "2014-03-01T00:00:00",
+    "offset_hours": 8760,
+    "packets": 2176,
+    "sha256": "780d0c86773fc69fe4ebba07d81efef113affc69983826a96735f45a5375b923",
+    "stations": [
+      "Shunyi",
+      "Tiantan",
+      "Wanliu",
+      "Wanshouxigong"
+    ]
+  }
+}

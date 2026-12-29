@@ -1,0 +1,122 @@
+{
+  "embassy": {
+    "gaps": 126,
+    "shared": 115,
+    "original": {
+      "n": 115,
+      "repairable": 10,
+      "joint_only": 0,
+      "slots": 12,
+      "positions": 10,
+      "scale": 0,
+      "both": 10,
+      "interaction_picks": {
+        "repairs": 1,
+        "interactions": 0
+      },
+      "repair_picks": {
+        "repairs": 9,
+        "interactions": 0
+      },
+      "joint_among_common": 0
+    },
+    "changed": {
+      "n": 122,
+      "repairable": 8,
+      "joint_only": 8,
+      "slots": 13,
+      "positions": 1,
+      "scale": 5,
+      "both": 11,
+      "interaction_picks": {
+        "repairs": 7,
+        "interactions": 7
+      },
+      "repair_picks": {
+        "repairs": 8,
+        "interactions": 8
+      },
+      "joint_among_common": 7
+    }
+  },
+  "italy": {
+    "gaps": 453,
+    "shared": 356,
+    "original": {
+      "n": 356,
+      "repairable": 40,
+      "joint_only": 0,
+      "slots": 36,
+      "positions": 43,
+      "scale": 0,
+      "both": 43,
+      "interaction_picks": {
+        "repairs": 7,
+        "interactions": 0
+      },
+      "repair_picks": {
+        "repairs": 28,
+        "interactions": 0
+      },
+      "joint_among_common": 0
+    },
+    "changed": {
+      "n": 361,
+      "repairable": 40,
+      "joint_only": 2,
+      "slots": 37,
+      "positions": 42,
+      "scale": 2,
+      "both": 44,
+      "interaction_picks": {
+        "repairs": 13,
+        "interactions": 2
+      },
+      "repair_picks": {
+        "repairs": 29,
+        "interactions": 0
+      },
+      "joint_among_common": 1
+    }
+  },
+  "normalized": {
+    "gaps": 823,
+    "shared": 614,
+    "original": {
+      "n": 799,
+      "repairable": 324,
+      "joint_only": 145,
+      "slots": 80,
+      "positions": 7,
+      "scale": 178,
+      "both": 325,
+      "interaction_picks": {
+        "repairs": 76,
+        "interactions": 76
+      },
+      "repair_picks": {
+        "repairs": 80,
+        "interactions": 1
+      },
+      "joint_among_common": 135
+    },
+    "changed": {
+      "n": 614,
+      "repairable": 140,
+      "joint_only": 98,
+      "slots": 62,
+      "positions": 40,
+      "scale": 3,
+      "both": 141,
+      "interaction_picks": {
+        "repairs": 57,
+        "interactions": 57
+      },
+      "repair_picks": {
+        "repairs": 60,
+        "interactions": 36
+      },
+      "joint_among_common": 98
+    }
+  }
+}

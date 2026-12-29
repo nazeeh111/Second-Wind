@@ -1,0 +1,697 @@
+[
+  {
+    "type": "idea",
+    "id": "stars",
+    "date": "2005-07-01",
+    "title": "Measure stars with gamma-ray telescopes",
+    "kind": "experiment",
+    "field": "Optical astronomy",
+    "observation": "The Narrabri interferometer measured 32 bright stars. Work on this technique stopped in the 1970s.",
+    "cause": "The rebuilt instrument needs large light collectors and aligned clocks. A timing error washes out the correlation between faint intensity fluctuations.",
+    "rival": "Enough light may reach the instruments but correlated electronic noise could mimic a star.",
+    "test": "Compare delayed and correctly aligned intensity streams. Require two stellar diameters with at most 5% reported uncertainty.",
+    "source": "https://arxiv.org/abs/astro-ph/0507010",
+    "needs": [
+      {
+        "metric": "telescopes",
+        "value": 4,
+        "unit": "count",
+        "where": {
+          "facility": "VERITAS"
+        },
+        "op": ">=",
+        "same": "array"
+      },
+      {
+        "metric": "sample_rate",
+        "value": 200,
+        "unit": "MS/s",
+        "where": {
+          "facility": "VERITAS"
+        },
+        "op": ">=",
+        "same": "array"
+      },
+      {
+        "metric": "clock_skew",
+        "value": 200,
+        "unit": "ps",
+        "where": {
+          "facility": "VERITAS"
+        },
+        "op": "<=",
+        "same": "array"
+      }
+    ],
+    "accept": [
+      {
+        "metric": "stars_resolved",
+        "value": 2,
+        "unit": "count",
+        "where": {
+          "method": "intensity interferometry"
+        },
+        "op": ">="
+      },
+      {
+        "metric": "diameter_uncertainty",
+        "value": 5,
+        "unit": "%",
+        "where": {
+          "method": "intensity interferometry"
+        },
+        "op": "<="
+      }
+    ]
+  },
+  {
+    "type": "evidence",
+    "id": "four-dishes",
+    "date": "2007-10-03",
+    "title": "An array of four 12 m reflectors",
+    "field": "Gamma-ray astronomy",
+    "text": "Four telescopes entered service in Arizona for observations of very high energy gamma rays.",
+    "source": "https://arxiv.org/abs/0709.3654",
+    "grade": "reported",
+    "offers": [
+      {
+        "metric": "telescopes",
+        "value": 4,
+        "unit": "count",
+        "where": {
+          "facility": "VERITAS"
+        }
+      }
+    ],
+    "system": "veritas"
+  },
+  {
+    "type": "evidence",
+    "id": "white-rabbit",
+    "date": "2009-12-31",
+    "title": "White Rabbit timing over Ethernet",
+    "field": "Particle accelerators",
+    "text": "A timing network for synchronized clocks at research facilities. The accelerator design motivates a transfer test. The source alone gives no measurement on the telescope array.",
+    "source": "https://proceedings.jacow.org/icalepcs2009/papers/tuc004.pdf",
+    "grade": "lead",
+    "offers": []
+  },
+  {
+    "type": "evidence",
+    "id": "light-array",
+    "date": "2012-07-03",
+    "title": "Long-baseline optical imaging with air Cherenkov arrays",
+    "field": "Interferometry",
+    "text": "Electronic delay tracking and digital correlation can combine large collectors without carrying an optical beam between stations.",
+    "source": "https://arxiv.org/abs/1207.0808",
+    "grade": "lead",
+    "offers": []
+  },
+  {
+    "type": "evidence",
+    "id": "filter-proposal",
+    "date": "2013-05-07",
+    "title": "A practical filter cavity for squeezed light",
+    "field": "Optics",
+    "text": "A frequency dependent rotation of the squeezed quadrature could reduce the tradeoff between photon shot noise and radiation pressure.",
+    "source": "https://arxiv.org/abs/1305.1599",
+    "grade": "lead",
+    "offers": []
+  },
+  {
+    "type": "evidence",
+    "id": "planes-paper",
+    "date": "2015-09-16",
+    "title": "Bit transposition in radio astronomy",
+    "field": "Radio astronomy",
+    "text": "Bitshuffle reorganizes samples before compression. The CHIME pipeline also rounds its inputs, so its full result cannot certify a lossless device payload.",
+    "source": "https://arxiv.org/abs/1503.00638",
+    "grade": "lead",
+    "offers": []
+  },
+  {
+    "type": "evidence",
+    "id": "fiber",
+    "date": "2017-07-07",
+    "title": "An observatory shares a clock over fiber",
+    "field": "Radio astronomy",
+    "text": "A stabilized optical connection synchronizes a radio station with a remote reference. Check residual jitter on the actual link before applying it to another station.",
+    "source": "https://arxiv.org/abs/1703.09479",
+    "grade": "lead",
+    "offers": []
+  },
+  {
+    "type": "evidence",
+    "id": "sprintz",
+    "date": "2018-08-07",
+    "title": "Sprintz for sensor time series",
+    "field": "Embedded systems",
+    "text": "Time series compression for small devices combines prediction, integer coding and block packing. Header costs and signal statistics determine whether a given packet fits.",
+    "source": "https://arxiv.org/abs/1808.02515",
+    "grade": "lead",
+    "offers": []
+  },
+  {
+    "type": "evidence",
+    "id": "occultation",
+    "date": "2019-04-12",
+    "title": "A similar result from an asteroid shadow",
+    "field": "Optical astronomy",
+    "text": "Occultation photometry measured stellar diameters. This uses a different physical observable from intensity interferometry.",
+    "source": "https://arxiv.org/abs/1904.06324",
+    "grade": "reported",
+    "offers": [
+      {
+        "metric": "stars_resolved",
+        "value": 2,
+        "unit": "count",
+        "where": {
+          "method": "asteroid occultation"
+        }
+      }
+    ]
+  },
+  {
+    "type": "evidence",
+    "id": "veritas-readout",
+    "date": "2019-08-08",
+    "title": "Continuous readout and clock alignment",
+    "field": "Instrumentation",
+    "text": "VERITAS reported 250 million samples per second and synchronization below 100 ps in the abstract. The interval includes 100 ps. The separate clock distribution specification below 200 ps RMS is a different quantity.",
+    "source": "https://arxiv.org/abs/1908.03095",
+    "grade": "reported",
+    "offers": [
+      {
+        "metric": "sample_rate",
+        "value": 250,
+        "unit": "MS/s",
+        "where": {
+          "facility": "VERITAS"
+        }
+      },
+      {
+        "metric": "clock_skew",
+        "value": [
+          0,
+          100
+        ],
+        "unit": "ps",
+        "where": {
+          "facility": "VERITAS"
+        }
+      }
+    ],
+    "system": "veritas"
+  },
+  {
+    "type": "idea",
+    "id": "squeeze",
+    "date": "2020-03-26",
+    "title": "Reduce quantum noise across the band",
+    "kind": "question",
+    "field": "Gravitational waves",
+    "observation": "Squeezed light improved the upper band at LIGO. At low frequency, radiation pressure on the mirrors limited sensitivity.",
+    "cause": "The useful quadrature changes with frequency. A low-loss cavity could rotate the squeezed field across the band.",
+    "rival": "A rotation on the laboratory bench may come with excess optical loss at the observatory.",
+    "test": "Measure detector noise with squeezing on and off. Check the gain near 1 kHz and the resulting range at lower frequencies.",
+    "source": "https://arxiv.org/abs/2003.13443",
+    "needs": [
+      {
+        "metric": "rotation_frequency",
+        "value": 50,
+        "unit": "Hz",
+        "where": {
+          "setup": "prototype"
+        },
+        "op": "<="
+      },
+      {
+        "metric": "filter_length",
+        "value": 300,
+        "unit": "m",
+        "where": {
+          "setup": "full detector"
+        },
+        "op": ">="
+      }
+    ],
+    "accept": [
+      {
+        "metric": "noise_reduction",
+        "value": 4,
+        "unit": "dB",
+        "where": {
+          "frequency": "near 1 kHz"
+        },
+        "op": ">="
+      },
+      {
+        "metric": "range_gain",
+        "value": 15,
+        "unit": "%",
+        "where": {
+          "baseline": "no squeezing"
+        },
+        "op": ">="
+      }
+    ]
+  },
+  {
+    "type": "evidence",
+    "id": "bench",
+    "date": "2020-03-26",
+    "title": "A 16 m prototype rotates at 30 Hz",
+    "field": "Quantum optics",
+    "text": "The bench test demonstrated frequency dependent squeezed quadrature rotation. Its geometry cannot stand in for the installed detector.",
+    "source": "https://arxiv.org/abs/2003.13443",
+    "grade": "reported",
+    "offers": [
+      {
+        "metric": "rotation_frequency",
+        "value": 30,
+        "unit": "Hz",
+        "where": {
+          "setup": "prototype"
+        }
+      },
+      {
+        "metric": "filter_length",
+        "value": 16,
+        "unit": "m",
+        "where": {
+          "setup": "prototype"
+        }
+      }
+    ]
+  },
+  {
+    "type": "trial",
+    "id": "resolved",
+    "date": "2020-07-20",
+    "idea": "stars",
+    "using": [
+      "four-dishes",
+      "veritas-readout"
+    ],
+    "verdict": "pass",
+    "source": "https://arxiv.org/abs/2007.10295",
+    "observed": [
+      {
+        "metric": "stars_resolved",
+        "value": 2,
+        "unit": "count",
+        "where": {
+          "method": "intensity interferometry"
+        }
+      },
+      {
+        "metric": "diameter_uncertainty",
+        "value": [
+          0,
+          5
+        ],
+        "unit": "%",
+        "where": {
+          "method": "intensity interferometry"
+        }
+      }
+    ],
+    "text": "The collaboration measured β Canis Majoris and ε Orionis to better than 5% precision. The recorded upper bound is conservative."
+  },
+  {
+    "type": "evidence",
+    "id": "ligo-install",
+    "date": "2023-11-01",
+    "title": "Two observatories add 300 m filter cavities",
+    "field": "Interferometry",
+    "text": "The Hanford and Livingston instruments each received a 300 m filter cavity as part of the upgrade.",
+    "source": "https://doi.org/10.1103/PhysRevX.13.041021",
+    "grade": "reported",
+    "offers": [
+      {
+        "metric": "filter_length",
+        "value": 300,
+        "unit": "m",
+        "where": {
+          "setup": "full detector"
+        }
+      }
+    ]
+  },
+  {
+    "type": "trial",
+    "id": "ligo-result",
+    "date": "2023-11-01",
+    "idea": "squeeze",
+    "using": [
+      "bench",
+      "ligo-install"
+    ],
+    "verdict": "pass",
+    "source": "https://doi.org/10.1103/PhysRevX.13.041021",
+    "observed": [
+      {
+        "metric": "noise_reduction",
+        "value": [
+          4,
+          5.8
+        ],
+        "unit": "dB",
+        "where": {
+          "frequency": "near 1 kHz"
+        }
+      },
+      {
+        "metric": "range_gain",
+        "value": [
+          15,
+          18
+        ],
+        "unit": "%",
+        "where": {
+          "baseline": "no squeezing"
+        }
+      }
+    ],
+    "text": "The paper reports 4.0 and 5.8 dB reductions near 1 kHz and a range gain of 15–18%. These intervals span reported effects across instruments."
+  },
+  {
+    "type": "idea",
+    "id": "solar",
+    "date": "2024-01-31",
+    "title": "Scale a tandem cell to a durable module",
+    "kind": "design",
+    "field": "Photovoltaics",
+    "observation": "A tandem module reached 25% on a designated illuminated area. Cell efficiency alone cannot settle performance on a finished roof panel.",
+    "cause": "Interconnection and inactive area can consume the gain of the smaller cells. Degradation could then erase the rest.",
+    "rival": "Similar headline efficiencies may refer to different active areas and different devices.",
+    "test": "On one full module, measure whole-area efficiency and repeat after 1,000 hours of damp heat. Retain at least 90% of initial power.",
+    "source": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2024/oxford-pv-and-fraunhofer-ise-develop-full-sized-tandem-pv-module-with-record-efficiency-of-25-percent.html",
+    "needs": [
+      {
+        "metric": "efficiency",
+        "value": 25.5,
+        "unit": "%",
+        "where": {
+          "basis": "whole module"
+        },
+        "op": ">=",
+        "same": "device"
+      },
+      {
+        "metric": "area",
+        "value": 1.9,
+        "unit": "m²",
+        "where": {
+          "basis": "whole module"
+        },
+        "op": ">=",
+        "same": "device"
+      },
+      {
+        "metric": "power_retention",
+        "value": 90,
+        "unit": "%",
+        "where": {
+          "stress": "1000 h damp heat"
+        },
+        "op": ">=",
+        "same": "device"
+      }
+    ]
+  },
+  {
+    "type": "evidence",
+    "id": "pv24",
+    "date": "2024-01-31",
+    "title": "A 421 W tandem module",
+    "field": "Photovoltaics",
+    "text": "The 1.68 m² module delivered 25% efficiency on a designated illuminated area.",
+    "source": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2024/oxford-pv-and-fraunhofer-ise-develop-full-sized-tandem-pv-module-with-record-efficiency-of-25-percent.html",
+    "grade": "reported",
+    "offers": [
+      {
+        "metric": "area",
+        "value": 1.68,
+        "unit": "m²",
+        "where": {
+          "basis": "whole module"
+        }
+      },
+      {
+        "metric": "efficiency",
+        "value": 25,
+        "unit": "%",
+        "where": {
+          "basis": "designated illuminated area"
+        }
+      }
+    ],
+    "system": "glass24"
+  },
+  {
+    "type": "evidence",
+    "id": "flac",
+    "date": "2024-12-31",
+    "title": "Residual coding in lossless audio",
+    "field": "Audio engineering",
+    "text": "FLAC uses fixed prediction and Rice coding of residuals to preserve samples. A different signal still needs a byte count and a full round trip.",
+    "source": "https://www.rfc-editor.org/rfc/rfc9639.html",
+    "grade": "lead",
+    "offers": []
+  },
+  {
+    "type": "evidence",
+    "id": "pv25",
+    "date": "2025-06-02",
+    "title": "Blade-coated tandem cells reach 27.8%",
+    "field": "Manufacturing",
+    "text": "A scalable deposition method was tested on cells. The published cell measurement cannot establish whole-module efficiency.",
+    "source": "https://www.ise.fraunhofer.de/en/press-media/news/2025/scalable-path-to-produce-perovskite-silicon-tandem-solar-cells.html",
+    "grade": "reported",
+    "offers": [
+      {
+        "metric": "efficiency",
+        "value": 27.8,
+        "unit": "%",
+        "where": {
+          "basis": "cell"
+        }
+      }
+    ],
+    "system": "blade25"
+  },
+  {
+    "type": "evidence",
+    "id": "magic",
+    "date": "2025-06-05",
+    "title": "Stellar interferometry at MAGIC",
+    "field": "Gamma-ray astronomy",
+    "text": "An independent array reports performance and an expansion toward additional baselines. Geometry and timing calibration are specific to the instrument.",
+    "source": "https://arxiv.org/abs/2506.04994",
+    "grade": "lead",
+    "offers": []
+  },
+  {
+    "type": "evidence",
+    "id": "pv26",
+    "date": "2026-06-18",
+    "title": "A full-area 491 W rooftop module",
+    "field": "Module engineering",
+    "text": "A shingled tandem module reports 25.6% over 1.92 m². This entry contains no result for the required damp heat exposure.",
+    "source": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2026/perovskite-silicon-solar-cells-meet-matrix-shingled-interconnection.html",
+    "grade": "reported",
+    "offers": [
+      {
+        "metric": "efficiency",
+        "value": 25.6,
+        "unit": "%",
+        "where": {
+          "basis": "whole module"
+        }
+      },
+      {
+        "metric": "area",
+        "value": 1.92,
+        "unit": "m²",
+        "where": {
+          "basis": "whole module"
+        }
+      }
+    ],
+    "system": "roof491"
+  },
+  {
+    "type": "idea",
+    "id": "mount",
+    "date": "2026-12-28",
+    "title": "Mount a full panel on a light frame",
+    "kind": "design",
+    "field": "Mechanical design",
+    "observation": "Illustrative design constraint. We have area and output measurements but no mass reading for this finished module.",
+    "cause": "The frame and backing could dominate the mass even if the active layer is thin.",
+    "rival": "A smaller area or a different frame might account for a lighter prototype.",
+    "test": "Weigh the same assembled module and check its full area before considering a mechanical trial.",
+    "needs": [
+      {
+        "metric": "area",
+        "value": 1.9,
+        "unit": "m²",
+        "where": {
+          "basis": "whole module"
+        },
+        "op": ">=",
+        "same": "device"
+      },
+      {
+        "metric": "panel_mass",
+        "value": 24,
+        "unit": "kg",
+        "where": {
+          "basis": "finished module"
+        },
+        "op": "<=",
+        "same": "device"
+      }
+    ]
+  },
+  {
+    "type": "idea",
+    "id": "station",
+    "date": "2026-12-28",
+    "title": "Power a remote weather station",
+    "kind": "question",
+    "field": "Field instrumentation",
+    "observation": "Illustrative field project. We can carry one full module. A light unit that loses output in humidity would still strand the station.",
+    "cause": "Packaging trades off mass and moisture protection.",
+    "rival": "Independent reports on two different panels could hide the tradeoff.",
+    "test": "Test the assembled device under a field load after weighing and environmental qualification.",
+    "needs": [
+      {
+        "metric": "area",
+        "value": 1.9,
+        "unit": "m²",
+        "where": {
+          "basis": "whole module"
+        },
+        "op": ">=",
+        "same": "device"
+      },
+      {
+        "metric": "panel_mass",
+        "value": 24000,
+        "unit": "g",
+        "where": {
+          "basis": "finished module"
+        },
+        "op": "<=",
+        "same": "device"
+      },
+      {
+        "metric": "power_retention",
+        "value": 90,
+        "unit": "%",
+        "where": {
+          "stress": "1000 h damp heat"
+        },
+        "op": ">=",
+        "same": "device"
+      }
+    ]
+  },
+  {
+    "type": "idea",
+    "id": "timing",
+    "date": "2026-12-28",
+    "title": "Share a clock across a seismic array",
+    "kind": "discovery",
+    "field": "Field instrumentation",
+    "observation": "Illustrative field question. Independent clocks drift apart at underground stations, obscuring differences in arrival time.",
+    "cause": "Shared frequency and delay calibration could keep the channels aligned through loss of satellite reception.",
+    "rival": "A common trigger may leave unequal cable delays or changing sensor response.",
+    "test": "Send the same pulse through two deployed readouts for a day. Measure worst skew under temperature changes and compare with separate clocks.",
+    "needs": [
+      {
+        "metric": "clock_skew",
+        "value": 100,
+        "unit": "ns",
+        "where": {
+          "facility": "underground test line"
+        },
+        "op": "<="
+      }
+    ]
+  },
+  {
+    "id": "shunyi15-base",
+    "date": "2026-12-28",
+    "study": "air-sensor",
+    "protocol": "best of 20 pairs with all headers",
+    "field": "Telemetry",
+    "method_a": "Separate missing positions",
+    "method_b": "Preserve the exact scale",
+    "metric": "packet_size",
+    "unit": "B",
+    "op": "<=",
+    "target": 96,
+    "case": "shunyi-pm25-15",
+    "arm": "base",
+    "value": 161,
+    "source": "run.c4c88210975c6e98.result",
+    "type": "contrast"
+  },
+  {
+    "id": "shunyi15-a",
+    "date": "2026-12-28",
+    "study": "air-sensor",
+    "protocol": "best of 20 pairs with all headers",
+    "field": "Telemetry",
+    "method_a": "Separate missing positions",
+    "method_b": "Preserve the exact scale",
+    "metric": "packet_size",
+    "unit": "B",
+    "op": "<=",
+    "target": 96,
+    "case": "shunyi-pm25-15",
+    "arm": "a",
+    "value": 144,
+    "source": "recheck.a8ec4874d3bc765fb4c12609.1.test",
+    "type": "contrast"
+  },
+  {
+    "id": "shunyi15-b",
+    "date": "2026-12-28",
+    "study": "air-sensor",
+    "protocol": "best of 20 pairs with all headers",
+    "field": "Telemetry",
+    "method_a": "Separate missing positions",
+    "method_b": "Preserve the exact scale",
+    "metric": "packet_size",
+    "unit": "B",
+    "op": "<=",
+    "target": 96,
+    "case": "shunyi-pm25-15",
+    "arm": "b",
+    "value": 125,
+    "source": "recheck.a8ec4874d3bc765fb4c12609.2.test",
+    "type": "contrast"
+  },
+  {
+    "id": "shunyi15-both",
+    "date": "2026-12-28",
+    "study": "air-sensor",
+    "protocol": "best of 20 pairs with all headers",
+    "field": "Telemetry",
+    "method_a": "Separate missing positions",
+    "method_b": "Preserve the exact scale",
+    "metric": "packet_size",
+    "unit": "B",
+    "op": "<=",
+    "target": 96,
+    "case": "shunyi-pm25-15",
+    "arm": "both",
+    "value": 92,
+    "source": "recheck.a8ec4874d3bc765fb4c12609.3.test",
+    "type": "contrast"
+  }
+]

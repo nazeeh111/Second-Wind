@@ -1,0 +1,14 @@
+{
+  "id": "field-test",
+  "type": "trial",
+  "idea": "seismic-network",
+  "date": "2025-01-11",
+  "using": ["clock-field", "matching-power"],
+  "source": "Illustrative field trial E",
+  "verdict": "fail",
+  "text": "The full assembly missed the synchronization target even though each requirement had earlier support. Investigate unequal cable delays.",
+  "observed": [
+    {"metric": "clock_skew", "value": 112, "unit": "ns", "where": {"environment": "underground"}},
+    {"metric": "power", "value": 1.05, "unit": "W", "where": {"environment": "underground"}}
+  ]
+}

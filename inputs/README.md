@@ -1,0 +1,41 @@
+# Data sources and changes
+
+This folder holds provenance, file digests, an authored mechanism vocabulary and derived term counts. The raw observations and source text are omitted. The files described below are generated or provided locally for replication. To compare with the original downloads, follow [the reproduction guide](../REPRODUCE.md). The input manifests contain hashes of the exact source files we used. Use the original authors' citations if you reuse these data.
+
+## Sensor packets
+
+**Song Chen (2017), [Beijing Multi-Site Air Quality](https://doi.org/10.24432/C5RK5G)**, UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Observations originate with the Beijing Municipal Environmental Monitoring Center and meteorology with the China Meteorological Administration. Retrieved 28 December 2026 via the [CSV mirror](https://github.com/KM-drago/Beijing-Multi-Site-Air-Quality-Data). No endorsement is implied.
+
+Five adapted excerpts store one little-endian signed 16-bit word per reading. The [protocol](../docs/protocol.md) specifies the channel scales and rounding rule. A missing reading becomes −32768. Each station contributes 68 consecutive 128-word packets per channel, in station, column and time order. The last 56 hours of a 365-day year, or 80 of a leap year, do not form another complete packet. The [manifest](packets.json) includes CSV hashes, conversions that changed a numeric value at any precision, counts of missing data and digests for the original two files. The confirmation digest is in [followup.json](../results/followup.json).
+
+| Input | First hour | Stations in source filename order | Packets | Use |
+|---|---|---|---:|---|
+| `train.i16` | 1 March 2013 | First eight | 4,352 | Fit the original pair selectors |
+| `test.i16` | 1 March 2016 | Last four | 2,176 | Original test, later development |
+| `confirmation.i16` | 1 March 2015 | First eight | 4,352 | Held out from the representation and allocation work |
+
+Two additional unused station-years are stored with the same scale and shape for the [chronological experiment](../docs/forward-plan.md). `source.i16` takes the last four stations from March 2014, and `later.i16` the first eight from March 2016. These contribute 2,176 and 4,352 packets. The earlier `confirmation.i16` supplies the intermediate year. [years.json](years.json) includes the additional hashes, UTC-independent source row offsets and grid start times. Exact payload repeats are removed before fitting and evaluation as detailed in the plan.
+
+**Song Chen (2015), [Beijing PM2.5](https://doi.org/10.24432/C5JS49)**, UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The US embassy series was retrieved via [this mirror](https://github.com/jbrownlee/Datasets/blob/master/pollution.csv). `embassy.i16` preserves the whole-unit particulate channel in the first 342 complete packets. There are 43,824 source rows.
+
+**S. De Vito (2008), [Air Quality](https://doi.org/10.24432/C59K5F)**, UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Retrieved via [this CSV mirror](https://github.com/asharvi1/UCI-Air-Quality-Data/blob/master/AirQualityUCI.csv). The mirror has 9,357 dated observations. `italy.i16` contains the first 73 complete packets of each of 13 numeric columns in file order. Source −200 becomes a missing marker. Exact decimal scales and digests are in [external.json](external.json). See [the paired unit experiment](../docs/transfer-plan.md) for the alternative representations.
+
+All seven binary files and the corresponding excerpted examples are adaptations under CC BY 4.0. Encoding is lossless relative to these words, including missing markers. Dates, source precision lost at conversion, and station metadata are not sent over the simulated link.
+
+## Photometry
+
+**ESA (1997), The Hipparcos and Tycho Catalogues, SP-1200**, [Epoch Photometry Annex](https://cdsarc.cds.unistra.fr/ftp/cats/more/HIP/cdroms/docs/vol1/sect2_05.pdf), bibcode 1997HIP...C......0E. Based on data from ESA's Hipparcos mission. This work uses public NStED light curves from the [pinned archive mirror](https://github.com/lordbadri/hipparcos_star_data/tree/85dd29136c942f40d510575999dfa69c215849c9/hip_planet_host_data). NStED was the NASA/IPAC/NExScI Star and Exoplanet Database. The [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html) is operated by Caltech under contract with NASA for the Exoplanet Exploration Program.
+
+photometry.csv (`photometry.csv`) is a numerical extract of 1,019 measurements of nine stars. It retains Hipparcos identifier, barycentric Julian date, magnitude, quality bits and the archive's acceptance flag. We omitted measurement errors because the screen uses equal weight per sampled transit. No time shift, imputation or error weighting was applied. The 982 accepted entries supply the main analysis. [photometry.json](photometry.json) identifies every input by immutable revision, filename and checksum. orbits.csv (`orbits.csv`) contains timing parameters transcribed from [McDonald & Kerins (2018), Table 1](https://arxiv.org/pdf/1803.06187#page=2) with 2,450,000 added to the listed epochs. The [timing check](../docs/epoch-check.md) documents additional numerical inputs and their sources. This project makes no separate licensing claim over the original catalogs.
+
+### Follow-up timing sources
+
+The 28 December schedule extract (`schedule-2026-12-28.json`) contains numerical timing parameters, repeat counts and a timing variation flag for the [nine explicit mappings](../examples/targets.csv). The source was a [planning tool by fran-zuch](https://github.com/fran-zuch/ttv-prioritisation), derived from ExoClock, [snapshot 2c13053f](https://github.com/fran-zuch/ttv-prioritisation/blob/2c13053fb2f486f2268f1b3222816df0e764f583/output/outputs_20261228.csv). The full source had 24,541,340 bytes with SHA-256 `b057d22e88f752e485b9fefd361f636deb6866e17314e8be79f13e9bf246ddec`. Only the timing inputs from the 114 relevant rows were retained, collapsed to nine distinct solutions. The original schedule, prose and rankings are not included. See [ExoClock IV](https://doi.org/10.3847/1538-4365/ae3238) for context.
+
+Earlier parameters (`clock-sources.csv`) are numerical transcriptions of the [HAT-P-2 system parameters](https://academic.oup.com/view-large/20215996) and [WASP-18 discovery parameters](https://orbi.uliege.be/bitstream/2268/28276/1/nature08245.pdf#page=2). The time variables and errors use days. See the [diagnostic and caveats](../docs/clock-audit.md).
+
+## Text and weights
+
+[roles.tsv](roles.tsv) is an authored vocabulary of symptoms, possible remedies, rivals and follow-up measurements. [vocabulary.json](vocabulary.json) contains aggregate term counts prepared from a [fixed snapshot of arXiv metadata](https://github.com/jiyoung98/arXiv_metadata/tree/bb261cb3f67f04c1c893480842fffbdc6e28bcc5). See [arXiv metadata guidance](https://info.arxiv.org/help/oa/index.html) and [the model cards](../docs/models.md). The source abstracts are not bundled. The [weight license](../secondwind/data/models/LICENSE.md) covers only original weights and the authored vocabulary.
+
+The [Methodology Inspiration Retrieval dataset](https://github.com/Anikethh/Methodology-Inspiration-Retrieval/tree/5a793828a6894856123819cefa637b3e21bd5477) from [Garikaparthi and colleagues, ACL 2025](https://aclanthology.org/2025.acl-long.1390/) was used only for local evaluation. We collapsed mixed citation contexts and constructed a restricted candidate pool. Review the [license](https://github.com/Anikethh/Methodology-Inspiration-Retrieval/blob/5a793828a6894856123819cefa637b3e21bd5477/LICENSE) and [third-party notices](https://github.com/Anikethh/Methodology-Inspiration-Retrieval/blob/5a793828a6894856123819cefa637b3e21bd5477/THIRD_PARTY_NOTICES.md) before optionally retrieving those files. Original contributions are covered by [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Different terms apply to other material, including [CC BY-NC 2.0](https://creativecommons.org/licenses/by-nc/2.0/) for MultiCite. The release includes aggregate evaluation numbers and no MIR rows, private reviews or weights trained from those labels.

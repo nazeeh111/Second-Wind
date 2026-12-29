@@ -1,0 +1,32 @@
+{
+  "embassy.original": {
+    "eligible": 115,
+    "active_scale": 0,
+    "no_scale": 115
+  },
+  "embassy.changed": {
+    "eligible": 122,
+    "active_scale": 122,
+    "no_scale": 0
+  },
+  "italy.original": {
+    "eligible": 356,
+    "active_scale": 0,
+    "no_scale": 356
+  },
+  "italy.changed": {
+    "eligible": 361,
+    "active_scale": 232,
+    "no_scale": 129
+  },
+  "normalized.original": {
+    "eligible": 799,
+    "active_scale": 778,
+    "no_scale": 21
+  },
+  "normalized.changed": {
+    "eligible": 614,
+    "active_scale": 550,
+    "no_scale": 64
+  }
+}

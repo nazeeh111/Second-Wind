@@ -1,0 +1,596 @@
+{
+  "stump_feature": "delta_scaled_abs",
+  "threshold": 7.317460317460318,
+  "all": {
+    "n": 799,
+    "slots": 80,
+    "total_interactions": 145,
+    "repair": {
+      "repaired": 80,
+      "interaction": 1,
+      "by_channel": {
+        "CO": 80
+      }
+    },
+    "interaction": {
+      "repaired": 76,
+      "interaction": 76,
+      "by_channel": {
+        "CO": 31,
+        "PM2.5": 45,
+        "PM10": 4
+      }
+    },
+    "smallest_miss": {
+      "repaired": 75,
+      "interaction": 1,
+      "by_channel": {
+        "CO": 73,
+        "PM2.5": 1,
+        "PRES": 2,
+        "DEWP": 2,
+        "TEMP": 2
+      }
+    },
+    "frozen_interaction": {
+      "repaired": 80,
+      "interaction": 4,
+      "by_channel": {
+        "CO": 78,
+        "PM2.5": 2
+      }
+    },
+    "nearest": {
+      "repaired": 75,
+      "interaction": 70,
+      "by_channel": {
+        "PM2.5": 56,
+        "CO": 19,
+        "PM10": 5
+      }
+    },
+    "short": {
+      "repaired": 71,
+      "interaction": 69,
+      "by_channel": {
+        "PM2.5": 50,
+        "CO": 23,
+        "PM10": 7
+      }
+    },
+    "one_feature": {
+      "repaired": 71,
+      "interaction": 29,
+      "by_channel": {
+        "CO": 51,
+        "PM2.5": 26,
+        "PM10": 3
+      }
+    },
+    "engineering": {
+      "repaired": 80,
+      "interaction": 0,
+      "by_channel": {
+        "CO": 80
+      }
+    },
+    "channel_only": {
+      "repaired": 79,
+      "interaction": 13,
+      "by_channel": {
+        "CO": 80
+      }
+    },
+    "by_gaps": {
+      "repaired": 24,
+      "interaction": 12,
+      "by_channel": {
+        "PM2.5": 35,
+        "CO": 25,
+        "PM10": 20
+      }
+    },
+    "near_limit": {
+      "repaired": 0,
+      "interaction": 0,
+      "by_channel": {
+        "PM10": 59,
+        "PM2.5": 21
+      }
+    }
+  },
+  "by_channel": {
+    "CO": {
+      "n": 228,
+      "slots": 23,
+      "total_interactions": 47,
+      "repair": {
+        "repaired": 23,
+        "interaction": 0,
+        "by_channel": {
+          "CO": 23
+        }
+      },
+      "interaction": {
+        "repaired": 22,
+        "interaction": 22,
+        "by_channel": {
+          "CO": 23
+        }
+      },
+      "smallest_miss": {
+        "repaired": 23,
+        "interaction": 0,
+        "by_channel": {
+          "CO": 23
+        }
+      },
+      "frozen_interaction": {
+        "repaired": 23,
+        "interaction": 0,
+        "by_channel": {
+          "CO": 23
+        }
+      },
+      "nearest": {
+        "repaired": 20,
+        "interaction": 16,
+        "by_channel": {
+          "CO": 23
+        }
+      },
+      "short": {
+        "repaired": 21,
+        "interaction": 21,
+        "by_channel": {
+          "CO": 23
+        }
+      },
+      "one_feature": {
+        "repaired": 22,
+        "interaction": 2,
+        "by_channel": {
+          "CO": 23
+        }
+      },
+      "engineering": {
+        "repaired": 23,
+        "interaction": 0,
+        "by_channel": {
+          "CO": 23
+        }
+      },
+      "channel_only": {
+        "repaired": 22,
+        "interaction": 2,
+        "by_channel": {
+          "CO": 23
+        }
+      },
+      "by_gaps": {
+        "repaired": 19,
+        "interaction": 8,
+        "by_channel": {
+          "CO": 23
+        }
+      },
+      "near_limit": {
+        "repaired": 18,
+        "interaction": 18,
+        "by_channel": {
+          "CO": 23
+        }
+      }
+    },
+    "DEWP": {
+      "n": 2,
+      "slots": 1,
+      "total_interactions": 0,
+      "repair": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "DEWP": 1
+        }
+      },
+      "interaction": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "DEWP": 1
+        }
+      },
+      "smallest_miss": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "DEWP": 1
+        }
+      },
+      "frozen_interaction": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "DEWP": 1
+        }
+      },
+      "nearest": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "DEWP": 1
+        }
+      },
+      "short": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "DEWP": 1
+        }
+      },
+      "one_feature": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "DEWP": 1
+        }
+      },
+      "engineering": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "DEWP": 1
+        }
+      },
+      "channel_only": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "DEWP": 1
+        }
+      },
+      "by_gaps": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "DEWP": 1
+        }
+      },
+      "near_limit": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "DEWP": 1
+        }
+      }
+    },
+    "PM10": {
+      "n": 256,
+      "slots": 26,
+      "total_interactions": 10,
+      "repair": {
+        "repaired": 10,
+        "interaction": 10,
+        "by_channel": {
+          "PM10": 26
+        }
+      },
+      "interaction": {
+        "repaired": 10,
+        "interaction": 10,
+        "by_channel": {
+          "PM10": 26
+        }
+      },
+      "smallest_miss": {
+        "repaired": 10,
+        "interaction": 10,
+        "by_channel": {
+          "PM10": 26
+        }
+      },
+      "frozen_interaction": {
+        "repaired": 10,
+        "interaction": 10,
+        "by_channel": {
+          "PM10": 26
+        }
+      },
+      "nearest": {
+        "repaired": 10,
+        "interaction": 10,
+        "by_channel": {
+          "PM10": 26
+        }
+      },
+      "short": {
+        "repaired": 10,
+        "interaction": 10,
+        "by_channel": {
+          "PM10": 26
+        }
+      },
+      "one_feature": {
+        "repaired": 8,
+        "interaction": 8,
+        "by_channel": {
+          "PM10": 26
+        }
+      },
+      "engineering": {
+        "repaired": 10,
+        "interaction": 10,
+        "by_channel": {
+          "PM10": 26
+        }
+      },
+      "channel_only": {
+        "repaired": 2,
+        "interaction": 2,
+        "by_channel": {
+          "PM10": 26
+        }
+      },
+      "by_gaps": {
+        "repaired": 1,
+        "interaction": 1,
+        "by_channel": {
+          "PM10": 26
+        }
+      },
+      "near_limit": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "PM10": 26
+        }
+      }
+    },
+    "PM2.5": {
+      "n": 309,
+      "slots": 31,
+      "total_interactions": 88,
+      "repair": {
+        "repaired": 30,
+        "interaction": 28,
+        "by_channel": {
+          "PM2.5": 31
+        }
+      },
+      "interaction": {
+        "repaired": 30,
+        "interaction": 30,
+        "by_channel": {
+          "PM2.5": 31
+        }
+      },
+      "smallest_miss": {
+        "repaired": 29,
+        "interaction": 27,
+        "by_channel": {
+          "PM2.5": 31
+        }
+      },
+      "frozen_interaction": {
+        "repaired": 31,
+        "interaction": 29,
+        "by_channel": {
+          "PM2.5": 31
+        }
+      },
+      "nearest": {
+        "repaired": 28,
+        "interaction": 27,
+        "by_channel": {
+          "PM2.5": 31
+        }
+      },
+      "short": {
+        "repaired": 27,
+        "interaction": 27,
+        "by_channel": {
+          "PM2.5": 31
+        }
+      },
+      "one_feature": {
+        "repaired": 23,
+        "interaction": 22,
+        "by_channel": {
+          "PM2.5": 31
+        }
+      },
+      "engineering": {
+        "repaired": 29,
+        "interaction": 27,
+        "by_channel": {
+          "PM2.5": 31
+        }
+      },
+      "channel_only": {
+        "repaired": 9,
+        "interaction": 8,
+        "by_channel": {
+          "PM2.5": 31
+        }
+      },
+      "by_gaps": {
+        "repaired": 2,
+        "interaction": 2,
+        "by_channel": {
+          "PM2.5": 31
+        }
+      },
+      "near_limit": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "PM2.5": 31
+        }
+      }
+    },
+    "PRES": {
+      "n": 2,
+      "slots": 1,
+      "total_interactions": 0,
+      "repair": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "PRES": 1
+        }
+      },
+      "interaction": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "PRES": 1
+        }
+      },
+      "smallest_miss": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "PRES": 1
+        }
+      },
+      "frozen_interaction": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "PRES": 1
+        }
+      },
+      "nearest": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "PRES": 1
+        }
+      },
+      "short": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "PRES": 1
+        }
+      },
+      "one_feature": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "PRES": 1
+        }
+      },
+      "engineering": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "PRES": 1
+        }
+      },
+      "channel_only": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "PRES": 1
+        }
+      },
+      "by_gaps": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "PRES": 1
+        }
+      },
+      "near_limit": {
+        "repaired": 0,
+        "interaction": 0,
+        "by_channel": {
+          "PRES": 1
+        }
+      }
+    },
+    "TEMP": {
+      "n": 2,
+      "slots": 1,
+      "total_interactions": 0,
+      "repair": {
+        "repaired": 1,
+        "interaction": 0,
+        "by_channel": {
+          "TEMP": 1
+        }
+      },
+      "interaction": {
+        "repaired": 1,
+        "interaction": 0,
+        "by_channel": {
+          "TEMP": 1
+        }
+      },
+      "smallest_miss": {
+        "repaired": 1,
+        "interaction": 0,
+        "by_channel": {
+          "TEMP": 1
+        }
+      },
+      "frozen_interaction": {
+        "repaired": 1,
+        "interaction": 0,
+        "by_channel": {
+          "TEMP": 1
+        }
+      },
+      "nearest": {
+        "repaired": 1,
+        "interaction": 0,
+        "by_channel": {
+          "TEMP": 1
+        }
+      },
+      "short": {
+        "repaired": 1,
+        "interaction": 0,
+        "by_channel": {
+          "TEMP": 1
+        }
+      },
+      "one_feature": {
+        "repaired": 1,
+        "interaction": 0,
+        "by_channel": {
+          "TEMP": 1
+        }
+      },
+      "engineering": {
+        "repaired": 1,
+        "interaction": 0,
+        "by_channel": {
+          "TEMP": 1
+        }
+      },
+      "channel_only": {
+        "repaired": 1,
+        "interaction": 0,
+        "by_channel": {
+          "TEMP": 1
+        }
+      },
+      "by_gaps": {
+        "repaired": 1,
+        "interaction": 0,
+        "by_channel": {
+          "TEMP": 1
+        }
+      },
+      "near_limit": {
+        "repaired": 1,
+        "interaction": 0,
+        "by_channel": {
+          "TEMP": 1
+        }
+      }
+    }
+  }
+}

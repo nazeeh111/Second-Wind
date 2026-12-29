@@ -1,0 +1,1296 @@
+{
+  "by_budget": {
+    "10": {
+      "eligible": 898,
+      "overlap": 29,
+      "policies": {
+        "all_feedback": {
+          "interaction": 86,
+          "repair": 88
+        },
+        "by_interaction": {
+          "interaction": 89,
+          "repair": 90
+        },
+        "by_repair": {
+          "interaction": 81,
+          "repair": 83
+        },
+        "conditional": {
+          "interaction": 83,
+          "repair": 86
+        },
+        "divisor": {
+          "interaction": 0,
+          "repair": 90
+        },
+        "frozen_margin": {
+          "interaction": 1,
+          "repair": 90
+        },
+        "interaction": {
+          "interaction": 80,
+          "repair": 85
+        },
+        "neighbors": {
+          "interaction": 77,
+          "repair": 85
+        },
+        "repair": {
+          "interaction": 29,
+          "repair": 90
+        },
+        "smallest_miss": {
+          "interaction": 0,
+          "repair": 75
+        },
+        "three_features": {
+          "interaction": 81,
+          "repair": 85
+        },
+        "uncertain": {
+          "interaction": 85,
+          "repair": 86
+        },
+        "uniform_100": {
+          "interaction": 84,
+          "repair": 87
+        },
+        "uniform_101": {
+          "interaction": 84,
+          "repair": 86
+        },
+        "uniform_102": {
+          "interaction": 84,
+          "repair": 86
+        },
+        "uniform_103": {
+          "interaction": 83,
+          "repair": 86
+        },
+        "uniform_104": {
+          "interaction": 85,
+          "repair": 86
+        },
+        "uniform_105": {
+          "interaction": 83,
+          "repair": 85
+        },
+        "uniform_106": {
+          "interaction": 83,
+          "repair": 85
+        },
+        "uniform_107": {
+          "interaction": 84,
+          "repair": 85
+        }
+      },
+      "possibilities": {
+        "interaction": 157,
+        "repair": 381
+      },
+      "slots": 90,
+      "uniform_expected": {
+        "interaction": 15.73497,
+        "repair": 38.18486
+      },
+      "uniform_updates": {
+        "interaction": {
+          "high": 85,
+          "low": 83,
+          "mean": 83.75
+        },
+        "repair": {
+          "high": 87,
+          "low": 85,
+          "mean": 85.75
+        }
+      }
+    },
+    "20": {
+      "eligible": 898,
+      "overlap": 82,
+      "policies": {
+        "all_feedback": {
+          "interaction": 137,
+          "repair": 156
+        },
+        "by_interaction": {
+          "interaction": 138,
+          "repair": 159
+        },
+        "by_repair": {
+          "interaction": 139,
+          "repair": 157
+        },
+        "conditional": {
+          "interaction": 138,
+          "repair": 156
+        },
+        "divisor": {
+          "interaction": 3,
+          "repair": 178
+        },
+        "frozen_margin": {
+          "interaction": 29,
+          "repair": 180
+        },
+        "interaction": {
+          "interaction": 139,
+          "repair": 163
+        },
+        "neighbors": {
+          "interaction": 133,
+          "repair": 160
+        },
+        "repair": {
+          "interaction": 65,
+          "repair": 178
+        },
+        "smallest_miss": {
+          "interaction": 0,
+          "repair": 144
+        },
+        "three_features": {
+          "interaction": 132,
+          "repair": 157
+        },
+        "uncertain": {
+          "interaction": 133,
+          "repair": 152
+        },
+        "uniform_100": {
+          "interaction": 140,
+          "repair": 153
+        },
+        "uniform_101": {
+          "interaction": 137,
+          "repair": 154
+        },
+        "uniform_102": {
+          "interaction": 139,
+          "repair": 158
+        },
+        "uniform_103": {
+          "interaction": 134,
+          "repair": 158
+        },
+        "uniform_104": {
+          "interaction": 138,
+          "repair": 160
+        },
+        "uniform_105": {
+          "interaction": 142,
+          "repair": 157
+        },
+        "uniform_106": {
+          "interaction": 139,
+          "repair": 157
+        },
+        "uniform_107": {
+          "interaction": 139,
+          "repair": 153
+        }
+      },
+      "possibilities": {
+        "interaction": 157,
+        "repair": 381
+      },
+      "slots": 180,
+      "uniform_expected": {
+        "interaction": 31.46993,
+        "repair": 76.36971
+      },
+      "uniform_updates": {
+        "interaction": {
+          "high": 142,
+          "low": 134,
+          "mean": 138.5
+        },
+        "repair": {
+          "high": 160,
+          "low": 153,
+          "mean": 156.25
+        }
+      }
+    },
+    "5": {
+      "eligible": 898,
+      "overlap": 10,
+      "policies": {
+        "all_feedback": {
+          "interaction": 45,
+          "repair": 45
+        },
+        "by_interaction": {
+          "interaction": 45,
+          "repair": 45
+        },
+        "by_repair": {
+          "interaction": 41,
+          "repair": 43
+        },
+        "conditional": {
+          "interaction": 43,
+          "repair": 45
+        },
+        "divisor": {
+          "interaction": 0,
+          "repair": 45
+        },
+        "frozen_margin": {
+          "interaction": 0,
+          "repair": 45
+        },
+        "interaction": {
+          "interaction": 42,
+          "repair": 42
+        },
+        "neighbors": {
+          "interaction": 40,
+          "repair": 41
+        },
+        "repair": {
+          "interaction": 12,
+          "repair": 45
+        },
+        "smallest_miss": {
+          "interaction": 0,
+          "repair": 40
+        },
+        "three_features": {
+          "interaction": 41,
+          "repair": 41
+        },
+        "uncertain": {
+          "interaction": 45,
+          "repair": 45
+        },
+        "uniform_100": {
+          "interaction": 42,
+          "repair": 43
+        },
+        "uniform_101": {
+          "interaction": 42,
+          "repair": 42
+        },
+        "uniform_102": {
+          "interaction": 43,
+          "repair": 43
+        },
+        "uniform_103": {
+          "interaction": 45,
+          "repair": 45
+        },
+        "uniform_104": {
+          "interaction": 42,
+          "repair": 43
+        },
+        "uniform_105": {
+          "interaction": 44,
+          "repair": 44
+        },
+        "uniform_106": {
+          "interaction": 42,
+          "repair": 43
+        },
+        "uniform_107": {
+          "interaction": 41,
+          "repair": 41
+        }
+      },
+      "possibilities": {
+        "interaction": 157,
+        "repair": 381
+      },
+      "slots": 45,
+      "uniform_expected": {
+        "interaction": 7.86748,
+        "repair": 19.09243
+      },
+      "uniform_updates": {
+        "interaction": {
+          "high": 45,
+          "low": 41,
+          "mean": 42.625
+        },
+        "repair": {
+          "high": 45,
+          "low": 41,
+          "mean": 43.0
+        }
+      }
+    },
+    "50": {
+      "eligible": 898,
+      "overlap": 330,
+      "policies": {
+        "all_feedback": {
+          "interaction": 157,
+          "repair": 287
+        },
+        "by_interaction": {
+          "interaction": 157,
+          "repair": 284
+        },
+        "by_repair": {
+          "interaction": 157,
+          "repair": 300
+        },
+        "conditional": {
+          "interaction": 157,
+          "repair": 265
+        },
+        "divisor": {
+          "interaction": 157,
+          "repair": 361
+        },
+        "frozen_margin": {
+          "interaction": 157,
+          "repair": 375
+        },
+        "interaction": {
+          "interaction": 157,
+          "repair": 262
+        },
+        "neighbors": {
+          "interaction": 153,
+          "repair": 265
+        },
+        "repair": {
+          "interaction": 157,
+          "repair": 381
+        },
+        "smallest_miss": {
+          "interaction": 103,
+          "repair": 326
+        },
+        "three_features": {
+          "interaction": 153,
+          "repair": 256
+        },
+        "uncertain": {
+          "interaction": 157,
+          "repair": 298
+        },
+        "uniform_100": {
+          "interaction": 157,
+          "repair": 289
+        },
+        "uniform_101": {
+          "interaction": 157,
+          "repair": 271
+        },
+        "uniform_102": {
+          "interaction": 157,
+          "repair": 300
+        },
+        "uniform_103": {
+          "interaction": 157,
+          "repair": 289
+        },
+        "uniform_104": {
+          "interaction": 157,
+          "repair": 301
+        },
+        "uniform_105": {
+          "interaction": 157,
+          "repair": 287
+        },
+        "uniform_106": {
+          "interaction": 157,
+          "repair": 287
+        },
+        "uniform_107": {
+          "interaction": 157,
+          "repair": 268
+        }
+      },
+      "possibilities": {
+        "interaction": 157,
+        "repair": 381
+      },
+      "slots": 449,
+      "uniform_expected": {
+        "interaction": 78.5,
+        "repair": 190.5
+      },
+      "uniform_updates": {
+        "interaction": {
+          "high": 157,
+          "low": 157,
+          "mean": 157.0
+        },
+        "repair": {
+          "high": 301,
+          "low": 268,
+          "mean": 286.5
+        }
+      }
+    }
+  },
+  "checks": {
+    "conditional_over_declared_comparators": false,
+    "interaction_over_fixed_and_neighbors": false,
+    "interaction_over_repair": true
+  },
+  "freeze_sha256": "f086f909396dcd13ced58485692c2b78a6a444839766a4d8b6866a214eb3137e",
+  "sites": {
+    "Aotizhongxin": {
+      "eligible": 98,
+      "overlap": 4,
+      "policies": {
+        "all_feedback": {
+          "interaction": 10,
+          "repair": 10
+        },
+        "by_interaction": {
+          "interaction": 10,
+          "repair": 10
+        },
+        "by_repair": {
+          "interaction": 10,
+          "repair": 10
+        },
+        "conditional": {
+          "interaction": 10,
+          "repair": 10
+        },
+        "divisor": {
+          "interaction": 0,
+          "repair": 10
+        },
+        "frozen_margin": {
+          "interaction": 0,
+          "repair": 10
+        },
+        "interaction": {
+          "interaction": 9,
+          "repair": 9
+        },
+        "neighbors": {
+          "interaction": 9,
+          "repair": 10
+        },
+        "repair": {
+          "interaction": 4,
+          "repair": 10
+        },
+        "smallest_miss": {
+          "interaction": 0,
+          "repair": 10
+        },
+        "three_features": {
+          "interaction": 9,
+          "repair": 10
+        },
+        "uncertain": {
+          "interaction": 9,
+          "repair": 9
+        },
+        "uniform_100": {
+          "interaction": 10,
+          "repair": 10
+        },
+        "uniform_101": {
+          "interaction": 9,
+          "repair": 9
+        },
+        "uniform_102": {
+          "interaction": 10,
+          "repair": 10
+        },
+        "uniform_103": {
+          "interaction": 10,
+          "repair": 10
+        },
+        "uniform_104": {
+          "interaction": 10,
+          "repair": 10
+        },
+        "uniform_105": {
+          "interaction": 10,
+          "repair": 10
+        },
+        "uniform_106": {
+          "interaction": 10,
+          "repair": 10
+        },
+        "uniform_107": {
+          "interaction": 10,
+          "repair": 10
+        }
+      },
+      "possibilities": {
+        "interaction": 16,
+        "repair": 42
+      },
+      "slots": 10,
+      "uniform_expected": {
+        "interaction": 1.63265,
+        "repair": 4.28571
+      },
+      "uniform_updates": {
+        "interaction": {
+          "high": 10,
+          "low": 9,
+          "mean": 9.875
+        },
+        "repair": {
+          "high": 10,
+          "low": 9,
+          "mean": 9.875
+        }
+      }
+    },
+    "Changping": {
+      "eligible": 131,
+      "overlap": 3,
+      "policies": {
+        "all_feedback": {
+          "interaction": 14,
+          "repair": 14
+        },
+        "by_interaction": {
+          "interaction": 14,
+          "repair": 14
+        },
+        "by_repair": {
+          "interaction": 13,
+          "repair": 13
+        },
+        "conditional": {
+          "interaction": 13,
+          "repair": 13
+        },
+        "divisor": {
+          "interaction": 0,
+          "repair": 14
+        },
+        "frozen_margin": {
+          "interaction": 0,
+          "repair": 14
+        },
+        "interaction": {
+          "interaction": 13,
+          "repair": 13
+        },
+        "neighbors": {
+          "interaction": 13,
+          "repair": 13
+        },
+        "repair": {
+          "interaction": 3,
+          "repair": 14
+        },
+        "smallest_miss": {
+          "interaction": 0,
+          "repair": 11
+        },
+        "three_features": {
+          "interaction": 13,
+          "repair": 13
+        },
+        "uncertain": {
+          "interaction": 14,
+          "repair": 14
+        },
+        "uniform_100": {
+          "interaction": 13,
+          "repair": 13
+        },
+        "uniform_101": {
+          "interaction": 13,
+          "repair": 13
+        },
+        "uniform_102": {
+          "interaction": 13,
+          "repair": 13
+        },
+        "uniform_103": {
+          "interaction": 13,
+          "repair": 13
+        },
+        "uniform_104": {
+          "interaction": 13,
+          "repair": 13
+        },
+        "uniform_105": {
+          "interaction": 13,
+          "repair": 13
+        },
+        "uniform_106": {
+          "interaction": 13,
+          "repair": 13
+        },
+        "uniform_107": {
+          "interaction": 13,
+          "repair": 13
+        }
+      },
+      "possibilities": {
+        "interaction": 29,
+        "repair": 66
+      },
+      "slots": 14,
+      "uniform_expected": {
+        "interaction": 3.09924,
+        "repair": 7.05344
+      },
+      "uniform_updates": {
+        "interaction": {
+          "high": 13,
+          "low": 13,
+          "mean": 13.0
+        },
+        "repair": {
+          "high": 13,
+          "low": 13,
+          "mean": 13.0
+        }
+      }
+    },
+    "Dingling": {
+      "eligible": 103,
+      "overlap": 5,
+      "policies": {
+        "all_feedback": {
+          "interaction": 10,
+          "repair": 11
+        },
+        "by_interaction": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "by_repair": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "conditional": {
+          "interaction": 10,
+          "repair": 11
+        },
+        "divisor": {
+          "interaction": 0,
+          "repair": 11
+        },
+        "frozen_margin": {
+          "interaction": 4,
+          "repair": 11
+        },
+        "interaction": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "neighbors": {
+          "interaction": 9,
+          "repair": 11
+        },
+        "repair": {
+          "interaction": 5,
+          "repair": 11
+        },
+        "smallest_miss": {
+          "interaction": 0,
+          "repair": 11
+        },
+        "three_features": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uncertain": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_100": {
+          "interaction": 10,
+          "repair": 10
+        },
+        "uniform_101": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_102": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_103": {
+          "interaction": 10,
+          "repair": 11
+        },
+        "uniform_104": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_105": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_106": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_107": {
+          "interaction": 10,
+          "repair": 10
+        }
+      },
+      "possibilities": {
+        "interaction": 19,
+        "repair": 41
+      },
+      "slots": 11,
+      "uniform_expected": {
+        "interaction": 2.02913,
+        "repair": 4.37864
+      },
+      "uniform_updates": {
+        "interaction": {
+          "high": 11,
+          "low": 10,
+          "mean": 10.625
+        },
+        "repair": {
+          "high": 11,
+          "low": 10,
+          "mean": 10.75
+        }
+      }
+    },
+    "Dongsi": {
+      "eligible": 123,
+      "overlap": 6,
+      "policies": {
+        "all_feedback": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "by_interaction": {
+          "interaction": 13,
+          "repair": 13
+        },
+        "by_repair": {
+          "interaction": 12,
+          "repair": 12
+        },
+        "conditional": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "divisor": {
+          "interaction": 0,
+          "repair": 13
+        },
+        "frozen_margin": {
+          "interaction": 0,
+          "repair": 13
+        },
+        "interaction": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "neighbors": {
+          "interaction": 12,
+          "repair": 12
+        },
+        "repair": {
+          "interaction": 7,
+          "repair": 13
+        },
+        "smallest_miss": {
+          "interaction": 0,
+          "repair": 12
+        },
+        "three_features": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uncertain": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_100": {
+          "interaction": 13,
+          "repair": 13
+        },
+        "uniform_101": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_102": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_103": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_104": {
+          "interaction": 12,
+          "repair": 12
+        },
+        "uniform_105": {
+          "interaction": 10,
+          "repair": 10
+        },
+        "uniform_106": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_107": {
+          "interaction": 11,
+          "repair": 11
+        }
+      },
+      "possibilities": {
+        "interaction": 22,
+        "repair": 48
+      },
+      "slots": 13,
+      "uniform_expected": {
+        "interaction": 2.3252,
+        "repair": 5.07317
+      },
+      "uniform_updates": {
+        "interaction": {
+          "high": 13,
+          "low": 10,
+          "mean": 11.25
+        },
+        "repair": {
+          "high": 13,
+          "low": 10,
+          "mean": 11.25
+        }
+      }
+    },
+    "Guanyuan": {
+      "eligible": 104,
+      "overlap": 5,
+      "policies": {
+        "all_feedback": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "by_interaction": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "by_repair": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "conditional": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "divisor": {
+          "interaction": 0,
+          "repair": 11
+        },
+        "frozen_margin": {
+          "interaction": 0,
+          "repair": 11
+        },
+        "interaction": {
+          "interaction": 10,
+          "repair": 11
+        },
+        "neighbors": {
+          "interaction": 10,
+          "repair": 11
+        },
+        "repair": {
+          "interaction": 4,
+          "repair": 11
+        },
+        "smallest_miss": {
+          "interaction": 0,
+          "repair": 11
+        },
+        "three_features": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uncertain": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_100": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_101": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_102": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_103": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_104": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_105": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_106": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_107": {
+          "interaction": 11,
+          "repair": 11
+        }
+      },
+      "possibilities": {
+        "interaction": 18,
+        "repair": 42
+      },
+      "slots": 11,
+      "uniform_expected": {
+        "interaction": 1.90385,
+        "repair": 4.44231
+      },
+      "uniform_updates": {
+        "interaction": {
+          "high": 11,
+          "low": 11,
+          "mean": 11.0
+        },
+        "repair": {
+          "high": 11,
+          "low": 11,
+          "mean": 11.0
+        }
+      }
+    },
+    "Gucheng": {
+      "eligible": 114,
+      "overlap": 2,
+      "policies": {
+        "all_feedback": {
+          "interaction": 9,
+          "repair": 11
+        },
+        "by_interaction": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "by_repair": {
+          "interaction": 10,
+          "repair": 10
+        },
+        "conditional": {
+          "interaction": 10,
+          "repair": 11
+        },
+        "divisor": {
+          "interaction": 0,
+          "repair": 11
+        },
+        "frozen_margin": {
+          "interaction": 0,
+          "repair": 12
+        },
+        "interaction": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "neighbors": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "repair": {
+          "interaction": 2,
+          "repair": 12
+        },
+        "smallest_miss": {
+          "interaction": 0,
+          "repair": 6
+        },
+        "three_features": {
+          "interaction": 9,
+          "repair": 11
+        },
+        "uncertain": {
+          "interaction": 10,
+          "repair": 11
+        },
+        "uniform_100": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_101": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_102": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_103": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_104": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_105": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_106": {
+          "interaction": 11,
+          "repair": 11
+        },
+        "uniform_107": {
+          "interaction": 11,
+          "repair": 11
+        }
+      },
+      "possibilities": {
+        "interaction": 13,
+        "repair": 38
+      },
+      "slots": 12,
+      "uniform_expected": {
+        "interaction": 1.36842,
+        "repair": 4.0
+      },
+      "uniform_updates": {
+        "interaction": {
+          "high": 11,
+          "low": 11,
+          "mean": 11.0
+        },
+        "repair": {
+          "high": 11,
+          "low": 11,
+          "mean": 11.0
+        }
+      }
+    },
+    "Huairou": {
+      "eligible": 127,
+      "overlap": 2,
+      "policies": {
+        "all_feedback": {
+          "interaction": 12,
+          "repair": 13
+        },
+        "by_interaction": {
+          "interaction": 12,
+          "repair": 13
+        },
+        "by_repair": {
+          "interaction": 11,
+          "repair": 12
+        },
+        "conditional": {
+          "interaction": 12,
+          "repair": 13
+        },
+        "divisor": {
+          "interaction": 0,
+          "repair": 13
+        },
+        "frozen_margin": {
+          "interaction": 1,
+          "repair": 13
+        },
+        "interaction": {
+          "interaction": 11,
+          "repair": 13
+        },
+        "neighbors": {
+          "interaction": 11,
+          "repair": 13
+        },
+        "repair": {
+          "interaction": 4,
+          "repair": 13
+        },
+        "smallest_miss": {
+          "interaction": 0,
+          "repair": 11
+        },
+        "three_features": {
+          "interaction": 11,
+          "repair": 13
+        },
+        "uncertain": {
+          "interaction": 11,
+          "repair": 12
+        },
+        "uniform_100": {
+          "interaction": 12,
+          "repair": 13
+        },
+        "uniform_101": {
+          "interaction": 12,
+          "repair": 13
+        },
+        "uniform_102": {
+          "interaction": 12,
+          "repair": 13
+        },
+        "uniform_103": {
+          "interaction": 12,
+          "repair": 13
+        },
+        "uniform_104": {
+          "interaction": 12,
+          "repair": 13
+        },
+        "uniform_105": {
+          "interaction": 12,
+          "repair": 13
+        },
+        "uniform_106": {
+          "interaction": 12,
+          "repair": 13
+        },
+        "uniform_107": {
+          "interaction": 12,
+          "repair": 13
+        }
+      },
+      "possibilities": {
+        "interaction": 24,
+        "repair": 63
+      },
+      "slots": 13,
+      "uniform_expected": {
+        "interaction": 2.45669,
+        "repair": 6.44882
+      },
+      "uniform_updates": {
+        "interaction": {
+          "high": 12,
+          "low": 12,
+          "mean": 12.0
+        },
+        "repair": {
+          "high": 13,
+          "low": 13,
+          "mean": 13.0
+        }
+      }
+    },
+    "Nongzhanguan": {
+      "eligible": 98,
+      "overlap": 5,
+      "policies": {
+        "all_feedback": {
+          "interaction": 10,
+          "repair": 10
+        },
+        "by_interaction": {
+          "interaction": 10,
+          "repair": 10
+        },
+        "by_repair": {
+          "interaction": 8,
+          "repair": 9
+        },
+        "conditional": {
+          "interaction": 9,
+          "repair": 10
+        },
+        "divisor": {
+          "interaction": 0,
+          "repair": 10
+        },
+        "frozen_margin": {
+          "interaction": 0,
+          "repair": 10
+        },
+        "interaction": {
+          "interaction": 7,
+          "repair": 9
+        },
+        "neighbors": {
+          "interaction": 7,
+          "repair": 9
+        },
+        "repair": {
+          "interaction": 4,
+          "repair": 10
+        },
+        "smallest_miss": {
+          "interaction": 0,
+          "repair": 10
+        },
+        "three_features": {
+          "interaction": 9,
+          "repair": 9
+        },
+        "uncertain": {
+          "interaction": 9,
+          "repair": 9
+        },
+        "uniform_100": {
+          "interaction": 7,
+          "repair": 9
+        },
+        "uniform_101": {
+          "interaction": 9,
+          "repair": 9
+        },
+        "uniform_102": {
+          "interaction": 8,
+          "repair": 9
+        },
+        "uniform_103": {
+          "interaction": 9,
+          "repair": 10
+        },
+        "uniform_104": {
+          "interaction": 8,
+          "repair": 9
+        },
+        "uniform_105": {
+          "interaction": 9,
+          "repair": 9
+        },
+        "uniform_106": {
+          "interaction": 8,
+          "repair": 9
+        },
+        "uniform_107": {
+          "interaction": 8,
+          "repair": 9
+        }
+      },
+      "possibilities": {
+        "interaction": 16,
+        "repair": 41
+      },
+      "slots": 10,
+      "uniform_expected": {
+        "interaction": 1.63265,
+        "repair": 4.18367
+      },
+      "uniform_updates": {
+        "interaction": {
+          "high": 9,
+          "low": 7,
+          "mean": 8.25
+        },
+        "repair": {
+          "high": 10,
+          "low": 9,
+          "mean": 9.125
+        }
+      }
+    }
+  }
+}

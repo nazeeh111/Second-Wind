@@ -1,0 +1,1580 @@
+{
+  "weights": {
+    "signal": "3f51ae3e66d386a223d362215910ba5999ba75166544092164b630c82f85199e",
+    "interaction": "76f4939cdcb6c9a6b1b4c1462bc6cafe630cfecbbaffe764da5002e2f24a3a0c"
+  },
+  "payload": "abfc7942fc5e5b2b793b9eb76b81059e0f7f1823dec8f06fd582a0637d5d888d",
+  "runtime_zlib": "1.2.12",
+  "primary": {
+    "packets": 2176,
+    "stranded": 1893,
+    "budget": 96,
+    "fixed_pair": "First difference \u2192 Rice coding",
+    "recoverable": 565,
+    "unrecoverable": 1328,
+    "selected": {
+      "Linear predictor \u2192 Rice coding": 82,
+      "First difference \u2192 Rice coding": 944,
+      "First difference \u2192 Block packing": 30,
+      "First difference \u2192 Bit planes + DEFLATE": 384,
+      "Linear predictor \u2192 Block packing": 36,
+      "Linear predictor \u2192 Bit planes + DEFLATE": 205,
+      "First difference \u2192 DEFLATE": 203,
+      "Linear predictor \u2192 DEFLATE": 1,
+      "Previous XOR \u2192 Bit planes + DEFLATE": 6,
+      "First as origin \u2192 DEFLATE": 2
+    },
+    "scores": {
+      "interaction": {
+        "hits": 550,
+        "misses": 1343,
+        "rate": 0.290544,
+        "regret_bytes": 0.7781,
+        "fraction_of_recoverable": 0.973451,
+        "extra_wins": 0,
+        "extra_losses": 0
+      },
+      "signal": {
+        "hits": 555,
+        "misses": 1338,
+        "rate": 0.293185,
+        "regret_bytes": 0.5473,
+        "fraction_of_recoverable": 0.982301,
+        "extra_wins": 3,
+        "extra_losses": 8
+      },
+      "add": {
+        "hits": 96,
+        "misses": 1797,
+        "rate": 0.050713,
+        "regret_bytes": 10.9028,
+        "fraction_of_recoverable": 0.169912,
+        "extra_wins": 458,
+        "extra_losses": 4
+      },
+      "prefix": {
+        "hits": 524,
+        "misses": 1369,
+        "rate": 0.276809,
+        "regret_bytes": 9.9488,
+        "fraction_of_recoverable": 0.927434,
+        "extra_wins": 33,
+        "extra_losses": 7
+      },
+      "fixed": {
+        "hits": 489,
+        "misses": 1404,
+        "rate": 0.25832,
+        "regret_bytes": 22.122,
+        "fraction_of_recoverable": 0.865487,
+        "extra_wins": 61,
+        "extra_losses": 0
+      },
+      "oracle": {
+        "hits": 565,
+        "misses": 1328,
+        "rate": 0.298468,
+        "regret_bytes": 0.0,
+        "fraction_of_recoverable": 1.0,
+        "extra_wins": 0,
+        "extra_losses": 15
+      },
+      "uniform": {
+        "hits": 61.65,
+        "misses": 1831.35,
+        "rate": 0.032567,
+        "regret_bytes": 43.4214,
+        "fraction_of_recoverable": 0.109115,
+        "extra_wins": null,
+        "extra_losses": null
+      }
+    }
+  },
+  "shuffled": {
+    "packets": 2176,
+    "stranded": 1904,
+    "budget": 96,
+    "fixed_pair": "First difference \u2192 Rice coding",
+    "recoverable": 146,
+    "unrecoverable": 1758,
+    "selected": {
+      "First difference \u2192 Rice coding": 1103,
+      "First difference \u2192 Bit planes + DEFLATE": 311,
+      "First difference \u2192 Block packing": 5,
+      "Linear predictor \u2192 Block packing": 77,
+      "Linear predictor \u2192 Bit planes + DEFLATE": 164,
+      "First difference \u2192 DEFLATE": 149,
+      "Previous XOR \u2192 Bit planes + DEFLATE": 83,
+      "First as origin \u2192 DEFLATE": 12
+    },
+    "scores": {
+      "interaction": {
+        "hits": 95,
+        "misses": 1809,
+        "rate": 0.049895,
+        "regret_bytes": 9.9422,
+        "fraction_of_recoverable": 0.650685,
+        "extra_wins": 0,
+        "extra_losses": 0
+      },
+      "signal": {
+        "hits": 95,
+        "misses": 1809,
+        "rate": 0.049895,
+        "regret_bytes": 8.9947,
+        "fraction_of_recoverable": 0.650685,
+        "extra_wins": 0,
+        "extra_losses": 0
+      },
+      "add": {
+        "hits": 48,
+        "misses": 1856,
+        "rate": 0.02521,
+        "regret_bytes": 15.1276,
+        "fraction_of_recoverable": 0.328767,
+        "extra_wins": 47,
+        "extra_losses": 0
+      },
+      "prefix": {
+        "hits": 132,
+        "misses": 1772,
+        "rate": 0.069328,
+        "regret_bytes": 7.3241,
+        "fraction_of_recoverable": 0.90411,
+        "extra_wins": 5,
+        "extra_losses": 42
+      },
+      "fixed": {
+        "hits": 95,
+        "misses": 1809,
+        "rate": 0.049895,
+        "regret_bytes": 14.3818,
+        "fraction_of_recoverable": 0.650685,
+        "extra_wins": 0,
+        "extra_losses": 0
+      },
+      "oracle": {
+        "hits": 146,
+        "misses": 1758,
+        "rate": 0.076681,
+        "regret_bytes": 0.0,
+        "fraction_of_recoverable": 1.0,
+        "extra_wins": 0,
+        "extra_losses": 51
+      },
+      "uniform": {
+        "hits": 14.45,
+        "misses": 1889.55,
+        "rate": 0.007589,
+        "regret_bytes": 35.683,
+        "fraction_of_recoverable": 0.098973,
+        "extra_wins": null,
+        "extra_losses": null
+      }
+    }
+  },
+  "by_budget": [
+    {
+      "packets": 2176,
+      "stranded": 1908,
+      "budget": 64,
+      "fixed_pair": "First difference \u2192 Rice coding",
+      "recoverable": 0,
+      "unrecoverable": 1908,
+      "selected": {
+        "Linear predictor \u2192 Rice coding": 82,
+        "First difference \u2192 Rice coding": 955,
+        "First difference \u2192 Block packing": 34,
+        "First difference \u2192 Bit planes + DEFLATE": 384,
+        "Linear predictor \u2192 Block packing": 36,
+        "Linear predictor \u2192 Bit planes + DEFLATE": 205,
+        "First difference \u2192 DEFLATE": 203,
+        "Linear predictor \u2192 DEFLATE": 1,
+        "Previous XOR \u2192 Bit planes + DEFLATE": 6,
+        "First as origin \u2192 DEFLATE": 2
+      },
+      "scores": {
+        "interaction": {
+          "hits": 0,
+          "misses": 1908,
+          "rate": 0.0,
+          "regret_bytes": 0.7762,
+          "fraction_of_recoverable": null,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "signal": {
+          "hits": 0,
+          "misses": 1908,
+          "rate": 0.0,
+          "regret_bytes": 0.5802,
+          "fraction_of_recoverable": null,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "add": {
+          "hits": 0,
+          "misses": 1908,
+          "rate": 0.0,
+          "regret_bytes": 10.9544,
+          "fraction_of_recoverable": null,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "prefix": {
+          "hits": 0,
+          "misses": 1908,
+          "rate": 0.0,
+          "regret_bytes": 9.9009,
+          "fraction_of_recoverable": null,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "fixed": {
+          "hits": 0,
+          "misses": 1908,
+          "rate": 0.0,
+          "regret_bytes": 21.9853,
+          "fraction_of_recoverable": null,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "oracle": {
+          "hits": 0,
+          "misses": 1908,
+          "rate": 0.0,
+          "regret_bytes": 0.0,
+          "fraction_of_recoverable": null,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "uniform": {
+          "hits": 0.0,
+          "misses": 1908.0,
+          "rate": 0.0,
+          "regret_bytes": 43.317,
+          "fraction_of_recoverable": null,
+          "extra_wins": null,
+          "extra_losses": null
+        }
+      }
+    },
+    {
+      "packets": 2176,
+      "stranded": 1893,
+      "budget": 96,
+      "fixed_pair": "First difference \u2192 Rice coding",
+      "recoverable": 565,
+      "unrecoverable": 1328,
+      "selected": {
+        "Linear predictor \u2192 Rice coding": 82,
+        "First difference \u2192 Rice coding": 944,
+        "First difference \u2192 Block packing": 30,
+        "First difference \u2192 Bit planes + DEFLATE": 384,
+        "Linear predictor \u2192 Block packing": 36,
+        "Linear predictor \u2192 Bit planes + DEFLATE": 205,
+        "First difference \u2192 DEFLATE": 203,
+        "Linear predictor \u2192 DEFLATE": 1,
+        "Previous XOR \u2192 Bit planes + DEFLATE": 6,
+        "First as origin \u2192 DEFLATE": 2
+      },
+      "scores": {
+        "interaction": {
+          "hits": 550,
+          "misses": 1343,
+          "rate": 0.290544,
+          "regret_bytes": 0.7781,
+          "fraction_of_recoverable": 0.973451,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "signal": {
+          "hits": 555,
+          "misses": 1338,
+          "rate": 0.293185,
+          "regret_bytes": 0.5473,
+          "fraction_of_recoverable": 0.982301,
+          "extra_wins": 3,
+          "extra_losses": 8
+        },
+        "add": {
+          "hits": 96,
+          "misses": 1797,
+          "rate": 0.050713,
+          "regret_bytes": 10.9028,
+          "fraction_of_recoverable": 0.169912,
+          "extra_wins": 458,
+          "extra_losses": 4
+        },
+        "prefix": {
+          "hits": 524,
+          "misses": 1369,
+          "rate": 0.276809,
+          "regret_bytes": 9.9488,
+          "fraction_of_recoverable": 0.927434,
+          "extra_wins": 33,
+          "extra_losses": 7
+        },
+        "fixed": {
+          "hits": 489,
+          "misses": 1404,
+          "rate": 0.25832,
+          "regret_bytes": 22.122,
+          "fraction_of_recoverable": 0.865487,
+          "extra_wins": 61,
+          "extra_losses": 0
+        },
+        "oracle": {
+          "hits": 565,
+          "misses": 1328,
+          "rate": 0.298468,
+          "regret_bytes": 0.0,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 15
+        },
+        "uniform": {
+          "hits": 61.65,
+          "misses": 1831.35,
+          "rate": 0.032567,
+          "regret_bytes": 43.4214,
+          "fraction_of_recoverable": 0.109115,
+          "extra_wins": null,
+          "extra_losses": null
+        }
+      }
+    },
+    {
+      "packets": 2176,
+      "stranded": 1494,
+      "budget": 128,
+      "fixed_pair": "First difference \u2192 Block packing",
+      "recoverable": 779,
+      "unrecoverable": 715,
+      "selected": {
+        "Linear predictor \u2192 Rice coding": 57,
+        "First difference \u2192 Rice coding": 644,
+        "First difference \u2192 Block packing": 29,
+        "First difference \u2192 Bit planes + DEFLATE": 373,
+        "Linear predictor \u2192 Block packing": 36,
+        "Linear predictor \u2192 Bit planes + DEFLATE": 196,
+        "First difference \u2192 DEFLATE": 150,
+        "Linear predictor \u2192 DEFLATE": 1,
+        "Previous XOR \u2192 Bit planes + DEFLATE": 6,
+        "First as origin \u2192 DEFLATE": 2
+      },
+      "scores": {
+        "interaction": {
+          "hits": 767,
+          "misses": 727,
+          "rate": 0.513387,
+          "regret_bytes": 0.9009,
+          "fraction_of_recoverable": 0.984596,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "signal": {
+          "hits": 776,
+          "misses": 718,
+          "rate": 0.519411,
+          "regret_bytes": 0.5837,
+          "fraction_of_recoverable": 0.996149,
+          "extra_wins": 0,
+          "extra_losses": 9
+        },
+        "add": {
+          "hits": 736,
+          "misses": 758,
+          "rate": 0.492637,
+          "regret_bytes": 10.2296,
+          "fraction_of_recoverable": 0.944801,
+          "extra_wins": 41,
+          "extra_losses": 10
+        },
+        "prefix": {
+          "hits": 711,
+          "misses": 783,
+          "rate": 0.475904,
+          "regret_bytes": 10.923,
+          "fraction_of_recoverable": 0.912709,
+          "extra_wins": 62,
+          "extra_losses": 6
+        },
+        "fixed": {
+          "hits": 690,
+          "misses": 804,
+          "rate": 0.461847,
+          "regret_bytes": 19.67,
+          "fraction_of_recoverable": 0.885751,
+          "extra_wins": 78,
+          "extra_losses": 1
+        },
+        "oracle": {
+          "hits": 779,
+          "misses": 715,
+          "rate": 0.521419,
+          "regret_bytes": 0.0,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 12
+        },
+        "uniform": {
+          "hits": 207.45,
+          "misses": 1286.55,
+          "rate": 0.138855,
+          "regret_bytes": 44.0285,
+          "fraction_of_recoverable": 0.266303,
+          "extra_wins": null,
+          "extra_losses": null
+        }
+      }
+    },
+    {
+      "packets": 2176,
+      "stranded": 680,
+      "budget": 160,
+      "fixed_pair": "First difference \u2192 Rice coding",
+      "recoverable": 235,
+      "unrecoverable": 445,
+      "selected": {
+        "Linear predictor \u2192 Rice coding": 6,
+        "First difference \u2192 Rice coding": 290,
+        "Linear predictor \u2192 Block packing": 8,
+        "Linear predictor \u2192 Bit planes + DEFLATE": 4,
+        "First difference \u2192 Bit planes + DEFLATE": 321,
+        "First difference \u2192 Block packing": 2,
+        "Previous XOR \u2192 Bit planes + DEFLATE": 5,
+        "First difference \u2192 DEFLATE": 43,
+        "First as origin \u2192 DEFLATE": 1
+      },
+      "scores": {
+        "interaction": {
+          "hits": 230,
+          "misses": 450,
+          "rate": 0.338235,
+          "regret_bytes": 0.8397,
+          "fraction_of_recoverable": 0.978723,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "signal": {
+          "hits": 231,
+          "misses": 449,
+          "rate": 0.339706,
+          "regret_bytes": 0.7,
+          "fraction_of_recoverable": 0.982979,
+          "extra_wins": 1,
+          "extra_losses": 2
+        },
+        "add": {
+          "hits": 107,
+          "misses": 573,
+          "rate": 0.157353,
+          "regret_bytes": 8.0221,
+          "fraction_of_recoverable": 0.455319,
+          "extra_wins": 123,
+          "extra_losses": 0
+        },
+        "prefix": {
+          "hits": 200,
+          "misses": 480,
+          "rate": 0.294118,
+          "regret_bytes": 13.6206,
+          "fraction_of_recoverable": 0.851064,
+          "extra_wins": 30,
+          "extra_losses": 0
+        },
+        "fixed": {
+          "hits": 190,
+          "misses": 490,
+          "rate": 0.279412,
+          "regret_bytes": 18.0529,
+          "fraction_of_recoverable": 0.808511,
+          "extra_wins": 40,
+          "extra_losses": 0
+        },
+        "oracle": {
+          "hits": 235,
+          "misses": 445,
+          "rate": 0.345588,
+          "regret_bytes": 0.0,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 5
+        },
+        "uniform": {
+          "hits": 46.55,
+          "misses": 633.45,
+          "rate": 0.068456,
+          "regret_bytes": 37.8366,
+          "fraction_of_recoverable": 0.198085,
+          "extra_wins": null,
+          "extra_losses": null
+        }
+      }
+    }
+  ],
+  "by_site": {
+    "Shunyi": {
+      "packets": 544,
+      "stranded": 475,
+      "budget": 96,
+      "fixed_pair": "First difference \u2192 Rice coding",
+      "recoverable": 153,
+      "unrecoverable": 322,
+      "selected": {
+        "Linear predictor \u2192 Rice coding": 27,
+        "First difference \u2192 Rice coding": 211,
+        "First difference \u2192 Block packing": 10,
+        "First difference \u2192 Bit planes + DEFLATE": 113,
+        "Linear predictor \u2192 Block packing": 12,
+        "Linear predictor \u2192 Bit planes + DEFLATE": 48,
+        "First difference \u2192 DEFLATE": 49,
+        "Linear predictor \u2192 DEFLATE": 1,
+        "Previous XOR \u2192 Bit planes + DEFLATE": 3,
+        "First as origin \u2192 DEFLATE": 1
+      },
+      "scores": {
+        "interaction": {
+          "hits": 150,
+          "misses": 325,
+          "rate": 0.315789,
+          "regret_bytes": 0.9411,
+          "fraction_of_recoverable": 0.980392,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "signal": {
+          "hits": 152,
+          "misses": 323,
+          "rate": 0.32,
+          "regret_bytes": 0.6653,
+          "fraction_of_recoverable": 0.993464,
+          "extra_wins": 0,
+          "extra_losses": 2
+        },
+        "add": {
+          "hits": 30,
+          "misses": 445,
+          "rate": 0.063158,
+          "regret_bytes": 10.1663,
+          "fraction_of_recoverable": 0.196078,
+          "extra_wins": 120,
+          "extra_losses": 0
+        },
+        "prefix": {
+          "hits": 143,
+          "misses": 332,
+          "rate": 0.301053,
+          "regret_bytes": 10.5853,
+          "fraction_of_recoverable": 0.934641,
+          "extra_wins": 8,
+          "extra_losses": 1
+        },
+        "fixed": {
+          "hits": 128,
+          "misses": 347,
+          "rate": 0.269474,
+          "regret_bytes": 26.3453,
+          "fraction_of_recoverable": 0.836601,
+          "extra_wins": 22,
+          "extra_losses": 0
+        },
+        "oracle": {
+          "hits": 153,
+          "misses": 322,
+          "rate": 0.322105,
+          "regret_bytes": 0.0,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 3
+        },
+        "uniform": {
+          "hits": 16.15,
+          "misses": 458.85,
+          "rate": 0.034,
+          "regret_bytes": 43.9931,
+          "fraction_of_recoverable": 0.105556,
+          "extra_wins": null,
+          "extra_losses": null
+        }
+      }
+    },
+    "Tiantan": {
+      "packets": 544,
+      "stranded": 475,
+      "budget": 96,
+      "fixed_pair": "First difference \u2192 Rice coding",
+      "recoverable": 148,
+      "unrecoverable": 327,
+      "selected": {
+        "First difference \u2192 Rice coding": 245,
+        "Linear predictor \u2192 Rice coding": 19,
+        "First difference \u2192 Bit planes + DEFLATE": 88,
+        "First difference \u2192 Block packing": 6,
+        "Linear predictor \u2192 Bit planes + DEFLATE": 53,
+        "Linear predictor \u2192 Block packing": 7,
+        "Previous XOR \u2192 Bit planes + DEFLATE": 1,
+        "First difference \u2192 DEFLATE": 56
+      },
+      "scores": {
+        "interaction": {
+          "hits": 144,
+          "misses": 331,
+          "rate": 0.303158,
+          "regret_bytes": 0.6674,
+          "fraction_of_recoverable": 0.972973,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "signal": {
+          "hits": 144,
+          "misses": 331,
+          "rate": 0.303158,
+          "regret_bytes": 0.4926,
+          "fraction_of_recoverable": 0.972973,
+          "extra_wins": 1,
+          "extra_losses": 1
+        },
+        "add": {
+          "hits": 19,
+          "misses": 456,
+          "rate": 0.04,
+          "regret_bytes": 11.4442,
+          "fraction_of_recoverable": 0.128378,
+          "extra_wins": 127,
+          "extra_losses": 2
+        },
+        "prefix": {
+          "hits": 137,
+          "misses": 338,
+          "rate": 0.288421,
+          "regret_bytes": 9.5179,
+          "fraction_of_recoverable": 0.925676,
+          "extra_wins": 9,
+          "extra_losses": 2
+        },
+        "fixed": {
+          "hits": 131,
+          "misses": 344,
+          "rate": 0.275789,
+          "regret_bytes": 20.2126,
+          "fraction_of_recoverable": 0.885135,
+          "extra_wins": 13,
+          "extra_losses": 0
+        },
+        "oracle": {
+          "hits": 148,
+          "misses": 327,
+          "rate": 0.311579,
+          "regret_bytes": 0.0,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 4
+        },
+        "uniform": {
+          "hits": 15.1,
+          "misses": 459.9,
+          "rate": 0.031789,
+          "regret_bytes": 43.0072,
+          "fraction_of_recoverable": 0.102027,
+          "extra_wins": null,
+          "extra_losses": null
+        }
+      }
+    },
+    "Wanliu": {
+      "packets": 544,
+      "stranded": 468,
+      "budget": 96,
+      "fixed_pair": "First difference \u2192 Rice coding",
+      "recoverable": 115,
+      "unrecoverable": 353,
+      "selected": {
+        "First difference \u2192 Rice coding": 242,
+        "Linear predictor \u2192 Rice coding": 17,
+        "First difference \u2192 Block packing": 8,
+        "First difference \u2192 Bit planes + DEFLATE": 91,
+        "Linear predictor \u2192 Bit planes + DEFLATE": 51,
+        "Linear predictor \u2192 Block packing": 10,
+        "Previous XOR \u2192 Bit planes + DEFLATE": 1,
+        "First difference \u2192 DEFLATE": 48
+      },
+      "scores": {
+        "interaction": {
+          "hits": 111,
+          "misses": 357,
+          "rate": 0.237179,
+          "regret_bytes": 0.8312,
+          "fraction_of_recoverable": 0.965217,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "signal": {
+          "hits": 115,
+          "misses": 353,
+          "rate": 0.245726,
+          "regret_bytes": 0.5513,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 4
+        },
+        "add": {
+          "hits": 27,
+          "misses": 441,
+          "rate": 0.057692,
+          "regret_bytes": 10.5897,
+          "fraction_of_recoverable": 0.234783,
+          "extra_wins": 84,
+          "extra_losses": 0
+        },
+        "prefix": {
+          "hits": 107,
+          "misses": 361,
+          "rate": 0.228632,
+          "regret_bytes": 10.0919,
+          "fraction_of_recoverable": 0.930435,
+          "extra_wins": 6,
+          "extra_losses": 2
+        },
+        "fixed": {
+          "hits": 99,
+          "misses": 369,
+          "rate": 0.211538,
+          "regret_bytes": 21.2842,
+          "fraction_of_recoverable": 0.86087,
+          "extra_wins": 12,
+          "extra_losses": 0
+        },
+        "oracle": {
+          "hits": 115,
+          "misses": 353,
+          "rate": 0.245726,
+          "regret_bytes": 0.0,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 4
+        },
+        "uniform": {
+          "hits": 15.25,
+          "misses": 452.75,
+          "rate": 0.032585,
+          "regret_bytes": 43.2707,
+          "fraction_of_recoverable": 0.132609,
+          "extra_wins": null,
+          "extra_losses": null
+        }
+      }
+    },
+    "Wanshouxigong": {
+      "packets": 544,
+      "stranded": 475,
+      "budget": 96,
+      "fixed_pair": "First difference \u2192 Rice coding",
+      "recoverable": 149,
+      "unrecoverable": 326,
+      "selected": {
+        "First difference \u2192 Rice coding": 246,
+        "Linear predictor \u2192 Rice coding": 19,
+        "First difference \u2192 Bit planes + DEFLATE": 92,
+        "First difference \u2192 Block packing": 6,
+        "Linear predictor \u2192 Bit planes + DEFLATE": 53,
+        "Linear predictor \u2192 Block packing": 7,
+        "First difference \u2192 DEFLATE": 50,
+        "Previous XOR \u2192 Bit planes + DEFLATE": 1,
+        "First as origin \u2192 DEFLATE": 1
+      },
+      "scores": {
+        "interaction": {
+          "hits": 145,
+          "misses": 330,
+          "rate": 0.305263,
+          "regret_bytes": 0.6737,
+          "fraction_of_recoverable": 0.973154,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "signal": {
+          "hits": 144,
+          "misses": 331,
+          "rate": 0.303158,
+          "regret_bytes": 0.48,
+          "fraction_of_recoverable": 0.966443,
+          "extra_wins": 2,
+          "extra_losses": 1
+        },
+        "add": {
+          "hits": 20,
+          "misses": 455,
+          "rate": 0.042105,
+          "regret_bytes": 11.4063,
+          "fraction_of_recoverable": 0.134228,
+          "extra_wins": 127,
+          "extra_losses": 2
+        },
+        "prefix": {
+          "hits": 137,
+          "misses": 338,
+          "rate": 0.288421,
+          "regret_bytes": 9.6021,
+          "fraction_of_recoverable": 0.919463,
+          "extra_wins": 10,
+          "extra_losses": 2
+        },
+        "fixed": {
+          "hits": 131,
+          "misses": 344,
+          "rate": 0.275789,
+          "regret_bytes": 20.6337,
+          "fraction_of_recoverable": 0.879195,
+          "extra_wins": 14,
+          "extra_losses": 0
+        },
+        "oracle": {
+          "hits": 149,
+          "misses": 326,
+          "rate": 0.313684,
+          "regret_bytes": 0.0,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 4
+        },
+        "uniform": {
+          "hits": 15.15,
+          "misses": 459.85,
+          "rate": 0.031895,
+          "regret_bytes": 43.4124,
+          "fraction_of_recoverable": 0.101678,
+          "extra_wins": null,
+          "extra_losses": null
+        }
+      }
+    }
+  },
+  "by_channel": {
+    "TEMP": {
+      "packets": 272,
+      "stranded": 272,
+      "budget": 96,
+      "fixed_pair": "First difference \u2192 Rice coding",
+      "recoverable": 101,
+      "unrecoverable": 171,
+      "selected": {
+        "Linear predictor \u2192 Rice coding": 82,
+        "First difference \u2192 Rice coding": 169,
+        "First difference \u2192 Block packing": 15,
+        "First difference \u2192 Bit planes + DEFLATE": 6
+      },
+      "scores": {
+        "interaction": {
+          "hits": 93,
+          "misses": 179,
+          "rate": 0.341912,
+          "regret_bytes": 1.2831,
+          "fraction_of_recoverable": 0.920792,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "signal": {
+          "hits": 96,
+          "misses": 176,
+          "rate": 0.352941,
+          "regret_bytes": 0.5441,
+          "fraction_of_recoverable": 0.950495,
+          "extra_wins": 2,
+          "extra_losses": 5
+        },
+        "add": {
+          "hits": 34,
+          "misses": 238,
+          "rate": 0.125,
+          "regret_bytes": 15.8824,
+          "fraction_of_recoverable": 0.336634,
+          "extra_wins": 59,
+          "extra_losses": 0
+        },
+        "prefix": {
+          "hits": 86,
+          "misses": 186,
+          "rate": 0.316176,
+          "regret_bytes": 4.2206,
+          "fraction_of_recoverable": 0.851485,
+          "extra_wins": 7,
+          "extra_losses": 0
+        },
+        "fixed": {
+          "hits": 78,
+          "misses": 194,
+          "rate": 0.286765,
+          "regret_bytes": 7.5919,
+          "fraction_of_recoverable": 0.772277,
+          "extra_wins": 15,
+          "extra_losses": 0
+        },
+        "oracle": {
+          "hits": 101,
+          "misses": 171,
+          "rate": 0.371324,
+          "regret_bytes": 0.0,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 8
+        },
+        "uniform": {
+          "hits": 8.45,
+          "misses": 263.55,
+          "rate": 0.031066,
+          "regret_bytes": 46.8031,
+          "fraction_of_recoverable": 0.083663,
+          "extra_wins": null,
+          "extra_losses": null
+        }
+      }
+    },
+    "DEWP": {
+      "packets": 272,
+      "stranded": 272,
+      "budget": 96,
+      "fixed_pair": "First difference \u2192 Rice coding",
+      "recoverable": 163,
+      "unrecoverable": 109,
+      "selected": {
+        "First difference \u2192 Rice coding": 251,
+        "First difference \u2192 Block packing": 10,
+        "First difference \u2192 Bit planes + DEFLATE": 11
+      },
+      "scores": {
+        "interaction": {
+          "hits": 163,
+          "misses": 109,
+          "rate": 0.599265,
+          "regret_bytes": 0.1985,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "signal": {
+          "hits": 163,
+          "misses": 109,
+          "rate": 0.599265,
+          "regret_bytes": 0.0147,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "add": {
+          "hits": 6,
+          "misses": 266,
+          "rate": 0.022059,
+          "regret_bytes": 19.9706,
+          "fraction_of_recoverable": 0.03681,
+          "extra_wins": 157,
+          "extra_losses": 0
+        },
+        "prefix": {
+          "hits": 162,
+          "misses": 110,
+          "rate": 0.595588,
+          "regret_bytes": 2.6471,
+          "fraction_of_recoverable": 0.993865,
+          "extra_wins": 1,
+          "extra_losses": 0
+        },
+        "fixed": {
+          "hits": 163,
+          "misses": 109,
+          "rate": 0.599265,
+          "regret_bytes": 5.7279,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "oracle": {
+          "hits": 163,
+          "misses": 109,
+          "rate": 0.599265,
+          "regret_bytes": 0.0,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "uniform": {
+          "hits": 10.45,
+          "misses": 261.55,
+          "rate": 0.038419,
+          "regret_bytes": 48.2603,
+          "fraction_of_recoverable": 0.06411,
+          "extra_wins": null,
+          "extra_losses": null
+        }
+      }
+    },
+    "PRES": {
+      "packets": 272,
+      "stranded": 272,
+      "budget": 96,
+      "fixed_pair": "First difference \u2192 Rice coding",
+      "recoverable": 51,
+      "unrecoverable": 221,
+      "selected": {
+        "Linear predictor \u2192 Block packing": 36,
+        "Linear predictor \u2192 Bit planes + DEFLATE": 205,
+        "First difference \u2192 Bit planes + DEFLATE": 26,
+        "First difference \u2192 DEFLATE": 1,
+        "Linear predictor \u2192 DEFLATE": 1,
+        "First difference \u2192 Block packing": 3
+      },
+      "scores": {
+        "interaction": {
+          "hits": 44,
+          "misses": 228,
+          "rate": 0.161765,
+          "regret_bytes": 1.5221,
+          "fraction_of_recoverable": 0.862745,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "signal": {
+          "hits": 47,
+          "misses": 225,
+          "rate": 0.172794,
+          "regret_bytes": 0.8272,
+          "fraction_of_recoverable": 0.921569,
+          "extra_wins": 0,
+          "extra_losses": 3
+        },
+        "add": {
+          "hits": 6,
+          "misses": 266,
+          "rate": 0.022059,
+          "regret_bytes": 5.1691,
+          "fraction_of_recoverable": 0.117647,
+          "extra_wins": 42,
+          "extra_losses": 4
+        },
+        "prefix": {
+          "hits": 29,
+          "misses": 243,
+          "rate": 0.106618,
+          "regret_bytes": 2.4191,
+          "fraction_of_recoverable": 0.568627,
+          "extra_wins": 22,
+          "extra_losses": 7
+        },
+        "fixed": {
+          "hits": 0,
+          "misses": 272,
+          "rate": 0.0,
+          "regret_bytes": 53.8419,
+          "fraction_of_recoverable": 0.0,
+          "extra_wins": 44,
+          "extra_losses": 0
+        },
+        "oracle": {
+          "hits": 51,
+          "misses": 221,
+          "rate": 0.1875,
+          "regret_bytes": 0.0,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 7
+        },
+        "uniform": {
+          "hits": 2.8,
+          "misses": 269.2,
+          "rate": 0.010294,
+          "regret_bytes": 51.6311,
+          "fraction_of_recoverable": 0.054902,
+          "extra_wins": null,
+          "extra_losses": null
+        }
+      }
+    },
+    "RAIN": {
+      "packets": 272,
+      "stranded": 0,
+      "budget": 96,
+      "fixed_pair": "First difference \u2192 Rice coding"
+    },
+    "WSPM": {
+      "packets": 272,
+      "stranded": 261,
+      "budget": 96,
+      "fixed_pair": "First difference \u2192 Rice coding",
+      "recoverable": 248,
+      "unrecoverable": 13,
+      "selected": {
+        "First difference \u2192 Rice coding": 249,
+        "First difference \u2192 Bit planes + DEFLATE": 11,
+        "First difference \u2192 Block packing": 1
+      },
+      "scores": {
+        "interaction": {
+          "hits": 248,
+          "misses": 13,
+          "rate": 0.950192,
+          "regret_bytes": 0.0958,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "signal": {
+          "hits": 248,
+          "misses": 13,
+          "rate": 0.950192,
+          "regret_bytes": 0.0728,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "add": {
+          "hits": 48,
+          "misses": 213,
+          "rate": 0.183908,
+          "regret_bytes": 17.3602,
+          "fraction_of_recoverable": 0.193548,
+          "extra_wins": 200,
+          "extra_losses": 0
+        },
+        "prefix": {
+          "hits": 246,
+          "misses": 15,
+          "rate": 0.942529,
+          "regret_bytes": 2.8774,
+          "fraction_of_recoverable": 0.991935,
+          "extra_wins": 2,
+          "extra_losses": 0
+        },
+        "fixed": {
+          "hits": 248,
+          "misses": 13,
+          "rate": 0.950192,
+          "regret_bytes": 3.7739,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "oracle": {
+          "hits": 248,
+          "misses": 13,
+          "rate": 0.950192,
+          "regret_bytes": 0.0,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "uniform": {
+          "hits": 39.8,
+          "misses": 221.2,
+          "rate": 0.15249,
+          "regret_bytes": 37.014,
+          "fraction_of_recoverable": 0.160484,
+          "extra_wins": null,
+          "extra_losses": null
+        }
+      }
+    },
+    "PM2.5": {
+      "packets": 272,
+      "stranded": 272,
+      "budget": 96,
+      "fixed_pair": "First difference \u2192 Rice coding",
+      "recoverable": 0,
+      "unrecoverable": 272,
+      "selected": {
+        "First difference \u2192 Bit planes + DEFLATE": 139,
+        "Previous XOR \u2192 Bit planes + DEFLATE": 2,
+        "First difference \u2192 Rice coding": 131
+      },
+      "scores": {
+        "interaction": {
+          "hits": 0,
+          "misses": 272,
+          "rate": 0.0,
+          "regret_bytes": 0.4596,
+          "fraction_of_recoverable": null,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "signal": {
+          "hits": 0,
+          "misses": 272,
+          "rate": 0.0,
+          "regret_bytes": 0.511,
+          "fraction_of_recoverable": null,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "add": {
+          "hits": 0,
+          "misses": 272,
+          "rate": 0.0,
+          "regret_bytes": 7.5919,
+          "fraction_of_recoverable": null,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "prefix": {
+          "hits": 0,
+          "misses": 272,
+          "rate": 0.0,
+          "regret_bytes": 15.9926,
+          "fraction_of_recoverable": null,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "fixed": {
+          "hits": 0,
+          "misses": 272,
+          "rate": 0.0,
+          "regret_bytes": 20.1949,
+          "fraction_of_recoverable": null,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "oracle": {
+          "hits": 0,
+          "misses": 272,
+          "rate": 0.0,
+          "regret_bytes": 0.0,
+          "fraction_of_recoverable": null,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "uniform": {
+          "hits": 0.0,
+          "misses": 272.0,
+          "rate": 0.0,
+          "regret_bytes": 38.3119,
+          "fraction_of_recoverable": null,
+          "extra_wins": null,
+          "extra_losses": null
+        }
+      }
+    },
+    "PM10": {
+      "packets": 272,
+      "stranded": 272,
+      "budget": 96,
+      "fixed_pair": "First difference \u2192 Rice coding",
+      "recoverable": 0,
+      "unrecoverable": 272,
+      "selected": {
+        "First difference \u2192 Bit planes + DEFLATE": 129,
+        "First difference \u2192 Rice coding": 140,
+        "Previous XOR \u2192 Bit planes + DEFLATE": 2,
+        "First difference \u2192 Block packing": 1
+      },
+      "scores": {
+        "interaction": {
+          "hits": 0,
+          "misses": 272,
+          "rate": 0.0,
+          "regret_bytes": 0.5037,
+          "fraction_of_recoverable": null,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "signal": {
+          "hits": 0,
+          "misses": 272,
+          "rate": 0.0,
+          "regret_bytes": 0.5184,
+          "fraction_of_recoverable": null,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "add": {
+          "hits": 0,
+          "misses": 272,
+          "rate": 0.0,
+          "regret_bytes": 8.8088,
+          "fraction_of_recoverable": null,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "prefix": {
+          "hits": 0,
+          "misses": 272,
+          "rate": 0.0,
+          "regret_bytes": 11.4154,
+          "fraction_of_recoverable": null,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "fixed": {
+          "hits": 0,
+          "misses": 272,
+          "rate": 0.0,
+          "regret_bytes": 12.9265,
+          "fraction_of_recoverable": null,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "oracle": {
+          "hits": 0,
+          "misses": 272,
+          "rate": 0.0,
+          "regret_bytes": 0.0,
+          "fraction_of_recoverable": null,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "uniform": {
+          "hits": 0.0,
+          "misses": 272.0,
+          "rate": 0.0,
+          "regret_bytes": 36.6618,
+          "fraction_of_recoverable": null,
+          "extra_wins": null,
+          "extra_losses": null
+        }
+      }
+    },
+    "CO": {
+      "packets": 272,
+      "stranded": 272,
+      "budget": 96,
+      "fixed_pair": "First difference \u2192 Rice coding",
+      "recoverable": 2,
+      "unrecoverable": 270,
+      "selected": {
+        "First difference \u2192 Bit planes + DEFLATE": 62,
+        "First difference \u2192 DEFLATE": 202,
+        "First as origin \u2192 DEFLATE": 2,
+        "First difference \u2192 Rice coding": 4,
+        "Previous XOR \u2192 Bit planes + DEFLATE": 2
+      },
+      "scores": {
+        "interaction": {
+          "hits": 2,
+          "misses": 270,
+          "rate": 0.007353,
+          "regret_bytes": 1.3566,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "signal": {
+          "hits": 1,
+          "misses": 271,
+          "rate": 0.003676,
+          "regret_bytes": 1.3235,
+          "fraction_of_recoverable": 0.5,
+          "extra_wins": 1,
+          "extra_losses": 0
+        },
+        "add": {
+          "hits": 2,
+          "misses": 270,
+          "rate": 0.007353,
+          "regret_bytes": 1.7978,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "prefix": {
+          "hits": 1,
+          "misses": 271,
+          "rate": 0.003676,
+          "regret_bytes": 29.7831,
+          "fraction_of_recoverable": 0.5,
+          "extra_wins": 1,
+          "extra_losses": 0
+        },
+        "fixed": {
+          "hits": 0,
+          "misses": 272,
+          "rate": 0.0,
+          "regret_bytes": 50.0551,
+          "fraction_of_recoverable": 0.0,
+          "extra_wins": 2,
+          "extra_losses": 0
+        },
+        "oracle": {
+          "hits": 2,
+          "misses": 270,
+          "rate": 0.007353,
+          "regret_bytes": 0.0,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "uniform": {
+          "hits": 0.15,
+          "misses": 271.85,
+          "rate": 0.000551,
+          "regret_bytes": 45.0085,
+          "fraction_of_recoverable": 0.075,
+          "extra_wins": null,
+          "extra_losses": null
+        }
+      }
+    }
+  },
+  "by_missing": {
+    "complete": {
+      "packets": 1653,
+      "stranded": 1391,
+      "budget": 96,
+      "fixed_pair": "First difference \u2192 Rice coding",
+      "recoverable": 564,
+      "unrecoverable": 827,
+      "selected": {
+        "Linear predictor \u2192 Rice coding": 82,
+        "First difference \u2192 Rice coding": 944,
+        "Linear predictor \u2192 Block packing": 36,
+        "Linear predictor \u2192 Bit planes + DEFLATE": 205,
+        "First difference \u2192 Bit planes + DEFLATE": 36,
+        "Linear predictor \u2192 DEFLATE": 1,
+        "First difference \u2192 DEFLATE": 85,
+        "First difference \u2192 Block packing": 2
+      },
+      "scores": {
+        "interaction": {
+          "hits": 549,
+          "misses": 842,
+          "rate": 0.39468,
+          "regret_bytes": 0.4651,
+          "fraction_of_recoverable": 0.973404,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "signal": {
+          "hits": 554,
+          "misses": 837,
+          "rate": 0.398275,
+          "regret_bytes": 0.3149,
+          "fraction_of_recoverable": 0.98227,
+          "extra_wins": 3,
+          "extra_losses": 8
+        },
+        "add": {
+          "hits": 95,
+          "misses": 1296,
+          "rate": 0.068296,
+          "regret_bytes": 14.3501,
+          "fraction_of_recoverable": 0.16844,
+          "extra_wins": 458,
+          "extra_losses": 4
+        },
+        "prefix": {
+          "hits": 523,
+          "misses": 868,
+          "rate": 0.375988,
+          "regret_bytes": 2.6995,
+          "fraction_of_recoverable": 0.927305,
+          "extra_wins": 33,
+          "extra_losses": 7
+        },
+        "fixed": {
+          "hits": 489,
+          "misses": 902,
+          "rate": 0.351546,
+          "regret_bytes": 11.9554,
+          "fraction_of_recoverable": 0.867021,
+          "extra_wins": 60,
+          "extra_losses": 0
+        },
+        "oracle": {
+          "hits": 564,
+          "misses": 827,
+          "rate": 0.405464,
+          "regret_bytes": 0.0,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 15
+        },
+        "uniform": {
+          "hits": 61.55,
+          "misses": 1329.45,
+          "rate": 0.044249,
+          "regret_bytes": 44.1212,
+          "fraction_of_recoverable": 0.109131,
+          "extra_wins": null,
+          "extra_losses": null
+        }
+      }
+    },
+    "missing": {
+      "packets": 523,
+      "stranded": 502,
+      "budget": 96,
+      "fixed_pair": "First difference \u2192 Rice coding",
+      "recoverable": 1,
+      "unrecoverable": 501,
+      "selected": {
+        "First difference \u2192 Block packing": 28,
+        "First difference \u2192 Bit planes + DEFLATE": 348,
+        "First difference \u2192 DEFLATE": 118,
+        "Previous XOR \u2192 Bit planes + DEFLATE": 6,
+        "First as origin \u2192 DEFLATE": 2
+      },
+      "scores": {
+        "interaction": {
+          "hits": 1,
+          "misses": 501,
+          "rate": 0.001992,
+          "regret_bytes": 1.6454,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "signal": {
+          "hits": 1,
+          "misses": 501,
+          "rate": 0.001992,
+          "regret_bytes": 1.1912,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "add": {
+          "hits": 1,
+          "misses": 501,
+          "rate": 0.001992,
+          "regret_bytes": 1.3506,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "prefix": {
+          "hits": 1,
+          "misses": 501,
+          "rate": 0.001992,
+          "regret_bytes": 30.0359,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "fixed": {
+          "hits": 0,
+          "misses": 502,
+          "rate": 0.0,
+          "regret_bytes": 50.2928,
+          "fraction_of_recoverable": 0.0,
+          "extra_wins": 1,
+          "extra_losses": 0
+        },
+        "oracle": {
+          "hits": 1,
+          "misses": 501,
+          "rate": 0.001992,
+          "regret_bytes": 0.0,
+          "fraction_of_recoverable": 1.0,
+          "extra_wins": 0,
+          "extra_losses": 0
+        },
+        "uniform": {
+          "hits": 0.1,
+          "misses": 501.9,
+          "rate": 0.000199,
+          "regret_bytes": 41.4823,
+          "fraction_of_recoverable": 0.1,
+          "extra_wins": null,
+          "extra_losses": null
+        }
+      }
+    }
+  }
+}

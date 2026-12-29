@@ -1,0 +1,52 @@
+{
+  "embassy": {
+    "rows": 43824,
+    "packets_per_channel": 342,
+    "columns": [
+      "pm2.5"
+    ],
+    "scale": {
+      "pm2.5": 1
+    },
+    "source": "https://raw.githubusercontent.com/jbrownlee/Datasets/master/pollution.csv",
+    "source_digest": "892e9559205d16d32623135c127a3951c12e46ea1e0b3093e107ce89a9fd60e2",
+    "sha256": "2380aa056d46add5fd9a87a69352985c7d1dc04d27a426e6a50784a2477f9595"
+  },
+  "italy": {
+    "rows": 9357,
+    "packets_per_channel": 73,
+    "columns": [
+      "CO(GT)",
+      "PT08.S1(CO)",
+      "NMHC(GT)",
+      "C6H6(GT)",
+      "PT08.S2(NMHC)",
+      "NOx(GT)",
+      "PT08.S3(NOx)",
+      "NO2(GT)",
+      "PT08.S4(NO2)",
+      "PT08.S5(O3)",
+      "T",
+      "RH",
+      "AH"
+    ],
+    "scale": {
+      "CO(GT)": 10,
+      "PT08.S1(CO)": 1,
+      "NMHC(GT)": 1,
+      "C6H6(GT)": 10,
+      "PT08.S2(NMHC)": 1,
+      "NOx(GT)": 1,
+      "PT08.S3(NOx)": 1,
+      "NO2(GT)": 1,
+      "PT08.S4(NO2)": 1,
+      "PT08.S5(O3)": 1,
+      "T": 10,
+      "RH": 10,
+      "AH": 10000
+    },
+    "source": "https://raw.githubusercontent.com/asharvi1/UCI-Air-Quality-Data/master/AirQualityUCI.csv",
+    "source_digest": "13277ae5d8581e80b7be09d47c7d3d06fe9b8e957078f2cf6e859f955e62f996",
+    "sha256": "d3ca85bf33a4ed014383349f7ce2503ffb177948667d4295ebf23418bc1e088f"
+  }
+}

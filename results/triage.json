@@ -1,0 +1,1296 @@
+{
+  "seen_in_development": 0,
+  "within_test_duplicates": 3,
+  "model": "b46e34c042dd4a5f2edfa4b41451b272bd9de6921154ec6e256721c5e886610b",
+  "budgets": {
+    "5": {
+      "eligible": 799,
+      "slots": 40,
+      "totals": {
+        "repair": 324,
+        "interaction": 145
+      },
+      "methods": {
+        "repair": {
+          "hits": {
+            "repair": 40,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 40
+          }
+        },
+        "interaction": {
+          "hits": {
+            "repair": 39,
+            "interaction": 39
+          },
+          "precision": {
+            "repair": 0.975,
+            "interaction": 0.975
+          },
+          "misses": {
+            "repair": 1,
+            "interaction": 1
+          }
+        },
+        "smallest_miss": {
+          "hits": {
+            "repair": 37,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 0.925,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 3,
+            "interaction": 40
+          }
+        },
+        "scale_first": {
+          "hits": {
+            "repair": 40,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 40
+          }
+        },
+        "frozen_repair": {
+          "hits": {
+            "repair": 40,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 40
+          }
+        },
+        "frozen_interaction": {
+          "hits": {
+            "repair": 40,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 40
+          }
+        }
+      },
+      "expected_uniform": {
+        "repair": 16.2203,
+        "interaction": 7.2591
+      },
+      "overlap": 0
+    },
+    "10": {
+      "eligible": 799,
+      "slots": 80,
+      "totals": {
+        "repair": 324,
+        "interaction": 145
+      },
+      "methods": {
+        "repair": {
+          "hits": {
+            "repair": 80,
+            "interaction": 1
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0125
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 79
+          }
+        },
+        "interaction": {
+          "hits": {
+            "repair": 76,
+            "interaction": 76
+          },
+          "precision": {
+            "repair": 0.95,
+            "interaction": 0.95
+          },
+          "misses": {
+            "repair": 4,
+            "interaction": 4
+          }
+        },
+        "smallest_miss": {
+          "hits": {
+            "repair": 75,
+            "interaction": 1
+          },
+          "precision": {
+            "repair": 0.9375,
+            "interaction": 0.0125
+          },
+          "misses": {
+            "repair": 5,
+            "interaction": 79
+          }
+        },
+        "scale_first": {
+          "hits": {
+            "repair": 80,
+            "interaction": 1
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0125
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 79
+          }
+        },
+        "frozen_repair": {
+          "hits": {
+            "repair": 80,
+            "interaction": 4
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.05
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 76
+          }
+        },
+        "frozen_interaction": {
+          "hits": {
+            "repair": 80,
+            "interaction": 4
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.05
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 76
+          }
+        }
+      },
+      "expected_uniform": {
+        "repair": 32.4406,
+        "interaction": 14.5181
+      },
+      "overlap": 0
+    },
+    "20": {
+      "eligible": 799,
+      "slots": 160,
+      "totals": {
+        "repair": 324,
+        "interaction": 145
+      },
+      "methods": {
+        "repair": {
+          "hits": {
+            "repair": 160,
+            "interaction": 13
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.08125
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 147
+          }
+        },
+        "interaction": {
+          "hits": {
+            "repair": 140,
+            "interaction": 130
+          },
+          "precision": {
+            "repair": 0.875,
+            "interaction": 0.8125
+          },
+          "misses": {
+            "repair": 20,
+            "interaction": 30
+          }
+        },
+        "smallest_miss": {
+          "hits": {
+            "repair": 153,
+            "interaction": 19
+          },
+          "precision": {
+            "repair": 0.95625,
+            "interaction": 0.11875
+          },
+          "misses": {
+            "repair": 7,
+            "interaction": 141
+          }
+        },
+        "scale_first": {
+          "hits": {
+            "repair": 160,
+            "interaction": 6
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0375
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 154
+          }
+        },
+        "frozen_repair": {
+          "hits": {
+            "repair": 160,
+            "interaction": 22
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.1375
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 138
+          }
+        },
+        "frozen_interaction": {
+          "hits": {
+            "repair": 160,
+            "interaction": 22
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.1375
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 138
+          }
+        }
+      },
+      "expected_uniform": {
+        "repair": 64.8811,
+        "interaction": 29.0363
+      },
+      "overlap": 14
+    },
+    "50": {
+      "eligible": 799,
+      "slots": 400,
+      "totals": {
+        "repair": 324,
+        "interaction": 145
+      },
+      "methods": {
+        "repair": {
+          "hits": {
+            "repair": 324,
+            "interaction": 145
+          },
+          "precision": {
+            "repair": 0.81,
+            "interaction": 0.3625
+          },
+          "misses": {
+            "repair": 76,
+            "interaction": 255
+          }
+        },
+        "interaction": {
+          "hits": {
+            "repair": 247,
+            "interaction": 145
+          },
+          "precision": {
+            "repair": 0.6175,
+            "interaction": 0.3625
+          },
+          "misses": {
+            "repair": 153,
+            "interaction": 255
+          }
+        },
+        "smallest_miss": {
+          "hits": {
+            "repair": 292,
+            "interaction": 113
+          },
+          "precision": {
+            "repair": 0.73,
+            "interaction": 0.2825
+          },
+          "misses": {
+            "repair": 108,
+            "interaction": 287
+          }
+        },
+        "scale_first": {
+          "hits": {
+            "repair": 317,
+            "interaction": 140
+          },
+          "precision": {
+            "repair": 0.7925,
+            "interaction": 0.35
+          },
+          "misses": {
+            "repair": 83,
+            "interaction": 260
+          }
+        },
+        "frozen_repair": {
+          "hits": {
+            "repair": 323,
+            "interaction": 144
+          },
+          "precision": {
+            "repair": 0.8075,
+            "interaction": 0.36
+          },
+          "misses": {
+            "repair": 77,
+            "interaction": 256
+          }
+        },
+        "frozen_interaction": {
+          "hits": {
+            "repair": 323,
+            "interaction": 144
+          },
+          "precision": {
+            "repair": 0.8075,
+            "interaction": 0.36
+          },
+          "misses": {
+            "repair": 77,
+            "interaction": 256
+          }
+        }
+      },
+      "expected_uniform": {
+        "repair": 162.2028,
+        "interaction": 72.5907
+      },
+      "overlap": 323
+    }
+  },
+  "distinct": {
+    "eligible": 796,
+    "slots": 80,
+    "totals": {
+      "repair": 323,
+      "interaction": 145
+    },
+    "methods": {
+      "repair": {
+        "hits": {
+          "repair": 80,
+          "interaction": 1
+        },
+        "precision": {
+          "repair": 1.0,
+          "interaction": 0.0125
+        },
+        "misses": {
+          "repair": 0,
+          "interaction": 79
+        }
+      },
+      "interaction": {
+        "hits": {
+          "repair": 76,
+          "interaction": 76
+        },
+        "precision": {
+          "repair": 0.95,
+          "interaction": 0.95
+        },
+        "misses": {
+          "repair": 4,
+          "interaction": 4
+        }
+      },
+      "smallest_miss": {
+        "hits": {
+          "repair": 77,
+          "interaction": 1
+        },
+        "precision": {
+          "repair": 0.9625,
+          "interaction": 0.0125
+        },
+        "misses": {
+          "repair": 3,
+          "interaction": 79
+        }
+      },
+      "scale_first": {
+        "hits": {
+          "repair": 80,
+          "interaction": 1
+        },
+        "precision": {
+          "repair": 1.0,
+          "interaction": 0.0125
+        },
+        "misses": {
+          "repair": 0,
+          "interaction": 79
+        }
+      },
+      "frozen_repair": {
+        "hits": {
+          "repair": 80,
+          "interaction": 4
+        },
+        "precision": {
+          "repair": 1.0,
+          "interaction": 0.05
+        },
+        "misses": {
+          "repair": 0,
+          "interaction": 76
+        }
+      },
+      "frozen_interaction": {
+        "hits": {
+          "repair": 80,
+          "interaction": 4
+        },
+        "precision": {
+          "repair": 1.0,
+          "interaction": 0.05
+        },
+        "misses": {
+          "repair": 0,
+          "interaction": 76
+        }
+      }
+    },
+    "expected_uniform": {
+      "repair": 32.4623,
+      "interaction": 14.5729
+    },
+    "overlap": 0
+  },
+  "sites": {
+    "Aotizhongxin": {
+      "eligible": 113,
+      "slots": 12,
+      "totals": {
+        "repair": 41,
+        "interaction": 14
+      },
+      "methods": {
+        "repair": {
+          "hits": {
+            "repair": 12,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 12
+          }
+        },
+        "interaction": {
+          "hits": {
+            "repair": 9,
+            "interaction": 9
+          },
+          "precision": {
+            "repair": 0.75,
+            "interaction": 0.75
+          },
+          "misses": {
+            "repair": 3,
+            "interaction": 3
+          }
+        },
+        "smallest_miss": {
+          "hits": {
+            "repair": 12,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 12
+          }
+        },
+        "scale_first": {
+          "hits": {
+            "repair": 12,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 12
+          }
+        },
+        "frozen_repair": {
+          "hits": {
+            "repair": 12,
+            "interaction": 1
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.08333
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 11
+          }
+        },
+        "frozen_interaction": {
+          "hits": {
+            "repair": 12,
+            "interaction": 1
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.08333
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 11
+          }
+        }
+      },
+      "expected_uniform": {
+        "repair": 4.354,
+        "interaction": 1.4867
+      },
+      "overlap": 0
+    },
+    "Changping": {
+      "eligible": 99,
+      "slots": 10,
+      "totals": {
+        "repair": 42,
+        "interaction": 23
+      },
+      "methods": {
+        "repair": {
+          "hits": {
+            "repair": 10,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 10
+          }
+        },
+        "interaction": {
+          "hits": {
+            "repair": 10,
+            "interaction": 10
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 1.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 0
+          }
+        },
+        "smallest_miss": {
+          "hits": {
+            "repair": 7,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 0.7,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 3,
+            "interaction": 10
+          }
+        },
+        "scale_first": {
+          "hits": {
+            "repair": 10,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 10
+          }
+        },
+        "frozen_repair": {
+          "hits": {
+            "repair": 10,
+            "interaction": 1
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.1
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 9
+          }
+        },
+        "frozen_interaction": {
+          "hits": {
+            "repair": 10,
+            "interaction": 1
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.1
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 9
+          }
+        }
+      },
+      "expected_uniform": {
+        "repair": 4.2424,
+        "interaction": 2.3232
+      },
+      "overlap": 0
+    },
+    "Dingling": {
+      "eligible": 95,
+      "slots": 10,
+      "totals": {
+        "repair": 41,
+        "interaction": 17
+      },
+      "methods": {
+        "repair": {
+          "hits": {
+            "repair": 10,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 10
+          }
+        },
+        "interaction": {
+          "hits": {
+            "repair": 9,
+            "interaction": 9
+          },
+          "precision": {
+            "repair": 0.9,
+            "interaction": 0.9
+          },
+          "misses": {
+            "repair": 1,
+            "interaction": 1
+          }
+        },
+        "smallest_miss": {
+          "hits": {
+            "repair": 9,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 0.9,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 1,
+            "interaction": 10
+          }
+        },
+        "scale_first": {
+          "hits": {
+            "repair": 10,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 10
+          }
+        },
+        "frozen_repair": {
+          "hits": {
+            "repair": 10,
+            "interaction": 1
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.1
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 9
+          }
+        },
+        "frozen_interaction": {
+          "hits": {
+            "repair": 10,
+            "interaction": 1
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.1
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 9
+          }
+        }
+      },
+      "expected_uniform": {
+        "repair": 4.3158,
+        "interaction": 1.7895
+      },
+      "overlap": 0
+    },
+    "Dongsi": {
+      "eligible": 81,
+      "slots": 9,
+      "totals": {
+        "repair": 30,
+        "interaction": 12
+      },
+      "methods": {
+        "repair": {
+          "hits": {
+            "repair": 9,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 9
+          }
+        },
+        "interaction": {
+          "hits": {
+            "repair": 9,
+            "interaction": 9
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 1.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 0
+          }
+        },
+        "smallest_miss": {
+          "hits": {
+            "repair": 9,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 9
+          }
+        },
+        "scale_first": {
+          "hits": {
+            "repair": 9,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 9
+          }
+        },
+        "frozen_repair": {
+          "hits": {
+            "repair": 9,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 9
+          }
+        },
+        "frozen_interaction": {
+          "hits": {
+            "repair": 9,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 9
+          }
+        }
+      },
+      "expected_uniform": {
+        "repair": 3.3333,
+        "interaction": 1.3333
+      },
+      "overlap": 0
+    },
+    "Guanyuan": {
+      "eligible": 87,
+      "slots": 9,
+      "totals": {
+        "repair": 35,
+        "interaction": 17
+      },
+      "methods": {
+        "repair": {
+          "hits": {
+            "repair": 9,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 9
+          }
+        },
+        "interaction": {
+          "hits": {
+            "repair": 9,
+            "interaction": 9
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 1.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 0
+          }
+        },
+        "smallest_miss": {
+          "hits": {
+            "repair": 9,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 9
+          }
+        },
+        "scale_first": {
+          "hits": {
+            "repair": 9,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 9
+          }
+        },
+        "frozen_repair": {
+          "hits": {
+            "repair": 9,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 9
+          }
+        },
+        "frozen_interaction": {
+          "hits": {
+            "repair": 9,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 9
+          }
+        }
+      },
+      "expected_uniform": {
+        "repair": 3.6207,
+        "interaction": 1.7586
+      },
+      "overlap": 0
+    },
+    "Gucheng": {
+      "eligible": 109,
+      "slots": 11,
+      "totals": {
+        "repair": 39,
+        "interaction": 19
+      },
+      "methods": {
+        "repair": {
+          "hits": {
+            "repair": 11,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 11
+          }
+        },
+        "interaction": {
+          "hits": {
+            "repair": 11,
+            "interaction": 11
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 1.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 0
+          }
+        },
+        "smallest_miss": {
+          "hits": {
+            "repair": 11,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 11
+          }
+        },
+        "scale_first": {
+          "hits": {
+            "repair": 11,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 11
+          }
+        },
+        "frozen_repair": {
+          "hits": {
+            "repair": 11,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 11
+          }
+        },
+        "frozen_interaction": {
+          "hits": {
+            "repair": 11,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 11
+          }
+        }
+      },
+      "expected_uniform": {
+        "repair": 3.9358,
+        "interaction": 1.9174
+      },
+      "overlap": 0
+    },
+    "Huairou": {
+      "eligible": 129,
+      "slots": 13,
+      "totals": {
+        "repair": 61,
+        "interaction": 26
+      },
+      "methods": {
+        "repair": {
+          "hits": {
+            "repair": 13,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 13
+          }
+        },
+        "interaction": {
+          "hits": {
+            "repair": 13,
+            "interaction": 13
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 1.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 0
+          }
+        },
+        "smallest_miss": {
+          "hits": {
+            "repair": 13,
+            "interaction": 1
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.07692
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 12
+          }
+        },
+        "scale_first": {
+          "hits": {
+            "repair": 13,
+            "interaction": 1
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.07692
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 12
+          }
+        },
+        "frozen_repair": {
+          "hits": {
+            "repair": 13,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 13
+          }
+        },
+        "frozen_interaction": {
+          "hits": {
+            "repair": 13,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 13
+          }
+        }
+      },
+      "expected_uniform": {
+        "repair": 6.1473,
+        "interaction": 2.6202
+      },
+      "overlap": 0
+    },
+    "Nongzhanguan": {
+      "eligible": 86,
+      "slots": 9,
+      "totals": {
+        "repair": 35,
+        "interaction": 17
+      },
+      "methods": {
+        "repair": {
+          "hits": {
+            "repair": 9,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 9
+          }
+        },
+        "interaction": {
+          "hits": {
+            "repair": 8,
+            "interaction": 8
+          },
+          "precision": {
+            "repair": 0.88889,
+            "interaction": 0.88889
+          },
+          "misses": {
+            "repair": 1,
+            "interaction": 1
+          }
+        },
+        "smallest_miss": {
+          "hits": {
+            "repair": 8,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 0.88889,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 1,
+            "interaction": 9
+          }
+        },
+        "scale_first": {
+          "hits": {
+            "repair": 9,
+            "interaction": 0
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.0
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 9
+          }
+        },
+        "frozen_repair": {
+          "hits": {
+            "repair": 9,
+            "interaction": 1
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.11111
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 8
+          }
+        },
+        "frozen_interaction": {
+          "hits": {
+            "repair": 9,
+            "interaction": 1
+          },
+          "precision": {
+            "repair": 1.0,
+            "interaction": 0.11111
+          },
+          "misses": {
+            "repair": 0,
+            "interaction": 8
+          }
+        }
+      },
+      "expected_uniform": {
+        "repair": 3.6628,
+        "interaction": 1.7791
+      },
+      "overlap": 0
+    }
+  }
+}

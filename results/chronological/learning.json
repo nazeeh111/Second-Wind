@@ -1,0 +1,101 @@
+{
+  "earlier": {
+    "distinct_with_gaps": 424,
+    "duplicate": 1,
+    "eligible": 414,
+    "packets": 2176,
+    "seen_earlier": 0,
+    "seen_other_sites": 0,
+    "with_gaps": 425
+  },
+  "feedback": {
+    "distinct_with_gaps": 818,
+    "duplicate": 5,
+    "eligible": 796,
+    "packets": 4352,
+    "seen_earlier": 0,
+    "seen_other_sites": 0,
+    "with_gaps": 823
+  },
+  "slots": 80,
+  "updates": {
+    "all_feedback": {
+      "interaction": 145,
+      "repair": 323,
+      "reviewed": 796,
+      "sha256": "5f5bb11338a4939f63540a20f7cfe727b735f5f988261afa7767dfcd59824256"
+    },
+    "by_interaction": {
+      "interaction": 61,
+      "repair": 72,
+      "reviewed": 80,
+      "sha256": "e64b1ce8471273f077d17b19f06f15d76ee04eadb32ca20eb9be9f9b4cf214c9"
+    },
+    "by_repair": {
+      "interaction": 13,
+      "repair": 80,
+      "reviewed": 80,
+      "sha256": "498eac0e113bc0696bfd30ae2e6628faffd4a2543ddc40b3c54b5860976cf503"
+    },
+    "conditional": {
+      "interaction": 34,
+      "repair": 80,
+      "reviewed": 80,
+      "sha256": "0da0988e04287554ab0dd697d4bee54438ada908a809a44c56641277cd6e5d4c"
+    },
+    "uncertain": {
+      "interaction": 62,
+      "repair": 76,
+      "reviewed": 80,
+      "sha256": "cdf1a00d1ae8ac79b2a1fbf1f0e8209c9bb730f82ec2bd26aba783fd6170765e"
+    },
+    "uniform_100": {
+      "interaction": 14,
+      "repair": 35,
+      "reviewed": 80,
+      "sha256": "632742a3a5d5dd525ca37abaf67d174ce70cc5d6953ef2860a22ed03b5734eed"
+    },
+    "uniform_101": {
+      "interaction": 19,
+      "repair": 40,
+      "reviewed": 80,
+      "sha256": "8367aaa186d6dec558530f4f26c2a50750467b13c642757e2b9955557036b43d"
+    },
+    "uniform_102": {
+      "interaction": 15,
+      "repair": 35,
+      "reviewed": 80,
+      "sha256": "0954fa54de699fdf02686c636964620f4070a8b509916b58f7346c67f437f7a0"
+    },
+    "uniform_103": {
+      "interaction": 20,
+      "repair": 41,
+      "reviewed": 80,
+      "sha256": "625026241079dfba4374eaf232f35a56265f7f26ce31438786d16128c3c50cda"
+    },
+    "uniform_104": {
+      "interaction": 15,
+      "repair": 29,
+      "reviewed": 80,
+      "sha256": "bf225bbbd866a8e993f436aad9ff97afde6c7fa5922d79347c25f585273597fd"
+    },
+    "uniform_105": {
+      "interaction": 18,
+      "repair": 36,
+      "reviewed": 80,
+      "sha256": "8354ce427f4aac19dd36aeae8be34914d5db99633314e409584dd414a7aa319a"
+    },
+    "uniform_106": {
+      "interaction": 15,
+      "repair": 38,
+      "reviewed": 80,
+      "sha256": "4800c3c8558b7538564ea0a9085942a974f984dd6161dd400fe7eeb46461dfb3"
+    },
+    "uniform_107": {
+      "interaction": 14,
+      "repair": 35,
+      "reviewed": 80,
+      "sha256": "2cc48b68b1900294885b183d36ca1f96d8e5db17eee2e8f16ee59f29d6b32e11"
+    }
+  }
+}

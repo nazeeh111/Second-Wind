@@ -1,0 +1,61 @@
+{
+  "origin": "https://raw.githubusercontent.com/lordbadri/hipparcos_star_data/85dd29136c942f40d510575999dfa69c215849c9/hip_planet_host_data/",
+  "source": "ESA SP-1200 (1997) via NStED",
+  "files": {
+    "7562": {
+      "filename": "HIP0007562_1.tbl",
+      "sha256": "586410952638ee11c87f3578b96696e6ae44b5cb99ee221a074e4301dc1d8e4c",
+      "total": 130,
+      "accepted": 130
+    },
+    "11397": {
+      "filename": "HIP0011397_1.tbl",
+      "sha256": "62e37ff32f8e7902edc87d660b3594a060feca6b0ed04322271893f35be5001e",
+      "total": 114,
+      "accepted": 104
+    },
+    "13192": {
+      "filename": "HIP0013192_1.tbl",
+      "sha256": "72dc9d379f350741deebbbff916b9145b8237f1a891b5fbf3e46b6a4b8dcb71a",
+      "total": 142,
+      "accepted": 138
+    },
+    "24323": {
+      "filename": "HIP0024323_1.tbl",
+      "sha256": "ddc09202126deff332a938893d6c0ddd5d95f84088d3d9009da1e4839ba45c2e",
+      "total": 91,
+      "accepted": 88
+    },
+    "29301": {
+      "filename": "HIP0029301_1.tbl",
+      "sha256": "69a443623b2a361fa6276f0896bcd5415f5a92df92dc9524263d18edfcb00c24",
+      "total": 89,
+      "accepted": 87
+    },
+    "57087": {
+      "filename": "HIP0057087_1.tbl",
+      "sha256": "fee976bd26ca30074f8e918b49b3b93f3b184e576eec87f08fdfb9cc5ca9f57b",
+      "total": 52,
+      "accepted": 48
+    },
+    "80076": {
+      "filename": "HIP0080076_1.tbl",
+      "sha256": "d76e2ad2b68bdec909e20cc3515ff71071ac662944e7aaf7c67b5a1a2c093e7a",
+      "total": 127,
+      "accepted": 122
+    },
+    "98505": {
+      "filename": "HIP0098505_1.tbl",
+      "sha256": "9caa3de9ac0d606d0a151b642de90264f472471ef83f0c491cb46d2babefdc67",
+      "total": 185,
+      "accepted": 176
+    },
+    "108859": {
+      "filename": "HIP0108859_1.tbl",
+      "sha256": "0389a38294301dcdef6dce2aeacf6664245ac4bea52217d9fb315b8bd0bff4f6",
+      "total": 89,
+      "accepted": 89
+    }
+  },
+  "extracted_sha256": "db07e0d07801fb28e82d31821f4e5184ca2e0fd65d17ab152007b5881016619a"
+}

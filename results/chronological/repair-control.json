@@ -1,0 +1,593 @@
+{
+  "methods": {
+    "all_feedback": {
+      "10": {
+        "first_repairs": 90,
+        "joint_only": 14,
+        "maximum": 14,
+        "mean_with_random_ties": 14.0,
+        "minimum": 14,
+        "slots": 90,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "20": {
+        "first_repairs": 180,
+        "joint_only": 35,
+        "maximum": 35,
+        "mean_with_random_ties": 35.0,
+        "minimum": 35,
+        "slots": 180,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "5": {
+        "first_repairs": 45,
+        "joint_only": 2,
+        "maximum": 2,
+        "mean_with_random_ties": 2.0,
+        "minimum": 2,
+        "slots": 45,
+        "tie_group": 2,
+        "tie_slots": 1
+      },
+      "50": {
+        "first_repairs": 381,
+        "joint_only": 157,
+        "maximum": 157,
+        "mean_with_random_ties": 157.0,
+        "minimum": 157,
+        "slots": 449,
+        "tie_group": 1,
+        "tie_slots": 1
+      }
+    },
+    "by_interaction": {
+      "10": {
+        "first_repairs": 89,
+        "joint_only": 22,
+        "maximum": 22,
+        "mean_with_random_ties": 22.0,
+        "minimum": 22,
+        "slots": 90,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "20": {
+        "first_repairs": 178,
+        "joint_only": 63,
+        "maximum": 63,
+        "mean_with_random_ties": 63.0,
+        "minimum": 63,
+        "slots": 180,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "5": {
+        "first_repairs": 45,
+        "joint_only": 13,
+        "maximum": 13,
+        "mean_with_random_ties": 13.0,
+        "minimum": 13,
+        "slots": 45,
+        "tie_group": 2,
+        "tie_slots": 1
+      },
+      "50": {
+        "first_repairs": 381,
+        "joint_only": 157,
+        "maximum": 157,
+        "mean_with_random_ties": 157.0,
+        "minimum": 157,
+        "slots": 449,
+        "tie_group": 1,
+        "tie_slots": 1
+      }
+    },
+    "by_repair": {
+      "10": {
+        "first_repairs": 90,
+        "joint_only": 26,
+        "maximum": 26,
+        "mean_with_random_ties": 26.0,
+        "minimum": 26,
+        "slots": 90,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "20": {
+        "first_repairs": 180,
+        "joint_only": 60,
+        "maximum": 60,
+        "mean_with_random_ties": 60.0,
+        "minimum": 60,
+        "slots": 180,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "5": {
+        "first_repairs": 45,
+        "joint_only": 12,
+        "maximum": 12,
+        "mean_with_random_ties": 12.0,
+        "minimum": 12,
+        "slots": 45,
+        "tie_group": 7,
+        "tie_slots": 7
+      },
+      "50": {
+        "first_repairs": 381,
+        "joint_only": 157,
+        "maximum": 157,
+        "mean_with_random_ties": 157.0,
+        "minimum": 157,
+        "slots": 449,
+        "tie_group": 1,
+        "tie_slots": 1
+      }
+    },
+    "conditional": {
+      "10": {
+        "first_repairs": 90,
+        "joint_only": 29,
+        "maximum": 29,
+        "mean_with_random_ties": 29.0,
+        "minimum": 29,
+        "slots": 90,
+        "tie_group": 2,
+        "tie_slots": 1
+      },
+      "20": {
+        "first_repairs": 179,
+        "joint_only": 60,
+        "maximum": 60,
+        "mean_with_random_ties": 60.0,
+        "minimum": 60,
+        "slots": 180,
+        "tie_group": 2,
+        "tie_slots": 1
+      },
+      "5": {
+        "first_repairs": 45,
+        "joint_only": 13,
+        "maximum": 13,
+        "mean_with_random_ties": 12.88889,
+        "minimum": 12,
+        "slots": 45,
+        "tie_group": 9,
+        "tie_slots": 1
+      },
+      "50": {
+        "first_repairs": 380,
+        "joint_only": 157,
+        "maximum": 157,
+        "mean_with_random_ties": 157.0,
+        "minimum": 157,
+        "slots": 449,
+        "tie_group": 1,
+        "tie_slots": 1
+      }
+    },
+    "initial": {
+      "10": {
+        "first_repairs": 90,
+        "joint_only": 29,
+        "maximum": 29,
+        "mean_with_random_ties": 29.0,
+        "minimum": 29,
+        "slots": 90,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "20": {
+        "first_repairs": 178,
+        "joint_only": 65,
+        "maximum": 65,
+        "mean_with_random_ties": 65.0,
+        "minimum": 65,
+        "slots": 180,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "5": {
+        "first_repairs": 45,
+        "joint_only": 12,
+        "maximum": 13,
+        "mean_with_random_ties": 12.33333,
+        "minimum": 12,
+        "slots": 45,
+        "tie_group": 3,
+        "tie_slots": 1
+      },
+      "50": {
+        "first_repairs": 381,
+        "joint_only": 157,
+        "maximum": 157,
+        "mean_with_random_ties": 157.0,
+        "minimum": 157,
+        "slots": 449,
+        "tie_group": 1,
+        "tie_slots": 1
+      }
+    },
+    "uncertain": {
+      "10": {
+        "first_repairs": 90,
+        "joint_only": 25,
+        "maximum": 25,
+        "mean_with_random_ties": 24.5,
+        "minimum": 24,
+        "slots": 90,
+        "tie_group": 2,
+        "tie_slots": 1
+      },
+      "20": {
+        "first_repairs": 179,
+        "joint_only": 65,
+        "maximum": 65,
+        "mean_with_random_ties": 65.0,
+        "minimum": 65,
+        "slots": 180,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "5": {
+        "first_repairs": 45,
+        "joint_only": 10,
+        "maximum": 10,
+        "mean_with_random_ties": 9.75,
+        "minimum": 9,
+        "slots": 45,
+        "tie_group": 4,
+        "tie_slots": 1
+      },
+      "50": {
+        "first_repairs": 379,
+        "joint_only": 157,
+        "maximum": 157,
+        "mean_with_random_ties": 157.0,
+        "minimum": 157,
+        "slots": 449,
+        "tie_group": 1,
+        "tie_slots": 1
+      }
+    },
+    "uniform_100": {
+      "10": {
+        "first_repairs": 90,
+        "joint_only": 33,
+        "maximum": 33,
+        "mean_with_random_ties": 33.0,
+        "minimum": 33,
+        "slots": 90,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "20": {
+        "first_repairs": 179,
+        "joint_only": 61,
+        "maximum": 61,
+        "mean_with_random_ties": 61.0,
+        "minimum": 61,
+        "slots": 180,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "5": {
+        "first_repairs": 45,
+        "joint_only": 14,
+        "maximum": 14,
+        "mean_with_random_ties": 14.0,
+        "minimum": 14,
+        "slots": 45,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "50": {
+        "first_repairs": 381,
+        "joint_only": 157,
+        "maximum": 157,
+        "mean_with_random_ties": 157.0,
+        "minimum": 157,
+        "slots": 449,
+        "tie_group": 1,
+        "tie_slots": 1
+      }
+    },
+    "uniform_101": {
+      "10": {
+        "first_repairs": 90,
+        "joint_only": 30,
+        "maximum": 30,
+        "mean_with_random_ties": 30.0,
+        "minimum": 30,
+        "slots": 90,
+        "tie_group": 2,
+        "tie_slots": 2
+      },
+      "20": {
+        "first_repairs": 178,
+        "joint_only": 55,
+        "maximum": 55,
+        "mean_with_random_ties": 55.0,
+        "minimum": 55,
+        "slots": 180,
+        "tie_group": 4,
+        "tie_slots": 2
+      },
+      "5": {
+        "first_repairs": 45,
+        "joint_only": 17,
+        "maximum": 17,
+        "mean_with_random_ties": 17.0,
+        "minimum": 17,
+        "slots": 45,
+        "tie_group": 16,
+        "tie_slots": 15
+      },
+      "50": {
+        "first_repairs": 381,
+        "joint_only": 157,
+        "maximum": 157,
+        "mean_with_random_ties": 157.0,
+        "minimum": 157,
+        "slots": 449,
+        "tie_group": 1,
+        "tie_slots": 1
+      }
+    },
+    "uniform_102": {
+      "10": {
+        "first_repairs": 90,
+        "joint_only": 22,
+        "maximum": 22,
+        "mean_with_random_ties": 22.0,
+        "minimum": 22,
+        "slots": 90,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "20": {
+        "first_repairs": 180,
+        "joint_only": 50,
+        "maximum": 50,
+        "mean_with_random_ties": 50.0,
+        "minimum": 50,
+        "slots": 180,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "5": {
+        "first_repairs": 45,
+        "joint_only": 13,
+        "maximum": 13,
+        "mean_with_random_ties": 12.0,
+        "minimum": 11,
+        "slots": 45,
+        "tie_group": 8,
+        "tie_slots": 4
+      },
+      "50": {
+        "first_repairs": 381,
+        "joint_only": 157,
+        "maximum": 157,
+        "mean_with_random_ties": 157.0,
+        "minimum": 157,
+        "slots": 449,
+        "tie_group": 1,
+        "tie_slots": 1
+      }
+    },
+    "uniform_103": {
+      "10": {
+        "first_repairs": 90,
+        "joint_only": 24,
+        "maximum": 24,
+        "mean_with_random_ties": 23.33333,
+        "minimum": 23,
+        "slots": 90,
+        "tie_group": 3,
+        "tie_slots": 1
+      },
+      "20": {
+        "first_repairs": 179,
+        "joint_only": 48,
+        "maximum": 48,
+        "mean_with_random_ties": 48.0,
+        "minimum": 48,
+        "slots": 180,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "5": {
+        "first_repairs": 45,
+        "joint_only": 10,
+        "maximum": 10,
+        "mean_with_random_ties": 10.0,
+        "minimum": 10,
+        "slots": 45,
+        "tie_group": 2,
+        "tie_slots": 1
+      },
+      "50": {
+        "first_repairs": 381,
+        "joint_only": 157,
+        "maximum": 157,
+        "mean_with_random_ties": 157.0,
+        "minimum": 157,
+        "slots": 449,
+        "tie_group": 1,
+        "tie_slots": 1
+      }
+    },
+    "uniform_104": {
+      "10": {
+        "first_repairs": 90,
+        "joint_only": 27,
+        "maximum": 27,
+        "mean_with_random_ties": 27.0,
+        "minimum": 27,
+        "slots": 90,
+        "tie_group": 2,
+        "tie_slots": 2
+      },
+      "20": {
+        "first_repairs": 178,
+        "joint_only": 64,
+        "maximum": 64,
+        "mean_with_random_ties": 64.0,
+        "minimum": 64,
+        "slots": 180,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "5": {
+        "first_repairs": 45,
+        "joint_only": 9,
+        "maximum": 9,
+        "mean_with_random_ties": 9.0,
+        "minimum": 9,
+        "slots": 45,
+        "tie_group": 3,
+        "tie_slots": 3
+      },
+      "50": {
+        "first_repairs": 380,
+        "joint_only": 157,
+        "maximum": 157,
+        "mean_with_random_ties": 157.0,
+        "minimum": 157,
+        "slots": 449,
+        "tie_group": 1,
+        "tie_slots": 1
+      }
+    },
+    "uniform_105": {
+      "10": {
+        "first_repairs": 90,
+        "joint_only": 18,
+        "maximum": 18,
+        "mean_with_random_ties": 18.0,
+        "minimum": 18,
+        "slots": 90,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "20": {
+        "first_repairs": 178,
+        "joint_only": 50,
+        "maximum": 50,
+        "mean_with_random_ties": 50.0,
+        "minimum": 50,
+        "slots": 180,
+        "tie_group": 5,
+        "tie_slots": 2
+      },
+      "5": {
+        "first_repairs": 45,
+        "joint_only": 4,
+        "maximum": 4,
+        "mean_with_random_ties": 4.0,
+        "minimum": 4,
+        "slots": 45,
+        "tie_group": 3,
+        "tie_slots": 1
+      },
+      "50": {
+        "first_repairs": 379,
+        "joint_only": 157,
+        "maximum": 157,
+        "mean_with_random_ties": 157.0,
+        "minimum": 157,
+        "slots": 449,
+        "tie_group": 1,
+        "tie_slots": 1
+      }
+    },
+    "uniform_106": {
+      "10": {
+        "first_repairs": 90,
+        "joint_only": 32,
+        "maximum": 32,
+        "mean_with_random_ties": 32.0,
+        "minimum": 32,
+        "slots": 90,
+        "tie_group": 5,
+        "tie_slots": 5
+      },
+      "20": {
+        "first_repairs": 180,
+        "joint_only": 63,
+        "maximum": 63,
+        "mean_with_random_ties": 63.0,
+        "minimum": 63,
+        "slots": 180,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "5": {
+        "first_repairs": 45,
+        "joint_only": 15,
+        "maximum": 15,
+        "mean_with_random_ties": 14.25,
+        "minimum": 14,
+        "slots": 45,
+        "tie_group": 4,
+        "tie_slots": 1
+      },
+      "50": {
+        "first_repairs": 381,
+        "joint_only": 157,
+        "maximum": 157,
+        "mean_with_random_ties": 157.0,
+        "minimum": 157,
+        "slots": 449,
+        "tie_group": 1,
+        "tie_slots": 1
+      }
+    },
+    "uniform_107": {
+      "10": {
+        "first_repairs": 90,
+        "joint_only": 12,
+        "maximum": 12,
+        "mean_with_random_ties": 12.0,
+        "minimum": 12,
+        "slots": 90,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "20": {
+        "first_repairs": 178,
+        "joint_only": 49,
+        "maximum": 49,
+        "mean_with_random_ties": 49.0,
+        "minimum": 49,
+        "slots": 180,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "5": {
+        "first_repairs": 45,
+        "joint_only": 2,
+        "maximum": 2,
+        "mean_with_random_ties": 2.0,
+        "minimum": 2,
+        "slots": 45,
+        "tie_group": 1,
+        "tie_slots": 1
+      },
+      "50": {
+        "first_repairs": 380,
+        "joint_only": 157,
+        "maximum": 157,
+        "mean_with_random_ties": 157.0,
+        "minimum": 157,
+        "slots": 449,
+        "tie_group": 1,
+        "tie_slots": 1
+      }
+    }
+  },
+  "status": "Post-result control. Repair ordering after feedback was not a primary endpoint."
+}

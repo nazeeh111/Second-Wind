@@ -1,0 +1,15 @@
+{
+  "original_unresolved": 1328,
+  "joint_only_relative_to_additivity": {
+    "development": {
+      "above": 79
+    },
+    "confirmation": {
+      "above": 145
+    }
+  },
+  "allocation": {
+    "n": 799,
+    "distinct": 796
+  }
+}

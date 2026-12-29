@@ -1,0 +1,62 @@
+{
+  "reviews": 108,
+  "repeated_papers": 22,
+  "full": {
+    "candidates": 284,
+    "queries": 139,
+    "positives": 221,
+    "changed": 137,
+    "helped": 4,
+    "hurt": 17,
+    "gained": 4,
+    "lost": 17,
+    "learned_queries": 94,
+    "learned_slots": 199,
+    "learned_hits": 7,
+    "next_direct_hits": 10,
+    "all_extras_queries": 112,
+    "all_extras_slots": 340,
+    "all_extras_hits": 8,
+    "same_budget_hits": 17,
+    "no_shared_terms": 16,
+    "hits_no_shared_terms": 1,
+    "withdrawal_restored": 139,
+    "recall": {
+      "direct": 0.560671,
+      "with_votes": 0.484892,
+      "learned": 0.51247,
+      "next_direct": 0.542686,
+      "all_extras": 0.514868,
+      "same_budget": 0.578657
+    }
+  },
+  "unseen_only": {
+    "candidates": 262,
+    "queries": 127,
+    "positives": 188,
+    "changed": 126,
+    "helped": 5,
+    "hurt": 14,
+    "gained": 5,
+    "lost": 14,
+    "learned_queries": 40,
+    "learned_slots": 95,
+    "learned_hits": 2,
+    "next_direct_hits": 4,
+    "all_extras_queries": 71,
+    "all_extras_slots": 224,
+    "all_extras_hits": 3,
+    "same_budget_hits": 10,
+    "no_shared_terms": 5,
+    "hits_no_shared_terms": 0,
+    "withdrawal_restored": 127,
+    "recall": {
+      "direct": 0.589501,
+      "with_votes": 0.527822,
+      "learned": 0.539633,
+      "next_direct": 0.555381,
+      "all_extras": 0.542257,
+      "same_budget": 0.594751
+    }
+  }
+}

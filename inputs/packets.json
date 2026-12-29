@@ -1,0 +1,200 @@
+{
+  "columns": [
+    "TEMP",
+    "DEWP",
+    "PRES",
+    "RAIN",
+    "WSPM",
+    "PM2.5",
+    "PM10",
+    "CO"
+  ],
+  "digests": {
+    "test": "abfc7942fc5e5b2b793b9eb76b81059e0f7f1823dec8f06fd582a0637d5d888d",
+    "train": "8d958930e842f5cb0c8095ebd7d50b37f1a1353b45bce86e1371eb39d73743ac"
+  },
+  "doi": "10.24432/C5RK5G",
+  "missing": -32768,
+  "origin": "https://raw.githubusercontent.com/KM-drago/Beijing-Multi-Site-Air-Quality-Data/main/PRSA_Data_{}_20130301-20170228.csv",
+  "scale": {
+    "CO": 1,
+    "DEWP": 10,
+    "PM10": 10,
+    "PM2.5": 10,
+    "PRES": 10,
+    "RAIN": 10,
+    "TEMP": 10,
+    "WSPM": 10
+  },
+  "stations": {
+    "Aotizhongxin": {
+      "missing": {
+        "CO": 917,
+        "PM10": 30,
+        "PM2.5": 36
+      },
+      "rounded": {},
+      "sha256": "8f8457efef51dea61dd3c38ebbccd9fa25f5a6ba2a23e90e5b500b25015f4f27",
+      "split": "train",
+      "start": "2013-03-01T00:00:00"
+    },
+    "Changping": {
+      "missing": {
+        "CO": 998,
+        "PM10": 47,
+        "PM2.5": 75
+      },
+      "rounded": {},
+      "sha256": "dbac77681385b631d093823afdeea3ec96d2d234442afd5f8fb91bcc526d5863",
+      "split": "train",
+      "start": "2013-03-01T00:00:00"
+    },
+    "Dingling": {
+      "missing": {
+        "CO": 1448,
+        "PM10": 226,
+        "PM2.5": 209
+      },
+      "rounded": {},
+      "sha256": "bc2dcda191a790a5cbc1af71f142b7cdf96759e500c0dde07dbe5c826d54dfa0",
+      "split": "train",
+      "start": "2013-03-01T00:00:00"
+    },
+    "Dongsi": {
+      "missing": {
+        "CO": 2724,
+        "PM10": 104,
+        "PM2.5": 173
+      },
+      "rounded": {},
+      "sha256": "f56e7cf80603f10d627bcd51f7f3a36b108ed6aec898dc92376ee4d30387f9ac",
+      "split": "train",
+      "start": "2013-03-01T00:00:00"
+    },
+    "Guanyuan": {
+      "missing": {
+        "CO": 1251,
+        "PM10": 126,
+        "PM2.5": 138
+      },
+      "rounded": {},
+      "sha256": "bbe31877c38679a71ba8df202ffb6c1f531f2aadf1d6180efd28fc25c112bb13",
+      "split": "train",
+      "start": "2013-03-01T00:00:00"
+    },
+    "Gucheng": {
+      "missing": {
+        "CO": 1047,
+        "DEWP": 7,
+        "PM10": 80,
+        "PM2.5": 180,
+        "PRES": 7,
+        "TEMP": 7,
+        "WSPM": 5
+      },
+      "rounded": {},
+      "sha256": "589cff73621c521a28557f4c093c8df47825606232f614d07b52970fc2e2b336",
+      "split": "train",
+      "start": "2013-03-01T00:00:00"
+    },
+    "Huairou": {
+      "missing": {
+        "CO": 761,
+        "PM10": 285,
+        "PM2.5": 334
+      },
+      "rounded": {},
+      "sha256": "e0dd971c8b5d87cf0ebf548edd1b9e0c94ca6dc1af13ffee2e487732b4270544",
+      "split": "train",
+      "start": "2013-03-01T00:00:00"
+    },
+    "Nongzhanguan": {
+      "missing": {
+        "CO": 605,
+        "PM10": 43,
+        "PM2.5": 67
+      },
+      "rounded": {},
+      "sha256": "0a348fe79a8923ab84fb093a50f61eb64cb083c70f5a934971c99de28fdba749",
+      "split": "train",
+      "start": "2013-03-01T00:00:00"
+    },
+    "Shunyi": {
+      "missing": {
+        "CO": 424,
+        "DEWP": 18,
+        "PM10": 271,
+        "PM2.5": 326,
+        "PRES": 18,
+        "RAIN": 18,
+        "TEMP": 18,
+        "WSPM": 11
+      },
+      "rounded": {
+        "PRES": 149,
+        "TEMP": 549
+      },
+      "sha256": "8d27b386d14db242a1dd0183809841685e34e1a7a354499238532c5e12f82949",
+      "split": "test",
+      "start": "2016-03-01T00:00:00"
+    },
+    "Tiantan": {
+      "missing": {
+        "CO": 117,
+        "DEWP": 18,
+        "PM10": 115,
+        "PM2.5": 134,
+        "PRES": 18,
+        "RAIN": 18,
+        "TEMP": 18,
+        "WSPM": 12
+      },
+      "rounded": {
+        "PRES": 182,
+        "TEMP": 566
+      },
+      "sha256": "1865d4b500b55e5d8587c233e68126e9af6cbebc800a951022c778da1c3a0e2c",
+      "split": "test",
+      "start": "2016-03-01T00:00:00"
+    },
+    "Wanliu": {
+      "missing": {
+        "CO": 117,
+        "DEWP": 18,
+        "PM10": 93,
+        "PM2.5": 111,
+        "PRES": 18,
+        "RAIN": 18,
+        "TEMP": 18,
+        "WSPM": 12
+      },
+      "rounded": {
+        "PRES": 182,
+        "TEMP": 566
+      },
+      "sha256": "f3e0954a64c31937a86a0aa51e8df7f99626fc04ea46c09ae91c9a20317f47af",
+      "split": "test",
+      "start": "2016-03-01T00:00:00"
+    },
+    "Wanshouxigong": {
+      "missing": {
+        "CO": 233,
+        "DEWP": 18,
+        "PM10": 175,
+        "PM2.5": 209,
+        "PRES": 18,
+        "RAIN": 18,
+        "TEMP": 18,
+        "WSPM": 12
+      },
+      "rounded": {
+        "PRES": 182,
+        "TEMP": 566
+      },
+      "sha256": "f77c09bff941ce907aefd0281df52bffc25604f16205f55c65e00ca3d39e0800",
+      "split": "test",
+      "start": "2016-03-01T00:00:00"
+    }
+  },
+  "words": 128
+}

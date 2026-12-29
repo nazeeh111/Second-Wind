@@ -1,0 +1,5 @@
+id,date,title,field,text,source,grade,metric,value,upper,unit,system,conditions
+clock-bench,2025-01-03,Bench timing test,Photonics,Illustrative lab timing result.,Example log A,measured,clock_skew,10,20,ns,rx1,environment=bench
+clock-field,2025-01-08,Deployed timing link,Photonics,Illustrative field result with an interval.,Example log B,measured,clock_skew,0.06,0.09,us,rx1,environment=underground
+other-power,2025-01-09,A second receiver,Electronics,Illustrative low power result on another device.,Example log C,measured,power,600,,mW,rx2,environment=underground
+matching-power,2025-01-10,Receiver power draw,Electronics,Illustrative power measurement for the first receiver.,Example log D,measured,power,975,1100,mW,rx1,environment=underground

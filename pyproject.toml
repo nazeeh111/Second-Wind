@@ -1,0 +1,18 @@
+[build-system]
+requires = ["uv_build>=0.11.0,<0.12.0"]
+build-backend = "uv_build"
+
+[project]
+name = "second-wind-local"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = []
+description = "Preserve failed experiments and test what changes their prospects"
+readme = "README.md"
+
+[project.scripts]
+secondwind = "secondwind.__main__:main"
+
+[tool.uv.build-backend]
+module-name = "secondwind"
+module-root = ""

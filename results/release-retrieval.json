@@ -1,0 +1,29 @@
+{
+  "purpose": "Regression on a previously evaluated corpus. No unseen performance claim.",
+  "full": {
+    "queries": 139,
+    "direct_unaffected": 139,
+    "learned_suggestions": 206,
+    "learned_hits": 7,
+    "next_hits": 9,
+    "extra_suggestions": 322,
+    "extra_hits": 8,
+    "same_budget_hits": 11,
+    "no_shared_terms": 16,
+    "hits_no_shared_terms": 1,
+    "mean_direct_recall": 0.560671
+  },
+  "unseen_only": {
+    "queries": 127,
+    "direct_unaffected": 127,
+    "learned_suggestions": 97,
+    "learned_hits": 2,
+    "next_hits": 5,
+    "extra_suggestions": 204,
+    "extra_hits": 3,
+    "same_budget_hits": 8,
+    "no_shared_terms": 7,
+    "hits_no_shared_terms": 0,
+    "mean_direct_recall": 0.589501
+  }
+}

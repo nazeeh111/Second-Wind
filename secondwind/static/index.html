@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f2f4f7">
+  <title>Second Wind · Research notebook</title>
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/policy.js" defer></script>
+  <script src="/sky.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a href="#workspace" class="skip">Skip to research</a>
+  <div class="shell">
+    <aside class="rail" id="rail">
+      <div class="identity">
+        <a class="brand" href="#notebook"><img alt="" src="/mark.svg" width="32" height="32">Second Wind</a>
+        <button id="toggle" type="button" aria-controls="menu" aria-expanded="false">Menu</button>
+      </div>
+      <div id="menu">
+        <div id="nav"></div>
+        <div id="meta"></div>
+      </div>
+    </aside>
+    <main id="workspace" tabindex="-1">
+      <div id="notice" role="status"></div>
+      <div id="view"><h1>Research notebook</h1><p>Opening records…</p></div>
+    </main>
+  </div>
+  <dialog id="dialog" aria-labelledby="heading"></dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

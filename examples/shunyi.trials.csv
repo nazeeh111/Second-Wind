@@ -1,0 +1,5 @@
+id,date,study,protocol,field,method_a,method_b,metric,unit,op,target,case,arm,value,source
+shunyi15-base,2026-12-28,air-sensor,best of 20 pairs with all headers,Telemetry,Separate missing positions,Preserve the exact scale,packet_size,B,<=,96,shunyi-pm25-15,base,161,run.c4c88210975c6e98.result
+shunyi15-a,2026-12-28,air-sensor,best of 20 pairs with all headers,Telemetry,Separate missing positions,Preserve the exact scale,packet_size,B,<=,96,shunyi-pm25-15,a,144,recheck.a8ec4874d3bc765fb4c12609.1.test
+shunyi15-b,2026-12-28,air-sensor,best of 20 pairs with all headers,Telemetry,Separate missing positions,Preserve the exact scale,packet_size,B,<=,96,shunyi-pm25-15,b,125,recheck.a8ec4874d3bc765fb4c12609.2.test
+shunyi15-both,2026-12-28,air-sensor,best of 20 pairs with all headers,Telemetry,Separate missing positions,Preserve the exact scale,packet_size,B,<=,96,shunyi-pm25-15,both,92,recheck.a8ec4874d3bc765fb4c12609.3.test
