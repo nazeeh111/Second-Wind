@@ -1,0 +1,18 @@
+{
+  "design": "0ee1d7272e735e4adc5f4401822460cc313d6d7dca1a93b87f398ad141efd483",
+  "policy": "c7c20048086682acfa96ea8ae0bdeb88ee120ee39201445e466d89209fa6b715",
+  "files": {
+    "docs/arrival-plan.md": "a3f894dda0eb546c176dbe1a13663d1358279e814841a99343846f2e8e329ead",
+    "docs/arrival-labs.json": "1e51adf30119f373d7882a315ebea6351bc84216eb62e63df6e4110be8db9829",
+    "docs/arrival-sources.json": "86c201b5d05d17da8a790c06116ec615b86577a0222e3ef0bbaff83da782b2bd",
+    "lab/early_study.py": "1e73672e2ebf6068e34da697113666e0030ab6254bea2e82768aeb5761b95b74",
+    "lab/screen_inputs.py": "8d76cf8f16c0d11d70465f78f0efe5ce8aee65d33e7402d138d2df78f5177abe",
+    "secondwind/early.py": "49dcc14a8708530a92df3e43c8f628c783cece457ecd1b0c810bb8b514e42745",
+    "secondwind/purchases.py": "ca5878f87ab3283d193a1112a8926aacdbbc1736d8c1e8ec2c9d10716f569cce",
+    "secondwind/partial.py": "67d9d5596e591d38d480a1c5c595f4508fb877c2ddd7a5a128d9f2549304222b",
+    "secondwind/thresholds.py": "53816121c36896dd4b6885d88ce3587dce2184803bb3ca52248aae689bcd0daa",
+    "secondwind/screenproof.py": "ea2e5c4feedbd0f90212e54146cde1a2f057b49c45f92ea5bf9702e5125bcc3a",
+    "secondwind/library.py": "7b4043f1671116bb6c65ae81609d957a826a27ab9fa43fe60a7dec5c81a467ec",
+    "tests/test_early.py": "79ae5a1a8dee2a1f93a0e821b293110d12358ff1db7292e2ceb757b4b7355987"
+  }
+}

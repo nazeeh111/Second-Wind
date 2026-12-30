@@ -1,0 +1,713 @@
+{
+  "batch": 4,
+  "evaluations": {
+    "coarse": {
+      "materials": {
+        "already": 369,
+        "answers": {
+          "blocked": 89,
+          "reopened": 54
+        },
+        "eligible": 143,
+        "panels": 512,
+        "policies": {
+          "error": {
+            "early": 126,
+            "limit": 0,
+            "revealed": 2348,
+            "zero": 54
+          },
+          "order": {
+            "early": 123,
+            "limit": 0,
+            "revealed": 2512,
+            "zero": 54
+          },
+          "proof": {
+            "early": 126,
+            "limit": 0,
+            "revealed": 2348,
+            "zero": 54
+          },
+          "shared": {
+            "early": 129,
+            "limit": 0,
+            "revealed": 2384,
+            "zero": 54
+          },
+          "shuffle1": {
+            "early": 125,
+            "limit": 0,
+            "revealed": 2532,
+            "zero": 54
+          },
+          "shuffle2": {
+            "early": 124,
+            "limit": 0,
+            "revealed": 2536,
+            "zero": 54
+          },
+          "shuffle3": {
+            "early": 123,
+            "limit": 0,
+            "revealed": 2512,
+            "zero": 54
+          },
+          "spread": {
+            "early": 127,
+            "limit": 0,
+            "revealed": 2376,
+            "zero": 54
+          },
+          "width": {
+            "early": 123,
+            "limit": 0,
+            "revealed": 2512,
+            "zero": 54
+          }
+        },
+        "rows": 5720
+      },
+      "tasks": {
+        "epsx": {
+          "already": 89,
+          "answers": {
+            "blocked": 10,
+            "reopened": 10
+          },
+          "eligible": 20,
+          "panels": 109,
+          "policies": {
+            "error": {
+              "early": 15,
+              "limit": 0,
+              "revealed": 508,
+              "zero": 3
+            },
+            "order": {
+              "early": 15,
+              "limit": 0,
+              "revealed": 520,
+              "zero": 3
+            },
+            "proof": {
+              "early": 15,
+              "limit": 0,
+              "revealed": 512,
+              "zero": 3
+            },
+            "shared": {
+              "early": 17,
+              "limit": 0,
+              "revealed": 504,
+              "zero": 3
+            },
+            "shuffle1": {
+              "early": 17,
+              "limit": 0,
+              "revealed": 512,
+              "zero": 3
+            },
+            "shuffle2": {
+              "early": 15,
+              "limit": 0,
+              "revealed": 520,
+              "zero": 3
+            },
+            "shuffle3": {
+              "early": 16,
+              "limit": 0,
+              "revealed": 520,
+              "zero": 3
+            },
+            "spread": {
+              "early": 15,
+              "limit": 0,
+              "revealed": 516,
+              "zero": 3
+            },
+            "width": {
+              "early": 15,
+              "limit": 0,
+              "revealed": 520,
+              "zero": 3
+            }
+          },
+          "rows": 800
+        },
+        "formation_energy_peratom": {
+          "already": 75,
+          "answers": {
+            "blocked": 26,
+            "reopened": 36
+          },
+          "eligible": 62,
+          "panels": 137,
+          "policies": {
+            "error": {
+              "early": 53,
+              "limit": 0,
+              "revealed": 1488,
+              "zero": 7
+            },
+            "order": {
+              "early": 50,
+              "limit": 0,
+              "revealed": 1588,
+              "zero": 7
+            },
+            "proof": {
+              "early": 53,
+              "limit": 0,
+              "revealed": 1500,
+              "zero": 7
+            },
+            "shared": {
+              "early": 54,
+              "limit": 0,
+              "revealed": 1512,
+              "zero": 7
+            },
+            "shuffle1": {
+              "early": 51,
+              "limit": 0,
+              "revealed": 1592,
+              "zero": 7
+            },
+            "shuffle2": {
+              "early": 51,
+              "limit": 0,
+              "revealed": 1588,
+              "zero": 7
+            },
+            "shuffle3": {
+              "early": 50,
+              "limit": 0,
+              "revealed": 1572,
+              "zero": 7
+            },
+            "spread": {
+              "early": 54,
+              "limit": 0,
+              "revealed": 1504,
+              "zero": 7
+            },
+            "width": {
+              "early": 50,
+              "limit": 0,
+              "revealed": 1588,
+              "zero": 7
+            }
+          },
+          "rows": 2480
+        },
+        "magmom_oszicar": {
+          "already": 99,
+          "answers": {
+            "blocked": 26,
+            "reopened": 4
+          },
+          "eligible": 30,
+          "panels": 129,
+          "policies": {
+            "error": {
+              "early": 28,
+              "limit": 0,
+              "revealed": 188,
+              "zero": 21
+            },
+            "order": {
+              "early": 28,
+              "limit": 0,
+              "revealed": 232,
+              "zero": 21
+            },
+            "proof": {
+              "early": 28,
+              "limit": 0,
+              "revealed": 180,
+              "zero": 21
+            },
+            "shared": {
+              "early": 28,
+              "limit": 0,
+              "revealed": 204,
+              "zero": 21
+            },
+            "shuffle1": {
+              "early": 27,
+              "limit": 0,
+              "revealed": 252,
+              "zero": 21
+            },
+            "shuffle2": {
+              "early": 28,
+              "limit": 0,
+              "revealed": 248,
+              "zero": 21
+            },
+            "shuffle3": {
+              "early": 27,
+              "limit": 0,
+              "revealed": 244,
+              "zero": 21
+            },
+            "spread": {
+              "early": 28,
+              "limit": 0,
+              "revealed": 188,
+              "zero": 21
+            },
+            "width": {
+              "early": 28,
+              "limit": 0,
+              "revealed": 232,
+              "zero": 21
+            }
+          },
+          "rows": 1200
+        },
+        "optb88vdw_bandgap": {
+          "already": 106,
+          "answers": {
+            "blocked": 27,
+            "reopened": 4
+          },
+          "eligible": 31,
+          "panels": 137,
+          "policies": {
+            "error": {
+              "early": 30,
+              "limit": 0,
+              "revealed": 164,
+              "zero": 23
+            },
+            "order": {
+              "early": 30,
+              "limit": 0,
+              "revealed": 172,
+              "zero": 23
+            },
+            "proof": {
+              "early": 30,
+              "limit": 0,
+              "revealed": 156,
+              "zero": 23
+            },
+            "shared": {
+              "early": 30,
+              "limit": 0,
+              "revealed": 164,
+              "zero": 23
+            },
+            "shuffle1": {
+              "early": 30,
+              "limit": 0,
+              "revealed": 176,
+              "zero": 23
+            },
+            "shuffle2": {
+              "early": 30,
+              "limit": 0,
+              "revealed": 180,
+              "zero": 23
+            },
+            "shuffle3": {
+              "early": 30,
+              "limit": 0,
+              "revealed": 176,
+              "zero": 23
+            },
+            "spread": {
+              "early": 30,
+              "limit": 0,
+              "revealed": 168,
+              "zero": 23
+            },
+            "width": {
+              "early": 30,
+              "limit": 0,
+              "revealed": 172,
+              "zero": 23
+            }
+          },
+          "rows": 1240
+        }
+      }
+    },
+    "missing": {
+      "materials": {
+        "already": 369,
+        "answers": {
+          "blocked": 89,
+          "reopened": 54
+        },
+        "eligible": 143,
+        "panels": 512,
+        "policies": {
+          "error": {
+            "early": 89,
+            "limit": 0,
+            "revealed": 3716,
+            "zero": 0
+          },
+          "order": {
+            "early": 61,
+            "limit": 0,
+            "revealed": 5076,
+            "zero": 0
+          },
+          "proof": {
+            "early": 88,
+            "limit": 0,
+            "revealed": 3728,
+            "zero": 0
+          },
+          "shared": {
+            "early": 77,
+            "limit": 0,
+            "revealed": 4344,
+            "zero": 0
+          },
+          "shuffle1": {
+            "early": 66,
+            "limit": 0,
+            "revealed": 5072,
+            "zero": 0
+          },
+          "shuffle2": {
+            "early": 67,
+            "limit": 0,
+            "revealed": 5056,
+            "zero": 0
+          },
+          "shuffle3": {
+            "early": 60,
+            "limit": 0,
+            "revealed": 5112,
+            "zero": 0
+          },
+          "spread": {
+            "early": 88,
+            "limit": 0,
+            "revealed": 4004,
+            "zero": 0
+          },
+          "width": {
+            "early": 61,
+            "limit": 0,
+            "revealed": 5076,
+            "zero": 0
+          }
+        },
+        "rows": 5720
+      },
+      "tasks": {
+        "epsx": {
+          "already": 89,
+          "answers": {
+            "blocked": 10,
+            "reopened": 10
+          },
+          "eligible": 20,
+          "panels": 109,
+          "policies": {
+            "error": {
+              "early": 10,
+              "limit": 0,
+              "revealed": 672,
+              "zero": 0
+            },
+            "order": {
+              "early": 2,
+              "limit": 0,
+              "revealed": 788,
+              "zero": 0
+            },
+            "proof": {
+              "early": 10,
+              "limit": 0,
+              "revealed": 664,
+              "zero": 0
+            },
+            "shared": {
+              "early": 7,
+              "limit": 0,
+              "revealed": 728,
+              "zero": 0
+            },
+            "shuffle1": {
+              "early": 5,
+              "limit": 0,
+              "revealed": 772,
+              "zero": 0
+            },
+            "shuffle2": {
+              "early": 4,
+              "limit": 0,
+              "revealed": 772,
+              "zero": 0
+            },
+            "shuffle3": {
+              "early": 5,
+              "limit": 0,
+              "revealed": 772,
+              "zero": 0
+            },
+            "spread": {
+              "early": 10,
+              "limit": 0,
+              "revealed": 700,
+              "zero": 0
+            },
+            "width": {
+              "early": 2,
+              "limit": 0,
+              "revealed": 788,
+              "zero": 0
+            }
+          },
+          "rows": 800
+        },
+        "formation_energy_peratom": {
+          "already": 75,
+          "answers": {
+            "blocked": 26,
+            "reopened": 36
+          },
+          "eligible": 62,
+          "panels": 137,
+          "policies": {
+            "error": {
+              "early": 26,
+              "limit": 0,
+              "revealed": 2000,
+              "zero": 0
+            },
+            "order": {
+              "early": 21,
+              "limit": 0,
+              "revealed": 2240,
+              "zero": 0
+            },
+            "proof": {
+              "early": 25,
+              "limit": 0,
+              "revealed": 2028,
+              "zero": 0
+            },
+            "shared": {
+              "early": 23,
+              "limit": 0,
+              "revealed": 2152,
+              "zero": 0
+            },
+            "shuffle1": {
+              "early": 23,
+              "limit": 0,
+              "revealed": 2224,
+              "zero": 0
+            },
+            "shuffle2": {
+              "early": 21,
+              "limit": 0,
+              "revealed": 2268,
+              "zero": 0
+            },
+            "shuffle3": {
+              "early": 22,
+              "limit": 0,
+              "revealed": 2276,
+              "zero": 0
+            },
+            "spread": {
+              "early": 25,
+              "limit": 0,
+              "revealed": 2088,
+              "zero": 0
+            },
+            "width": {
+              "early": 21,
+              "limit": 0,
+              "revealed": 2240,
+              "zero": 0
+            }
+          },
+          "rows": 2480
+        },
+        "magmom_oszicar": {
+          "already": 99,
+          "answers": {
+            "blocked": 26,
+            "reopened": 4
+          },
+          "eligible": 30,
+          "panels": 129,
+          "policies": {
+            "error": {
+              "early": 26,
+              "limit": 0,
+              "revealed": 552,
+              "zero": 0
+            },
+            "order": {
+              "early": 15,
+              "limit": 0,
+              "revealed": 1048,
+              "zero": 0
+            },
+            "proof": {
+              "early": 26,
+              "limit": 0,
+              "revealed": 528,
+              "zero": 0
+            },
+            "shared": {
+              "early": 22,
+              "limit": 0,
+              "revealed": 748,
+              "zero": 0
+            },
+            "shuffle1": {
+              "early": 16,
+              "limit": 0,
+              "revealed": 1036,
+              "zero": 0
+            },
+            "shuffle2": {
+              "early": 19,
+              "limit": 0,
+              "revealed": 1052,
+              "zero": 0
+            },
+            "shuffle3": {
+              "early": 14,
+              "limit": 0,
+              "revealed": 1032,
+              "zero": 0
+            },
+            "spread": {
+              "early": 26,
+              "limit": 0,
+              "revealed": 640,
+              "zero": 0
+            },
+            "width": {
+              "early": 15,
+              "limit": 0,
+              "revealed": 1048,
+              "zero": 0
+            }
+          },
+          "rows": 1200
+        },
+        "optb88vdw_bandgap": {
+          "already": 106,
+          "answers": {
+            "blocked": 27,
+            "reopened": 4
+          },
+          "eligible": 31,
+          "panels": 137,
+          "policies": {
+            "error": {
+              "early": 27,
+              "limit": 0,
+              "revealed": 492,
+              "zero": 0
+            },
+            "order": {
+              "early": 23,
+              "limit": 0,
+              "revealed": 1000,
+              "zero": 0
+            },
+            "proof": {
+              "early": 27,
+              "limit": 0,
+              "revealed": 508,
+              "zero": 0
+            },
+            "shared": {
+              "early": 25,
+              "limit": 0,
+              "revealed": 716,
+              "zero": 0
+            },
+            "shuffle1": {
+              "early": 22,
+              "limit": 0,
+              "revealed": 1040,
+              "zero": 0
+            },
+            "shuffle2": {
+              "early": 23,
+              "limit": 0,
+              "revealed": 964,
+              "zero": 0
+            },
+            "shuffle3": {
+              "early": 19,
+              "limit": 0,
+              "revealed": 1032,
+              "zero": 0
+            },
+            "spread": {
+              "early": 27,
+              "limit": 0,
+              "revealed": 576,
+              "zero": 0
+            },
+            "width": {
+              "early": 23,
+              "limit": 0,
+              "revealed": 1000,
+              "zero": 0
+            }
+          },
+          "rows": 1240
+        }
+      }
+    }
+  },
+  "inputs": {
+    "earlier_ids": 544,
+    "epsx": {
+      "blocks": 109,
+      "earlier": 53,
+      "extra": 0,
+      "invalid": 0,
+      "missing": 0,
+      "source": 4449,
+      "unused_tail": 36
+    },
+    "formation_energy_peratom": {
+      "blocks": 137,
+      "earlier": 55,
+      "extra": 0,
+      "invalid": 0,
+      "missing": 0,
+      "source": 5572,
+      "unused_tail": 37
+    },
+    "magmom_oszicar": {
+      "blocks": 129,
+      "earlier": 58,
+      "extra": 0,
+      "invalid": 0,
+      "missing": 0,
+      "source": 5222,
+      "unused_tail": 4
+    },
+    "optb88vdw_bandgap": {
+      "blocks": 137,
+      "earlier": 55,
+      "extra": 0,
+      "invalid": 0,
+      "missing": 0,
+      "source": 5572,
+      "unused_tail": 37
+    }
+  },
+  "trace_sha256": "03a1c8df67cc1b6011b2b049a0b132476a81bf69242501b35c170114efe71dd2"
+}

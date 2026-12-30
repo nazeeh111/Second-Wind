@@ -48,7 +48,9 @@ def reading(m):
     context = [f"{k}={v}" for k, v in sorted(m.get("where", {}).items())]
     if m.get("same"):
         context.append("same " + m["same"])
-    return plain(f"{title} {op}{v} {m['unit']}" + (" · " + ", ".join(context) if context else ""))
+    return plain(
+        f"{title} {op}{v} {m['unit']}" + (" · " + ", ".join(context) if context else "")
+    )
 
 
 def render(snapshot, key):
@@ -70,6 +72,24 @@ def render(snapshot, key):
         "## What stopped the project",
         plain(idea["observation"]),
     ]
+    if report.get("screen_id"):
+        attachment = events[report["screen_id"]]
+        screen = attachment["screen"]
+        parts.extend(
+            [
+                "## Latest measurement check",
+                plain(attachment["text"]),
+                "The decision applies to the recorded cases and limits. "
+                "A blend still needs testing on independent data.",
+                "Saved input fingerprint  \n" + plain(screen["proof"]["input"]),
+            ]
+        )
+    if report.get("replications"):
+        parts.append("## Checks on different cases")
+        for entry in report["replications"]:
+            label="Current recipe" if entry["current"] else "Earlier recipe"
+            item=events[entry["id"]]
+            parts.append(label+" · "+plain(item["date"])+" · "+plain(item["text"]))
     if idea.get("source"):
         parts.append(citation(idea["source"]))
     if idea.get("origin"):
@@ -95,7 +115,12 @@ def render(snapshot, key):
                 + plain(change["planet"])
                 + "\n\n"
                 + "\n".join(
-                    "- " + r["date"] + " · " + plain(r["id"]) + " · " + labels[r["verdict"]]
+                    "- "
+                    + r["date"]
+                    + " · "
+                    + plain(r["id"])
+                    + " · "
+                    + labels[r["verdict"]]
                     for r in change["results"]
                 )
             )
@@ -108,17 +133,24 @@ def render(snapshot, key):
             parts.append("**" + label + "**  \n" + plain(idea[name]))
     if idea.get("salvage"):
         parts.extend(
-            ["## Reusable measurements", "\n".join("- " + reading(m) for m in idea["salvage"])]
+            [
+                "## Reusable measurements",
+                "\n".join("- " + reading(m) for m in idea["salvage"]),
+            ]
         )
     route_list = routes(idea)
     for i, rule in enumerate(route_list, 1):
         if rule:
             parts.append(
-                "## Requirements" if len(route_list) == 1 else f"## Requirements for route {i}"
+                "## Requirements"
+                if len(route_list) == 1
+                else f"## Requirements for route {i}"
             )
             parts.append("\n".join("- " + reading(m) for m in rule))
     if idea.get("accept"):
-        parts.extend(["## Trial targets", "\n".join("- " + reading(m) for m in idea["accept"])])
+        parts.extend(
+            ["## Trial targets", "\n".join("- " + reading(m) for m in idea["accept"])]
+        )
     for check in report.get("timing_checks", []):
         parts.append(
             f"The two timings {plain(check['first'])} and {plain(check['second'])} disagree by "
@@ -134,20 +166,31 @@ def render(snapshot, key):
         line = "## Evidence" if len(choices) == 1 else f"## Evidence path {j}"
         parts.append(line + " · " + name if plan.get("standing") else line)
         if plan.get("gaps"):
-            parts.append("Still missing\n\n" + "\n".join("- " + reading(m) for m in plan["gaps"]))
+            parts.append(
+                "Still missing\n\n" + "\n".join("- " + reading(m) for m in plan["gaps"])
+            )
         for item in plan["ids"]:
             record = events[item]
-            facts = [reading(edge["offer"]) for edge in plan["proof"] if edge["id"] == item]
+            facts = [
+                reading(edge["offer"]) for edge in plan["proof"] if edge["id"] == item
+            ]
             if "orbit" in record:
                 facts = [plain(record["text"])]
             source = citation(record.get("source"))
             if record.get("from_lead"):
-                source += " · Reviewed from " + citation(events[record["from_lead"]]["source"])
+                source += " · Reviewed from " + citation(
+                    events[record["from_lead"]]["source"]
+                )
             provider = " · ".join(
-                filter(None, [plain(record["title"]), record["date"], plain(item), source])
+                filter(
+                    None, [plain(record["title"]), record["date"], plain(item), source]
+                )
             )
             parts.append(
-                "**" + provider + "**\n\n" + "\n".join("- " + m for m in dict.fromkeys(facts))
+                "**"
+                + provider
+                + "**\n\n"
+                + "\n".join("- " + m for m in dict.fromkeys(facts))
             )
         for trial in plan.get("trials", []):
             parts.append(
@@ -168,10 +211,13 @@ def render(snapshot, key):
             parts.append(plain(tag) + " · " + t["date"] + " · " + plain(t["text"]))
     if report["questions"]:
         parts.append("## Measurements that could open a test")
-        parts.append("Hypothetical only. The displayed boundary values have not been observed.")
+        parts.append(
+            "Hypothetical only. The displayed boundary values have not been observed."
+        )
         for i, q in enumerate(report["questions"], 1):
             groups = [
-                reading(m["need"]) + (" on " + plain(m["system"]) if m["system"] else "")
+                reading(m["need"])
+                + (" on " + plain(m["system"]) if m["system"] else "")
                 for m in q["measure"]
             ]
             parts.append(f"{i}. " + " and ".join(groups))

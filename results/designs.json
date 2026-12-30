@@ -1,0 +1,145 @@
+{
+  "materials": {
+    "all_rounds": {
+      "blends": 293,
+      "counterfactual_cost": 95,
+      "cuts": 373,
+      "extra_solves": 522,
+      "options": 104194,
+      "reopen_1": 5,
+      "reopen_1_open": 1,
+      "reopen_1_reopened": 4,
+      "reopen_2": 6,
+      "reopen_2_open": 4,
+      "reopen_2_reopened": 2,
+      "reopen_excluded": 204,
+      "rounds": 215,
+      "rule_out_1": 20,
+      "rule_out_1_blocked": 8,
+      "rule_out_1_open": 12,
+      "rule_out_2": 29,
+      "rule_out_2_blocked": 1,
+      "rule_out_2_open": 28,
+      "rule_out_excluded": 166
+    },
+    "first_round": {
+      "blends": 60,
+      "counterfactual_cost": 14,
+      "cuts": 50,
+      "extra_solves": 74,
+      "options": 36900,
+      "reopen_excluded": 45,
+      "rounds": 45,
+      "rule_out_1": 4,
+      "rule_out_1_blocked": 2,
+      "rule_out_1_open": 2,
+      "rule_out_2": 5,
+      "rule_out_2_open": 5,
+      "rule_out_excluded": 36
+    },
+    "actual_joint_examples": [
+      {
+        "panel": "bulk_modulus_kv/0/kgcnn_dimenetPP",
+        "prior_readings": 36,
+        "outcome": "blocked"
+      },
+      {
+        "panel": "bulk_modulus_kv/1/kgcnn_schnet",
+        "prior_readings": 28,
+        "outcome": "reopened"
+      },
+      {
+        "panel": "mbj_bandgap/0/alignn_model",
+        "prior_readings": 32,
+        "outcome": "reopened"
+      }
+    ]
+  },
+  "competitor": {
+    "all_rounds": {
+      "blends": 703,
+      "counterfactual_cost": 175,
+      "cuts": 1137,
+      "extra_solves": 1405,
+      "options": 243032,
+      "reopen_1": 15,
+      "reopen_1_open": 6,
+      "reopen_1_reopened": 9,
+      "reopen_2": 24,
+      "reopen_2_open": 18,
+      "reopen_2_reopened": 6,
+      "reopen_excluded": 548,
+      "rounds": 587,
+      "rule_out_1": 36,
+      "rule_out_1_blocked": 6,
+      "rule_out_1_open": 30,
+      "rule_out_2": 38,
+      "rule_out_2_blocked": 3,
+      "rule_out_2_open": 35,
+      "rule_out_excluded": 513
+    },
+    "first_round": {
+      "blends": 92,
+      "counterfactual_cost": 15,
+      "cuts": 101,
+      "extra_solves": 113,
+      "options": 72980,
+      "reopen_excluded": 89,
+      "rounds": 89,
+      "rule_out_1": 3,
+      "rule_out_1_open": 3,
+      "rule_out_2": 6,
+      "rule_out_2_blocked": 2,
+      "rule_out_2_open": 4,
+      "rule_out_excluded": 80
+    },
+    "actual_joint_examples": [
+      {
+        "panel": "formation_energy_peratom/64/kgcnn_dimenetPP",
+        "prior_readings": 0,
+        "outcome": "blocked"
+      },
+      {
+        "panel": "formation_energy_peratom/65/alignn_model",
+        "prior_readings": 36,
+        "outcome": "reopened"
+      },
+      {
+        "panel": "formation_energy_peratom/93/kgcnn_schnet",
+        "prior_readings": 36,
+        "outcome": "reopened"
+      },
+      {
+        "panel": "formation_energy_peratom/107/alignn_model",
+        "prior_readings": 20,
+        "outcome": "reopened"
+      },
+      {
+        "panel": "magmom_oszicar/52/kgcnn_dimenetPP",
+        "prior_readings": 20,
+        "outcome": "reopened"
+      },
+      {
+        "panel": "epsx/21/kgcnn_schnet",
+        "prior_readings": 16,
+        "outcome": "reopened"
+      },
+      {
+        "panel": "epsx/28/kgcnn_dimenetPP",
+        "prior_readings": 20,
+        "outcome": "blocked"
+      },
+      {
+        "panel": "optb88vdw_bandgap/100/kgcnn_dimenetPP",
+        "prior_readings": 36,
+        "outcome": "reopened"
+      },
+      {
+        "panel": "optb88vdw_bandgap/136/kgcnn_dimenetPP",
+        "prior_readings": 0,
+        "outcome": "blocked"
+      }
+    ]
+  },
+  "trace_digest": "8a6d94d8bd4f3b40f313b6e6a692546137bf688f2f8def2a23d835bbbb054c1b"
+}

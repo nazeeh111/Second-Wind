@@ -142,7 +142,8 @@ final class App: NSObject, NSApplicationDelegate, WKScriptMessageHandlerWithRepl
         if route == "save",let data = object["text"] as? String {
             let panel = NSSavePanel()
             let file = object["file"] as? String ?? ""
-            let allowed = ["project-brief.md", "second-wind.json", "selected-packets.json", "second-wind-project.json"]
+            let allowed = ["project-brief.md", "second-wind.json", "selected-packets.json", "second-wind-project.json",
+                           "study.screen.csv", "study.readings.csv", "study.proof.json"]
             panel.nameFieldStringValue = allowed.contains(file) ? file : "second-wind.json"
             panel.beginSheetModal(for: window) { response in
                 guard response == .OK,let url = panel.url else { replyHandler("cancelled",nil);return }

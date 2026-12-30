@@ -77,13 +77,17 @@ def papers_xml(raw, field="Literature"):
             for tag in tags:
                 elem = node.find(tag)
                 if elem is not None:
-                    value = "".join(elem.itertext()).strip() or elem.get("href") or elem.get("term")
+                    value = (
+                        "".join(elem.itertext()).strip() or elem.get("href") or elem.get("term")
+                    )
                     if value:
                         return value
             return None
 
         links = [
-            e.get("href") for e in node.findall("link") if e.get("rel", "alternate") == "alternate"
+            e.get("href")
+            for e in node.findall("link")
+            if e.get("rel", "alternate") == "alternate"
         ]
         url = next((u for u in links if u), None) or get("link", "id", "guid")
         rows.append(
@@ -169,6 +173,10 @@ def import_file(book, path):
         from .papers import import_pdf
 
         return import_pdf(book, path.name, raw)
+    if path.name.lower().endswith((".screen.csv", ".readings.csv", ".later.csv")):
+        from .screen_watch import record
+
+        return record(book, path.name, raw.decode("utf-8-sig"))
     if path.name.lower().endswith(".partners.csv"):
         from .panels import record
 
@@ -214,7 +222,11 @@ class Watcher:
             self.folder.mkdir(exist_ok=True, parents=True)
             paths = [
                 p
-                for p in sorted(self.folder.iterdir())
+                for p in sorted(
+                    self.folder.iterdir(),
+                    key=lambda item: (item.name.lower().endswith(".later.csv"),
+                                      item.name.lower().endswith(".readings.csv"),item.name),
+                )
                 if not p.name.startswith(".")
                 and p.suffix.lower() in EXTENSIONS
                 and not p.is_symlink()
@@ -263,7 +275,14 @@ class Watcher:
                 self.errors.pop(category, None)
                 if receipt["added"]:
                     receipts.append(receipt)
-            except (ValueError, OSError, KeyError, TypeError, OverflowError, RecursionError) as exc:
+            except (
+                ValueError,
+                OSError,
+                KeyError,
+                TypeError,
+                OverflowError,
+                RecursionError,
+            ) as exc:
                 self.errors[category] = str(exc)
             self.due[category] = time.monotonic() + 21600
         if self.timings is not None:
@@ -273,7 +292,14 @@ class Watcher:
                     receipts.append(updated)
                 if self.timings.status is not None:
                     self.errors.pop("timing schedule", None)
-            except (ValueError, OSError, KeyError, TypeError, OverflowError, RecursionError) as exc:
+            except (
+                ValueError,
+                OSError,
+                KeyError,
+                TypeError,
+                OverflowError,
+                RecursionError,
+            ) as exc:
                 self.errors["timing schedule"] = str(exc)
                 # An unavailable source must not silently reuse an old snapshot as a fresh answer.
                 self.timings.cache = None

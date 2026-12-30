@@ -6,7 +6,23 @@ A local research notebook for failed experiments, abandoned designs and unanswer
 
 [Ten-page research report](output/pdf/Second-Wind.pdf) · [Use your own data](docs/use.md) · [Experiments](docs/results.md) · [Model cards](docs/models.md) · [Reproduce](REPRODUCE.md)
 
-**See a recorded failure change.** Run `python3 -B -m lab.demo_partners` in this checkout. It creates a disposable example notebook and verifies a four-method combination offline. [Jump to the original observations and proof](docs/four.md).
+## Which test could bring an idea back?
+
+Open **[Start.html](Start.html)** from an extracted copy of the project. [Download the source ZIP](https://github.com/nazeeh111/Second-Wind/archive/refs/heads/main.zip) and open it from the folder containing this README. It works locally in a recent browser. Choose **48**, **50** or **53** to see how one reading changes a failed camera calibration. Use **Map two readings** to explore the pair. Paste a spreadsheet with **Use my data**.
+
+![A calibration that passes, needs another reading, or can be ruled out](docs/decision.svg)
+
+Second Wind finds a range of readings that would rescue a fixed combination of estimates, checks the entire region for two readings, and can prove that **no cheaper single test or pair could establish a particular outcome**. It prepares a measurement request without giving away the targets, then checks the reply. A collaborator can verify the proof offline without rerunning the search.
+
+**Try a real case.** The following command fetches seven pinned public archives and builds a private interactive replay. Open `.work/arrival/replay-2/Open replay.html`, reveal two measurements one at a time and check the frozen recipe on 1,775 other materials.
+
+```sh
+python3 -B -m lab.relive --download
+```
+
+In eight archived comparisons, two selected measurements reopened a study when no single reading could have done so. All eight checks held at the original decimal precision. Four recipes passed on other material IDs, and the incoming method alone passed in those four as well. A working combination on the first table is a reason to test it again.
+
+[Use your own table](docs/measure.md) · [Check the mathematics](docs/decision-map.md) · [See all comparisons and misses](docs/measurement-results.md)
 
 ## Start locally
 

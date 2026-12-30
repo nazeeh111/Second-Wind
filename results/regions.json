@@ -1,0 +1,51 @@
+{
+  "counts": {
+    "materials": {
+      "blocked": 57,
+      "both_always_open_alone": 41,
+      "both_needed_at_actual_readings": 1,
+      "checked": 45,
+      "joint_blocked": 1,
+      "no_guarantee": 45,
+      "open": 45,
+      "pair_blocked": 3,
+      "pair_open": 42,
+      "potential_joint_only": 4,
+      "potential_pass": 0,
+      "potential_rejection": 4
+    },
+    "interlaboratory": {
+      "already": 5,
+      "blocked": 3,
+      "both_always_open_alone": 2,
+      "checked": 2,
+      "no_guarantee": 2,
+      "open": 2,
+      "pair_open": 2,
+      "reopened": 2
+    },
+    "competitor": {
+      "already": 369,
+      "blocked": 52,
+      "both_always_open_alone": 86,
+      "both_needed_at_actual_readings": 3,
+      "checked": 89,
+      "joint_blocked": 3,
+      "no_guarantee": 89,
+      "open": 89,
+      "pair_blocked": 3,
+      "pair_open": 86,
+      "potential_joint_only": 6,
+      "potential_pass": 0,
+      "potential_rejection": 6,
+      "reopened": 2
+    }
+  },
+  "joint_at_observed_readings": [
+    "spillage/0/kgcnn_dimenetPP",
+    "formation_energy_peratom/64/kgcnn_dimenetPP",
+    "epsx/94/kgcnn_dimenetPP",
+    "optb88vdw_bandgap/136/kgcnn_dimenetPP"
+  ],
+  "trace_digest": "c9ceced9b918d9a1d3bbdc858e014e57cb8097ba17b66e7962410b8aef37d482"
+}

@@ -9,7 +9,7 @@ from decimal import Decimal
 ID = re.compile(r"[a-z0-9][a-z0-9_.:-]{0,119}")
 FIELDS = {
     "idea": "title field kind observation cause rival test needs alternatives source origin accept salvage system excludes requires packet photometry",
-    "evidence": "title field text source grade offers requires excludes failed system until orbit planet from_lead panel",
+    "evidence": "title field text source grade offers requires excludes failed system until orbit planet from_lead panel screen replication",
     "trial": "idea using verdict text source observed system route",
     "review": "idea target useful text",
     "contrast": "study protocol field method_a method_b metric unit op target case arm value source",
@@ -58,7 +58,9 @@ SCALES = {
     "fraction": {"%": "0.01", "fraction": 1},
 }
 UNITS = {
-    u: (dimension, Decimal(str(k))) for dimension, group in SCALES.items() for u, k in group.items()
+    u: (dimension, Decimal(str(k)))
+    for dimension, group in SCALES.items()
+    for u, k in group.items()
 }
 
 
@@ -130,7 +132,8 @@ def measurement(obj, need):
 
 def measures(xs, need=True):
     check(
-        isinstance(xs, list) and len(xs) <= MAX_LOGICAL, "Supply a list of up to ten measurements."
+        isinstance(xs, list) and len(xs) <= MAX_LOGICAL,
+        "Supply a list of up to ten measurements.",
     )
     for m in xs:
         measurement(m, need)
@@ -193,6 +196,13 @@ def validate(event):
     for k in ("needs", "offers", "requires", "observed", "accept", "salvage"):
         if k in event:
             measures(event[k], k in ("needs", "requires", "accept"))
+    if "replication" in event:
+        from .replication import check_fields
+        check_fields(event)
+    if "screen" in event:
+        from .screen_watch import check_attachment
+
+        check_attachment(event)
     if "panel" in event:
         from .panels import validate_receipt
 
@@ -264,6 +274,12 @@ def relate(event, previous):
         )
         return item
 
+    if "replication" in event:
+        from .replication import check_link
+        check_link(event,previous)
+    if "screen" in event:
+        from .screen_watch import check_source
+        check_source(event, previous)
     if t == "idea" and "origin" in event:
         record = ref(event["origin"], ("evidence",))
         check(
@@ -293,13 +309,18 @@ def relate(event, previous):
                     key != idea["id"] and (obj.get("offers") or obj.get("salvage")),
                     "Trial references need a reusable measurement.",
                 )
+            if idea["id"].startswith("next.") and idea.get("source","").startswith("Local panel · "):
+                from .screen_watch import check_trial
+                check_trial(event,idea,previous)
             check(any(routes(idea)), "A trial needs explicit targets.")
             if len(routes(idea)) > 1 and not idea.get("accept"):
                 check(
                     "route" in event,
                     "Name the route tested when alternatives have different targets.",
                 )
-            check(event.get("route", 0) < len(routes(idea)), "Route is not present on the project.")
+            check(
+                event.get("route", 0) < len(routes(idea)), "Route is not present on the project."
+            )
             verdict = observed_verdict(idea, event)
             check(event["verdict"] == verdict, f"Measurements imply '{verdict}'.")
 

@@ -29,7 +29,9 @@ class Handler(BaseHTTPRequestHandler):
     def log_message(self, *args):
         pass
 
-    def send(self, status, data, mime="application/json; charset=utf-8", download=False):
+    def send(
+        self, status, data, mime="application/json; charset=utf-8", download=False
+    ):
         payload = data if isinstance(data, bytes) else canonical(data).encode()
         self.send_response(status)
         self.send_header("Content-Type", mime)
@@ -40,10 +42,12 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header(
             "Content-Security-Policy",
             "default-src 'self'; object-src 'none'; base-uri 'none'; "
-            "frame-ancestors 'none'; form-action 'self'; style-src 'self' 'unsafe-inline'",
+            "frame-ancestors 'none'; form-action 'self'; worker-src 'self' blob:; img-src 'self' data:; style-src 'self' 'unsafe-inline'",
         )
         if download:
-            self.send_header("Content-Disposition", 'attachment; filename="second-wind.json"')
+            self.send_header(
+                "Content-Disposition", 'attachment; filename="second-wind.json"'
+            )
         self.end_headers()
         self.wfile.write(payload)
 
@@ -53,7 +57,9 @@ class Handler(BaseHTTPRequestHandler):
         if host not in (f"127.0.0.1:{port}", f"localhost:{port}") or (
             self.headers.get("Origin") not in (None, "http://" + host)
         ):
-            return self.send(403, {"error": "Open the local address printed by Second Wind."})
+            return self.send(
+                403, {"error": "Open the local address printed by Second Wind."}
+            )
         path = urlsplit(self.path).path
         if not post and path in CONTENTS:
             asset = STATIC / CONTENTS[path]
@@ -67,10 +73,17 @@ class Handler(BaseHTTPRequestHandler):
                 "Use the Second Wind JSON interface.",
             )
             size = int(self.headers.get("Content-Length", "0"))
-            check(0 < size <= 4 * ((MAX_FILE + 2) // 3) + 65536, "Payload size out of range.")
+            check(
+                0 < size <= 4 * ((MAX_FILE + 2) // 3) + 65536,
+                "Payload size out of range.",
+            )
             obj = loads(self.rfile.read(size).decode())
             check(isinstance(obj, dict), "Expected an object.")
-        self.send(200, self.server.workspace.call(self.path, obj), download=path == "/api/download")
+        self.send(
+            200,
+            self.server.workspace.call(self.path, obj),
+            download=path == "/api/download",
+        )
 
     def respond(self, write):
         try:
@@ -92,7 +105,10 @@ class Handler(BaseHTTPRequestHandler):
             pass
         except Exception as exc:
             self.send(
-                500, {"error": "Could not finish the request. Check the notebook before retrying."}
+                500,
+                {
+                    "error": "Could not finish the request. Check the notebook before retrying."
+                },
             )
             print(type(exc).__name__, str(exc), flush=True)
 

@@ -1,0 +1,1170 @@
+{
+  "batch": 4,
+  "evaluations": {
+    "coarse": {
+      "materials": {
+        "already": 0,
+        "answers": {
+          "blocked": 90,
+          "reopened": 12
+        },
+        "eligible": 102,
+        "panels": 102,
+        "policies": {
+          "error": {
+            "early": 99,
+            "limit": 0,
+            "revealed": 1020,
+            "zero": 57
+          },
+          "order": {
+            "early": 99,
+            "limit": 0,
+            "revealed": 1100,
+            "zero": 57
+          },
+          "proof": {
+            "early": 100,
+            "limit": 0,
+            "revealed": 860,
+            "zero": 57
+          },
+          "shared": {
+            "early": 97,
+            "limit": 0,
+            "revealed": 1020,
+            "zero": 57
+          },
+          "shuffle1": {
+            "early": 98,
+            "limit": 0,
+            "revealed": 1068,
+            "zero": 57
+          },
+          "shuffle2": {
+            "early": 99,
+            "limit": 0,
+            "revealed": 1052,
+            "zero": 57
+          },
+          "shuffle3": {
+            "early": 99,
+            "limit": 0,
+            "revealed": 1112,
+            "zero": 57
+          },
+          "spread": {
+            "early": 98,
+            "limit": 0,
+            "revealed": 1088,
+            "zero": 57
+          },
+          "width": {
+            "early": 96,
+            "limit": 0,
+            "revealed": 1008,
+            "zero": 57
+          }
+        },
+        "rows": 4080
+      },
+      "tasks": {
+        "bulk_modulus_kv": {
+          "already": 0,
+          "answers": {
+            "blocked": 14,
+            "reopened": 4
+          },
+          "eligible": 18,
+          "panels": 18,
+          "policies": {
+            "error": {
+              "early": 17,
+              "limit": 0,
+              "revealed": 276,
+              "zero": 9
+            },
+            "order": {
+              "early": 16,
+              "limit": 0,
+              "revealed": 288,
+              "zero": 9
+            },
+            "proof": {
+              "early": 17,
+              "limit": 0,
+              "revealed": 252,
+              "zero": 9
+            },
+            "shared": {
+              "early": 15,
+              "limit": 0,
+              "revealed": 288,
+              "zero": 9
+            },
+            "shuffle1": {
+              "early": 16,
+              "limit": 0,
+              "revealed": 284,
+              "zero": 9
+            },
+            "shuffle2": {
+              "early": 17,
+              "limit": 0,
+              "revealed": 288,
+              "zero": 9
+            },
+            "shuffle3": {
+              "early": 16,
+              "limit": 0,
+              "revealed": 288,
+              "zero": 9
+            },
+            "spread": {
+              "early": 16,
+              "limit": 0,
+              "revealed": 280,
+              "zero": 9
+            },
+            "width": {
+              "early": 14,
+              "limit": 0,
+              "revealed": 288,
+              "zero": 9
+            }
+          },
+          "rows": 720
+        },
+        "co2_RM_8852": {
+          "already": 5,
+          "answers": {
+            "blocked": 3,
+            "reopened": 4
+          },
+          "eligible": 7,
+          "panels": 12,
+          "policies": {
+            "error": {
+              "early": 7,
+              "limit": 0,
+              "revealed": 180,
+              "zero": 5
+            },
+            "order": {
+              "early": 7,
+              "limit": 0,
+              "revealed": 64,
+              "zero": 5
+            },
+            "proof": {
+              "early": 7,
+              "limit": 0,
+              "revealed": 64,
+              "zero": 5
+            },
+            "shared": {
+              "early": 7,
+              "limit": 0,
+              "revealed": 112,
+              "zero": 5
+            },
+            "shuffle1": {
+              "early": 7,
+              "limit": 0,
+              "revealed": 120,
+              "zero": 5
+            },
+            "shuffle2": {
+              "early": 7,
+              "limit": 0,
+              "revealed": 136,
+              "zero": 5
+            },
+            "shuffle3": {
+              "early": 7,
+              "limit": 0,
+              "revealed": 128,
+              "zero": 5
+            },
+            "spread": {
+              "early": 7,
+              "limit": 0,
+              "revealed": 180,
+              "zero": 5
+            },
+            "width": {
+              "early": 7,
+              "limit": 0,
+              "revealed": 124,
+              "zero": 5
+            }
+          },
+          "rows": 833
+        },
+        "exfoliation_energy": {
+          "already": 0,
+          "answers": {
+            "blocked": 10,
+            "reopened": 2
+          },
+          "eligible": 12,
+          "panels": 12,
+          "policies": {
+            "error": {
+              "early": 11,
+              "limit": 0,
+              "revealed": 128,
+              "zero": 7
+            },
+            "order": {
+              "early": 11,
+              "limit": 0,
+              "revealed": 144,
+              "zero": 7
+            },
+            "proof": {
+              "early": 12,
+              "limit": 0,
+              "revealed": 100,
+              "zero": 7
+            },
+            "shared": {
+              "early": 11,
+              "limit": 0,
+              "revealed": 128,
+              "zero": 7
+            },
+            "shuffle1": {
+              "early": 11,
+              "limit": 0,
+              "revealed": 128,
+              "zero": 7
+            },
+            "shuffle2": {
+              "early": 11,
+              "limit": 0,
+              "revealed": 140,
+              "zero": 7
+            },
+            "shuffle3": {
+              "early": 11,
+              "limit": 0,
+              "revealed": 152,
+              "zero": 7
+            },
+            "spread": {
+              "early": 11,
+              "limit": 0,
+              "revealed": 136,
+              "zero": 7
+            },
+            "width": {
+              "early": 12,
+              "limit": 0,
+              "revealed": 128,
+              "zero": 7
+            }
+          },
+          "rows": 480
+        },
+        "mbj_bandgap": {
+          "already": 0,
+          "answers": {
+            "blocked": 15,
+            "reopened": 3
+          },
+          "eligible": 18,
+          "panels": 18,
+          "policies": {
+            "error": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 156,
+              "zero": 11
+            },
+            "order": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 140,
+              "zero": 11
+            },
+            "proof": {
+              "early": 17,
+              "limit": 0,
+              "revealed": 132,
+              "zero": 11
+            },
+            "shared": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 136,
+              "zero": 11
+            },
+            "shuffle1": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 152,
+              "zero": 11
+            },
+            "shuffle2": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 140,
+              "zero": 11
+            },
+            "shuffle3": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 152,
+              "zero": 11
+            },
+            "spread": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 148,
+              "zero": 11
+            },
+            "width": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 128,
+              "zero": 11
+            }
+          },
+          "rows": 720
+        },
+        "shear_modulus_gv": {
+          "already": 0,
+          "answers": {
+            "blocked": 17,
+            "reopened": 1
+          },
+          "eligible": 18,
+          "panels": 18,
+          "policies": {
+            "error": {
+              "early": 17,
+              "limit": 0,
+              "revealed": 172,
+              "zero": 11
+            },
+            "order": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 196,
+              "zero": 11
+            },
+            "proof": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 108,
+              "zero": 11
+            },
+            "shared": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 168,
+              "zero": 11
+            },
+            "shuffle1": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 168,
+              "zero": 11
+            },
+            "shuffle2": {
+              "early": 17,
+              "limit": 0,
+              "revealed": 180,
+              "zero": 11
+            },
+            "shuffle3": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 180,
+              "zero": 11
+            },
+            "spread": {
+              "early": 17,
+              "limit": 0,
+              "revealed": 180,
+              "zero": 11
+            },
+            "width": {
+              "early": 16,
+              "limit": 0,
+              "revealed": 196,
+              "zero": 11
+            }
+          },
+          "rows": 720
+        },
+        "slme": {
+          "already": 0,
+          "answers": {
+            "blocked": 16,
+            "reopened": 2
+          },
+          "eligible": 18,
+          "panels": 18,
+          "policies": {
+            "error": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 100,
+              "zero": 13
+            },
+            "order": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 104,
+              "zero": 13
+            },
+            "proof": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 92,
+              "zero": 13
+            },
+            "shared": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 96,
+              "zero": 13
+            },
+            "shuffle1": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 104,
+              "zero": 13
+            },
+            "shuffle2": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 100,
+              "zero": 13
+            },
+            "shuffle3": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 116,
+              "zero": 13
+            },
+            "spread": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 120,
+              "zero": 13
+            },
+            "width": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 116,
+              "zero": 13
+            }
+          },
+          "rows": 720
+        },
+        "spillage": {
+          "already": 0,
+          "answers": {
+            "blocked": 18
+          },
+          "eligible": 18,
+          "panels": 18,
+          "policies": {
+            "error": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 188,
+              "zero": 6
+            },
+            "order": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 228,
+              "zero": 6
+            },
+            "proof": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 176,
+              "zero": 6
+            },
+            "shared": {
+              "early": 17,
+              "limit": 0,
+              "revealed": 204,
+              "zero": 6
+            },
+            "shuffle1": {
+              "early": 17,
+              "limit": 0,
+              "revealed": 232,
+              "zero": 6
+            },
+            "shuffle2": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 204,
+              "zero": 6
+            },
+            "shuffle3": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 224,
+              "zero": 6
+            },
+            "spread": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 224,
+              "zero": 6
+            },
+            "width": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 152,
+              "zero": 6
+            }
+          },
+          "rows": 720
+        }
+      }
+    },
+    "missing": {
+      "materials": {
+        "already": 0,
+        "answers": {
+          "blocked": 90,
+          "reopened": 12
+        },
+        "eligible": 102,
+        "panels": 102,
+        "policies": {
+          "error": {
+            "early": 88,
+            "limit": 0,
+            "revealed": 2616,
+            "zero": 0
+          },
+          "order": {
+            "early": 62,
+            "limit": 0,
+            "revealed": 3668,
+            "zero": 0
+          },
+          "proof": {
+            "early": 88,
+            "limit": 0,
+            "revealed": 2184,
+            "zero": 0
+          },
+          "shared": {
+            "early": 86,
+            "limit": 0,
+            "revealed": 2916,
+            "zero": 0
+          },
+          "shuffle1": {
+            "early": 63,
+            "limit": 0,
+            "revealed": 3608,
+            "zero": 0
+          },
+          "shuffle2": {
+            "early": 66,
+            "limit": 0,
+            "revealed": 3588,
+            "zero": 0
+          },
+          "shuffle3": {
+            "early": 66,
+            "limit": 0,
+            "revealed": 3584,
+            "zero": 0
+          },
+          "spread": {
+            "early": 78,
+            "limit": 0,
+            "revealed": 2988,
+            "zero": 0
+          },
+          "width": {
+            "early": 62,
+            "limit": 0,
+            "revealed": 3668,
+            "zero": 0
+          }
+        },
+        "rows": 4080
+      },
+      "tasks": {
+        "bulk_modulus_kv": {
+          "already": 0,
+          "answers": {
+            "blocked": 14,
+            "reopened": 4
+          },
+          "eligible": 18,
+          "panels": 18,
+          "policies": {
+            "error": {
+              "early": 13,
+              "limit": 0,
+              "revealed": 496,
+              "zero": 0
+            },
+            "order": {
+              "early": 6,
+              "limit": 0,
+              "revealed": 696,
+              "zero": 0
+            },
+            "proof": {
+              "early": 13,
+              "limit": 0,
+              "revealed": 460,
+              "zero": 0
+            },
+            "shared": {
+              "early": 11,
+              "limit": 0,
+              "revealed": 608,
+              "zero": 0
+            },
+            "shuffle1": {
+              "early": 5,
+              "limit": 0,
+              "revealed": 692,
+              "zero": 0
+            },
+            "shuffle2": {
+              "early": 9,
+              "limit": 0,
+              "revealed": 652,
+              "zero": 0
+            },
+            "shuffle3": {
+              "early": 9,
+              "limit": 0,
+              "revealed": 668,
+              "zero": 0
+            },
+            "spread": {
+              "early": 12,
+              "limit": 0,
+              "revealed": 580,
+              "zero": 0
+            },
+            "width": {
+              "early": 6,
+              "limit": 0,
+              "revealed": 696,
+              "zero": 0
+            }
+          },
+          "rows": 720
+        },
+        "co2_RM_8852": {
+          "already": 5,
+          "answers": {
+            "blocked": 3,
+            "reopened": 4
+          },
+          "eligible": 7,
+          "panels": 12,
+          "policies": {
+            "error": {
+              "early": 3,
+              "limit": 0,
+              "revealed": 680,
+              "zero": 0
+            },
+            "order": {
+              "early": 3,
+              "limit": 0,
+              "revealed": 676,
+              "zero": 0
+            },
+            "proof": {
+              "early": 3,
+              "limit": 0,
+              "revealed": 644,
+              "zero": 0
+            },
+            "shared": {
+              "early": 3,
+              "limit": 0,
+              "revealed": 652,
+              "zero": 0
+            },
+            "shuffle1": {
+              "early": 3,
+              "limit": 0,
+              "revealed": 724,
+              "zero": 0
+            },
+            "shuffle2": {
+              "early": 3,
+              "limit": 0,
+              "revealed": 724,
+              "zero": 0
+            },
+            "shuffle3": {
+              "early": 3,
+              "limit": 0,
+              "revealed": 720,
+              "zero": 0
+            },
+            "spread": {
+              "early": 3,
+              "limit": 0,
+              "revealed": 688,
+              "zero": 0
+            },
+            "width": {
+              "early": 3,
+              "limit": 0,
+              "revealed": 676,
+              "zero": 0
+            }
+          },
+          "rows": 833
+        },
+        "exfoliation_energy": {
+          "already": 0,
+          "answers": {
+            "blocked": 10,
+            "reopened": 2
+          },
+          "eligible": 12,
+          "panels": 12,
+          "policies": {
+            "error": {
+              "early": 10,
+              "limit": 0,
+              "revealed": 328,
+              "zero": 0
+            },
+            "order": {
+              "early": 7,
+              "limit": 0,
+              "revealed": 452,
+              "zero": 0
+            },
+            "proof": {
+              "early": 10,
+              "limit": 0,
+              "revealed": 288,
+              "zero": 0
+            },
+            "shared": {
+              "early": 10,
+              "limit": 0,
+              "revealed": 372,
+              "zero": 0
+            },
+            "shuffle1": {
+              "early": 6,
+              "limit": 0,
+              "revealed": 436,
+              "zero": 0
+            },
+            "shuffle2": {
+              "early": 7,
+              "limit": 0,
+              "revealed": 440,
+              "zero": 0
+            },
+            "shuffle3": {
+              "early": 6,
+              "limit": 0,
+              "revealed": 440,
+              "zero": 0
+            },
+            "spread": {
+              "early": 10,
+              "limit": 0,
+              "revealed": 352,
+              "zero": 0
+            },
+            "width": {
+              "early": 7,
+              "limit": 0,
+              "revealed": 452,
+              "zero": 0
+            }
+          },
+          "rows": 480
+        },
+        "mbj_bandgap": {
+          "already": 0,
+          "answers": {
+            "blocked": 15,
+            "reopened": 3
+          },
+          "eligible": 18,
+          "panels": 18,
+          "policies": {
+            "error": {
+              "early": 15,
+              "limit": 0,
+              "revealed": 432,
+              "zero": 0
+            },
+            "order": {
+              "early": 13,
+              "limit": 0,
+              "revealed": 600,
+              "zero": 0
+            },
+            "proof": {
+              "early": 15,
+              "limit": 0,
+              "revealed": 348,
+              "zero": 0
+            },
+            "shared": {
+              "early": 15,
+              "limit": 0,
+              "revealed": 420,
+              "zero": 0
+            },
+            "shuffle1": {
+              "early": 14,
+              "limit": 0,
+              "revealed": 588,
+              "zero": 0
+            },
+            "shuffle2": {
+              "early": 12,
+              "limit": 0,
+              "revealed": 620,
+              "zero": 0
+            },
+            "shuffle3": {
+              "early": 11,
+              "limit": 0,
+              "revealed": 608,
+              "zero": 0
+            },
+            "spread": {
+              "early": 15,
+              "limit": 0,
+              "revealed": 484,
+              "zero": 0
+            },
+            "width": {
+              "early": 13,
+              "limit": 0,
+              "revealed": 600,
+              "zero": 0
+            }
+          },
+          "rows": 720
+        },
+        "shear_modulus_gv": {
+          "already": 0,
+          "answers": {
+            "blocked": 17,
+            "reopened": 1
+          },
+          "eligible": 18,
+          "panels": 18,
+          "policies": {
+            "error": {
+              "early": 16,
+              "limit": 0,
+              "revealed": 452,
+              "zero": 0
+            },
+            "order": {
+              "early": 10,
+              "limit": 0,
+              "revealed": 664,
+              "zero": 0
+            },
+            "proof": {
+              "early": 16,
+              "limit": 0,
+              "revealed": 360,
+              "zero": 0
+            },
+            "shared": {
+              "early": 17,
+              "limit": 0,
+              "revealed": 508,
+              "zero": 0
+            },
+            "shuffle1": {
+              "early": 13,
+              "limit": 0,
+              "revealed": 624,
+              "zero": 0
+            },
+            "shuffle2": {
+              "early": 14,
+              "limit": 0,
+              "revealed": 620,
+              "zero": 0
+            },
+            "shuffle3": {
+              "early": 14,
+              "limit": 0,
+              "revealed": 620,
+              "zero": 0
+            },
+            "spread": {
+              "early": 16,
+              "limit": 0,
+              "revealed": 516,
+              "zero": 0
+            },
+            "width": {
+              "early": 10,
+              "limit": 0,
+              "revealed": 664,
+              "zero": 0
+            }
+          },
+          "rows": 720
+        },
+        "slme": {
+          "already": 0,
+          "answers": {
+            "blocked": 16,
+            "reopened": 2
+          },
+          "eligible": 18,
+          "panels": 18,
+          "policies": {
+            "error": {
+              "early": 16,
+              "limit": 0,
+              "revealed": 404,
+              "zero": 0
+            },
+            "order": {
+              "early": 16,
+              "limit": 0,
+              "revealed": 576,
+              "zero": 0
+            },
+            "proof": {
+              "early": 16,
+              "limit": 0,
+              "revealed": 332,
+              "zero": 0
+            },
+            "shared": {
+              "early": 16,
+              "limit": 0,
+              "revealed": 472,
+              "zero": 0
+            },
+            "shuffle1": {
+              "early": 14,
+              "limit": 0,
+              "revealed": 604,
+              "zero": 0
+            },
+            "shuffle2": {
+              "early": 13,
+              "limit": 0,
+              "revealed": 592,
+              "zero": 0
+            },
+            "shuffle3": {
+              "early": 12,
+              "limit": 0,
+              "revealed": 596,
+              "zero": 0
+            },
+            "spread": {
+              "early": 15,
+              "limit": 0,
+              "revealed": 436,
+              "zero": 0
+            },
+            "width": {
+              "early": 16,
+              "limit": 0,
+              "revealed": 576,
+              "zero": 0
+            }
+          },
+          "rows": 720
+        },
+        "spillage": {
+          "already": 0,
+          "answers": {
+            "blocked": 18
+          },
+          "eligible": 18,
+          "panels": 18,
+          "policies": {
+            "error": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 504,
+              "zero": 0
+            },
+            "order": {
+              "early": 10,
+              "limit": 0,
+              "revealed": 680,
+              "zero": 0
+            },
+            "proof": {
+              "early": 18,
+              "limit": 0,
+              "revealed": 396,
+              "zero": 0
+            },
+            "shared": {
+              "early": 17,
+              "limit": 0,
+              "revealed": 536,
+              "zero": 0
+            },
+            "shuffle1": {
+              "early": 11,
+              "limit": 0,
+              "revealed": 664,
+              "zero": 0
+            },
+            "shuffle2": {
+              "early": 11,
+              "limit": 0,
+              "revealed": 664,
+              "zero": 0
+            },
+            "shuffle3": {
+              "early": 14,
+              "limit": 0,
+              "revealed": 652,
+              "zero": 0
+            },
+            "spread": {
+              "early": 10,
+              "limit": 0,
+              "revealed": 620,
+              "zero": 0
+            },
+            "width": {
+              "early": 10,
+              "limit": 0,
+              "revealed": 680,
+              "zero": 0
+            }
+          },
+          "rows": 720
+        }
+      }
+    }
+  },
+  "inputs": {
+    "bulk_modulus_kv": {
+      "blocks": 3,
+      "extra": 0,
+      "missing": 0,
+      "nonfinite": {
+        "alignn_model": 0,
+        "cfid": 0,
+        "kgcnn_dimenetPP": 0,
+        "kgcnn_schnet": 0,
+        "matminer_rf": 0,
+        "matminer_xgboost": 0
+      },
+      "not_selected": 1848,
+      "removed": 0,
+      "source": 1968
+    },
+    "co2_RM_8852": {
+      "coordinates": 119,
+      "labs": 12
+    },
+    "exfoliation_energy": {
+      "blocks": 2,
+      "extra": 0,
+      "missing": 0,
+      "nonfinite": {
+        "alignn_model": 0,
+        "cfid": 0,
+        "kgcnn_dimenetPP": 0,
+        "kgcnn_schnet": 0,
+        "matminer_rf": 0,
+        "matminer_xgboost": 0
+      },
+      "not_selected": 1,
+      "removed": 0,
+      "source": 81
+    },
+    "mbj_bandgap": {
+      "blocks": 3,
+      "extra": 0,
+      "missing": 0,
+      "nonfinite": {
+        "alignn_model": 0,
+        "cfid": 0,
+        "kgcnn_dimenetPP": 0,
+        "kgcnn_schnet": 0,
+        "matminer_rf": 0,
+        "matminer_xgboost": 0
+      },
+      "not_selected": 1695,
+      "removed": 0,
+      "source": 1815
+    },
+    "shear_modulus_gv": {
+      "blocks": 3,
+      "extra": 0,
+      "missing": 0,
+      "nonfinite": {
+        "alignn_model": 0,
+        "cfid": 0,
+        "kgcnn_dimenetPP": 0,
+        "kgcnn_schnet": 0,
+        "matminer_rf": 0,
+        "matminer_xgboost": 0
+      },
+      "not_selected": 1848,
+      "removed": 0,
+      "source": 1968
+    },
+    "slme": {
+      "blocks": 3,
+      "extra": 0,
+      "missing": 0,
+      "nonfinite": {
+        "alignn_model": 0,
+        "cfid": 0,
+        "kgcnn_dimenetPP": 0,
+        "kgcnn_schnet": 0,
+        "matminer_rf": 0,
+        "matminer_xgboost": 0
+      },
+      "not_selected": 786,
+      "removed": 0,
+      "source": 906
+    },
+    "spillage": {
+      "blocks": 3,
+      "extra": 0,
+      "missing": 0,
+      "nonfinite": {
+        "alignn_model": 0,
+        "cfid": 0,
+        "kgcnn_dimenetPP": 0,
+        "kgcnn_schnet": 0,
+        "matminer_rf": 0,
+        "matminer_xgboost": 0
+      },
+      "not_selected": 1017,
+      "removed": 0,
+      "source": 1137
+    }
+  },
+  "trace_sha256": "4ce6e5ef5fbaf22daaa44fe2f1211182aa4efa2f380ff45610d0c157fbdca527"
+}

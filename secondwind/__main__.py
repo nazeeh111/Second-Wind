@@ -44,6 +44,9 @@ def parser():
         if name == "serve":
             s.add_argument("--port", type=int, default=8765)
             s.add_argument("--open", action="store_true")
+    from .screen import add_commands
+
+    add_commands(sub)
     q = sub.add_parser("partners", help="Find and verify a minimum blend of archived estimates")
     q.add_argument("file", type=Path)
     q.add_argument(
@@ -93,6 +96,10 @@ def cli(args):
     a = p.parse_args(args)
     if not a.cmd:
         a = p.parse_args([*args, "serve"])
+    if a.cmd == "screen":
+        from .screen import run
+
+        return run(a)
     if a.cmd == "partners":
         from .panels import analyze
 

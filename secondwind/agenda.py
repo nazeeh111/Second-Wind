@@ -41,6 +41,7 @@ def exercise(events, as_of=None):
             item["type"] != "idea"
             or "packet" in item
             or "photometry" in item
+            or item.get("source", "").startswith("Local panel · ")
             or item["id"] in index.challenges
         ):
             continue
@@ -66,7 +67,9 @@ def exercise(events, as_of=None):
     bounded |= len(keys) > MAX_CANDIDATES
     menu = [readings[k] for k in keys[:MAX_CANDIDATES]]
     virtual = [
-        dict(id=f"ask/{j}", type="evidence", offers=[m["fact"]], system=m["system"] or "ask/system")
+        dict(
+            id=f"ask/{j}", type="evidence", offers=[m["fact"]], system=m["system"] or "ask/system"
+        )
         for j, m in enumerate(menu)
     ]
     trials = 0

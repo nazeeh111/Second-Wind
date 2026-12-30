@@ -1,0 +1,190 @@
+{
+  "repository": "usnistgov/jarvis_leaderboard",
+  "commit": "57afc55f94c8a6f4562f73a3173968cd4b2f83b1",
+  "tasks": [
+    {
+      "property": "formation_energy_peratom",
+      "truth": {
+        "path": "jarvis_leaderboard/benchmarks/AI/SinglePropertyPrediction/dft_3d_formation_energy_peratom.json.zip",
+        "size": 408864,
+        "blob": "3439c6d8b96c9b84487211c444e9b94f76784cf4"
+      },
+      "models": [
+        {
+          "name": "cfid",
+          "path": "jarvis_leaderboard/contributions/cfid/AI-SinglePropertyPrediction-formation_energy_peratom-dft_3d-test-mae.csv.zip",
+          "size": 73470,
+          "blob": "9bbf53a54c32fecbc3af1d8e0a1b66908c55a6e7"
+        },
+        {
+          "name": "matminer_rf",
+          "path": "jarvis_leaderboard/contributions/matminer_rf/AI-SinglePropertyPrediction-formation_energy_peratom-dft_3d-test-mae.csv.zip",
+          "size": 56631,
+          "blob": "e5d145540591ceae307d2e5b2a239bbf1255d163"
+        },
+        {
+          "name": "matminer_xgboost",
+          "path": "jarvis_leaderboard/contributions/matminer_xgboost/AI-SinglePropertyPrediction-formation_energy_peratom-dft_3d-test-mae.csv.zip",
+          "size": 48839,
+          "blob": "4ad09d1bafede20984f2c4c949496e1d3f975cad"
+        },
+        {
+          "name": "kgcnn_schnet",
+          "path": "jarvis_leaderboard/contributions/kgcnn_schnet/AI-SinglePropertyPrediction-formation_energy_peratom-dft_3d-test-mae.csv.zip",
+          "size": 74080,
+          "blob": "78b4b99d9416ccd860b5a19558a483358b45a882"
+        },
+        {
+          "name": "kgcnn_dimenetPP",
+          "path": "jarvis_leaderboard/contributions/kgcnn_dimenetPP/AI-SinglePropertyPrediction-formation_energy_peratom-dft_3d-test-mae.csv.zip",
+          "size": 73655,
+          "blob": "3c0824106b55b14dfa9d5bfa471aaf375fc0966a"
+        },
+        {
+          "name": "alignn_model",
+          "path": "jarvis_leaderboard/contributions/alignn_model/AI-SinglePropertyPrediction-formation_energy_peratom-dft_3d-test-mae.csv.zip",
+          "size": 63788,
+          "blob": "e6a49b963fd09540a0e68848e56f15c8280ff9a2"
+        }
+      ]
+    },
+    {
+      "property": "magmom_oszicar",
+      "truth": {
+        "path": "jarvis_leaderboard/benchmarks/AI/SinglePropertyPrediction/dft_3d_magmom_oszicar.json.zip",
+        "size": 225224,
+        "blob": "cdc5b4539aac4297a9528f324e45744e4b29afe2"
+      },
+      "models": [
+        {
+          "name": "cfid",
+          "path": "jarvis_leaderboard/contributions/cfid/AI-SinglePropertyPrediction-magmom_oszicar-dft_3d-test-mae.csv.zip",
+          "size": 68062,
+          "blob": "ceb8239d9a03db271395366cb40ff059d54bd220"
+        },
+        {
+          "name": "matminer_rf",
+          "path": "jarvis_leaderboard/contributions/matminer_rf/AI-SinglePropertyPrediction-magmom_oszicar-dft_3d-test-mae.csv.zip",
+          "size": 35039,
+          "blob": "fbf8d26e857b49f5610b03dcb659f4e0afdde926"
+        },
+        {
+          "name": "matminer_xgboost",
+          "path": "jarvis_leaderboard/contributions/matminer_xgboost/AI-SinglePropertyPrediction-magmom_oszicar-dft_3d-test-mae.csv.zip",
+          "size": 46570,
+          "blob": "4798d2205283b8d345307f383ec6c333c89037ea"
+        },
+        {
+          "name": "kgcnn_schnet",
+          "path": "jarvis_leaderboard/contributions/kgcnn_schnet/AI-SinglePropertyPrediction-magmom_oszicar-dft_3d-test-mae.csv.zip",
+          "size": 20561,
+          "blob": "1dbdb088de8fa2ca1ccd1955ed83689e8f79c2eb"
+        },
+        {
+          "name": "kgcnn_dimenetPP",
+          "path": "jarvis_leaderboard/contributions/kgcnn_dimenetPP/AI-SinglePropertyPrediction-magmom_oszicar-dft_3d-test-mae.csv.zip",
+          "size": 30563,
+          "blob": "7d09563b1a7f20ee674e0fcfd39fcc73ef9f8ba2"
+        },
+        {
+          "name": "alignn_model",
+          "path": "jarvis_leaderboard/contributions/alignn_model/AI-SinglePropertyPrediction-magmom_oszicar-dft_3d-test-mae.csv.zip",
+          "size": 41231,
+          "blob": "b5157a1563174805771c2bb6a055acce0c1fd523"
+        }
+      ]
+    },
+    {
+      "property": "epsx",
+      "truth": {
+        "path": "jarvis_leaderboard/benchmarks/AI/SinglePropertyPrediction/dft_3d_epsx.json.zip",
+        "size": 343145,
+        "blob": "705b8bc926465588b42f48f573abab48fb1bc7b9"
+      },
+      "models": [
+        {
+          "name": "cfid",
+          "path": "jarvis_leaderboard/contributions/cfid/AI-SinglePropertyPrediction-epsx-dft_3d-test-mae.csv.zip",
+          "size": 58997,
+          "blob": "39b4d00b36b9f21f1cc3055924d40561c824d780"
+        },
+        {
+          "name": "matminer_rf",
+          "path": "jarvis_leaderboard/contributions/matminer_rf/AI-SinglePropertyPrediction-epsx-dft_3d-test-mae.csv.zip",
+          "size": 46377,
+          "blob": "8ea98eba32404435bda7be81b8281496e1285019"
+        },
+        {
+          "name": "matminer_xgboost",
+          "path": "jarvis_leaderboard/contributions/matminer_xgboost/AI-SinglePropertyPrediction-epsx-dft_3d-test-mae.csv.zip",
+          "size": 38455,
+          "blob": "e3afd3b199a595ff78fa1050c70cc5374477e973"
+        },
+        {
+          "name": "kgcnn_schnet",
+          "path": "jarvis_leaderboard/contributions/kgcnn_schnet/AI-SinglePropertyPrediction-epsx-dft_3d-test-mae.csv.zip",
+          "size": 53563,
+          "blob": "a4f7e9f0d955ad95c56c20d4247a0a92e3ce7dca"
+        },
+        {
+          "name": "kgcnn_dimenetPP",
+          "path": "jarvis_leaderboard/contributions/kgcnn_dimenetPP/AI-SinglePropertyPrediction-epsx-dft_3d-test-mae.csv.zip",
+          "size": 51078,
+          "blob": "fc0d31c4c392cd147201a32030828adae003bf5e"
+        },
+        {
+          "name": "alignn_model",
+          "path": "jarvis_leaderboard/contributions/alignn_model/AI-SinglePropertyPrediction-epsx-dft_3d-test-mae.csv.zip",
+          "size": 58299,
+          "blob": "918550bce3603b7e6b6b5b2527e5dcebbc4fec97"
+        }
+      ]
+    },
+    {
+      "property": "optb88vdw_bandgap",
+      "truth": {
+        "path": "jarvis_leaderboard/benchmarks/AI/SinglePropertyPrediction/dft_3d_optb88vdw_bandgap.json.zip",
+        "size": 260687,
+        "blob": "7fb7e1a04267376ce488879cd43de1718bad9109"
+      },
+      "models": [
+        {
+          "name": "cfid",
+          "path": "jarvis_leaderboard/contributions/cfid/AI-SinglePropertyPrediction-optb88vdw_bandgap-dft_3d-test-mae.csv.zip",
+          "size": 72280,
+          "blob": "843892e95531bb3fb160b61631c053443b7e69ab"
+        },
+        {
+          "name": "matminer_rf",
+          "path": "jarvis_leaderboard/contributions/matminer_rf/AI-SinglePropertyPrediction-optb88vdw_bandgap-dft_3d-test-mae.csv.zip",
+          "size": 39517,
+          "blob": "e151d2c1161f76b19b7546e4f4f52df097d365e1"
+        },
+        {
+          "name": "matminer_xgboost",
+          "path": "jarvis_leaderboard/contributions/matminer_xgboost/AI-SinglePropertyPrediction-optb88vdw_bandgap-dft_3d-test-mae.csv.zip",
+          "size": 49899,
+          "blob": "046815c6bafe8be89755f8c574e0505f392fdc6a"
+        },
+        {
+          "name": "kgcnn_schnet",
+          "path": "jarvis_leaderboard/contributions/kgcnn_schnet/AI-SinglePropertyPrediction-optb88vdw_bandgap-dft_3d-test-mae.csv.zip",
+          "size": 21730,
+          "blob": "dae8e9a922ad56c6a323defcc8c5ecfb5eae3554"
+        },
+        {
+          "name": "kgcnn_dimenetPP",
+          "path": "jarvis_leaderboard/contributions/kgcnn_dimenetPP/AI-SinglePropertyPrediction-optb88vdw_bandgap-dft_3d-test-mae.csv.zip",
+          "size": 37460,
+          "blob": "5ab65c49664c0997e7a8604e07b9598eaec3ef1e"
+        },
+        {
+          "name": "alignn_model",
+          "path": "jarvis_leaderboard/contributions/alignn_model/AI-SinglePropertyPrediction-optb88vdw_bandgap-dft_3d-test-mae.csv.zip",
+          "size": 46428,
+          "blob": "c1596890da9b8bedb90d7a1812b5c25319eecafd"
+        }
+      ]
+    }
+  ]
+}

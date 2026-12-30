@@ -25,6 +25,11 @@ CONTENTS = {
     "/": "index.html",
     "/style.css": "style.css",
     "/app.js": "app.js",
+    "/next.css": "next.css",
+    "/early.js": "early.js",
+    "/columns.js": "columns.js",
+    "/verify.js": "verify.js",
+    "/next.js": "next.js",
     "/policy.js": "policy.js",
     "/sky.js": "sky.js",
     "/partners.js": "partners.js",
@@ -44,7 +49,15 @@ def laboratory():
         "examples": examples(),
         "priorities": json.loads((WEIGHTS / "priorities.json").read_text()),
     }
-    for k in ("summary", "followup", "recovery", "allocation", "sky", "chronology", "four"):
+    for k in (
+        "summary",
+        "followup",
+        "recovery",
+        "allocation",
+        "sky",
+        "chronology",
+        "four",
+    ):
         if (DATA / (k + ".json")).is_file():
             data[k] = json.loads((DATA / (k + ".json")).read_text())
     return data
@@ -58,8 +71,15 @@ def html_file(embedded=None):
         return "data:" + mime + ";base64," + payload
 
     doc = (STATIC / "index.html").read_text()
-    css = (STATIC / "style.css").read_text().replace("/Geist.ttf", uri("Geist.ttf", "font/ttf"))
-    doc = doc.replace('<link rel="stylesheet" href="/style.css">', "<style>" + css + "</style>")
+    for name in ("style.css", "next.css"):
+        css = (
+            (STATIC / name)
+            .read_text()
+            .replace("Geist.ttf", uri("Geist.ttf", "font/ttf"))
+        )
+        doc = doc.replace(
+            f'<link rel="stylesheet" href="/{name}">', "<style>" + css + "</style>"
+        )
     doc = doc.replace("/mark.svg", uri("mark.svg", "image/svg+xml"))
     # Carry the full license with the embedded font, including in a detached reader.
     license_text = escape((STATIC / "OFL.txt").read_text())
@@ -72,13 +92,19 @@ def html_file(embedded=None):
         if embedded is None
         else "window.EDITION=" + canonical(embedded).replace("<", "\\u003c") + ";\n"
     )
-    doc = doc.replace('<script src="/policy.js" defer></script>', "")
-    doc = doc.replace('<script src="/sky.js" defer></script>', "")
-    doc = doc.replace('<script src="/partners.js" defer></script>', "")
-    code = chr(10).join(
-        (STATIC / k).read_text() for k in ("policy.js", "sky.js", "partners.js", "app.js")
+    scripts = (
+        "policy.js",
+        "sky.js",
+        "partners.js",
+        "early.js",
+        "columns.js",
+        "verify.js",
+        "next.js",
+        "app.js",
     )
-    doc = doc.replace('<script src="/app.js" defer></script>', "")
+    for name in scripts:
+        doc = doc.replace(f'<script src="/{name}" defer></script>', "")
+    code = chr(10).join((STATIC / name).read_text() for name in scripts)
     return doc.replace("</body>", "<script>" + init + code + "</script>\n</body>")
 
 
@@ -89,7 +115,9 @@ def watch_loop(watcher, stop):
         try:
             for receipt in watcher.scan():
                 print(
-                    canonical({"revision": receipt["revision"], "changes": receipt["changes"]}),
+                    canonical(
+                        {"revision": receipt["revision"], "changes": receipt["changes"]}
+                    ),
                     file=sys.stderr,
                     flush=True,
                 )
@@ -103,7 +131,8 @@ class Workspace:
     def __init__(self, path, folder=None, feeds=(), timings=None):
         path = Path(path)
         check(
-            path.name != "examples-v1.sqlite3", "Choose a separate name for your private notebook."
+            path.name != "examples-v1.sqlite3",
+            "Choose a separate name for your private notebook.",
         )
         self.book = Journal(path)
         self.demo = seed(Journal(path.parent / "examples-v1.sqlite3"))
@@ -112,7 +141,9 @@ class Workspace:
         self.thread = None
 
     def start(self):
-        self.thread = Thread(target=watch_loop, args=(self.reader, self.stop), daemon=True)
+        self.thread = Thread(
+            target=watch_loop, args=(self.reader, self.stop), daemon=True
+        )
         self.thread.start()
 
     def close(self):
@@ -129,6 +160,14 @@ class Workspace:
         endpoint = path.path
         if obj is not None:
             check(isinstance(obj, dict), "Expected a JSON object.")
+            if endpoint == "/api/screen-id":
+                from .partial import read_panel
+
+                check(
+                    set(obj) == {"table", "history"} and type(obj["history"]) is bool,
+                    "Supply a local panel and a digest mode.",
+                )
+                return read_panel(obj["table"]).identity(history=obj["history"])
             if endpoint == "/api/partners":
                 from .panels import fit, holdout, parse
 
@@ -171,8 +210,12 @@ class Workspace:
             check(type(expected) is int, "A current revision is required.")
             if endpoint == "/api/enable":
                 key = obj.get("key")
-                check(isinstance(key, str) and key in METHODS, "Select a built-in method.")
-                prior = next((e for e in book.all() if e["id"] == capability(key)["id"]), None)
+                check(
+                    isinstance(key, str) and key in METHODS, "Select a built-in method."
+                )
+                prior = next(
+                    (e for e in book.all() if e["id"] == capability(key)["id"]), None
+                )
                 check(
                     not prior,
                     "Method already registered. Inspect its source or reverse its withdrawal.",
@@ -200,6 +243,11 @@ class Workspace:
                     and len(obj["text"].encode()) <= MAX_FILE,
                     "Import a file of at most 8 MB.",
                 )
+                if obj["file"].lower().endswith((".screen.csv", ".readings.csv", ".later.csv")):
+                    from .screen_watch import record
+
+                    check(space == "private", "Save a screening table in My research.")
+                    return record(book, obj["file"], obj["text"], expected)
                 if obj["file"].lower().endswith(".partners.csv"):
                     from .panels import record
 
@@ -219,7 +267,8 @@ class Workspace:
                 if self.reader.folder and space == "private"
                 else None,
                 feeds=(
-                    list(self.reader.feeds) + (["Transit schedule"] if self.reader.timings else [])
+                    list(self.reader.feeds)
+                    + (["Transit schedule"] if self.reader.timings else [])
                 )
                 if space == "private"
                 else [],
@@ -230,10 +279,13 @@ class Workspace:
             if endpoint == "/api/status":
                 return health
             cut = dict(
-                through=int(args["through"]) if "through" in args else None, as_of=args.get("as_of")
+                through=int(args["through"]) if "through" in args else None,
+                as_of=args.get("as_of"),
             )
             if endpoint == "/api/since":
-                return book.since(int(args["revision"]), earlier=args.get("earlier"), **cut)
+                return book.since(
+                    int(args["revision"]), earlier=args.get("earlier"), **cut
+                )
             if endpoint == "/api/passages":
                 from .reading import passages
 
@@ -248,7 +300,9 @@ class Workspace:
                 return exercise(book.all(cut["through"]), cut["as_of"])
             if endpoint == "/api/state":
                 state = book.snapshot(**cut)
-                _, enabled = eligible([h["record"] for h in state["history"]], state["as_of"])
+                _, enabled = eligible(
+                    [h["record"] for h in state["history"]], state["as_of"]
+                )
                 registered = {h["record"]["id"] for h in state["history"]}
                 available = [
                     dict(

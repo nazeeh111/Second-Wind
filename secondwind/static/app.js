@@ -11,7 +11,32 @@
   const bridge = window.webkit?.messageHandlers?.secondwind;
   const content = el("view"),
     dialog = el("dialog");
+  let screenDesk;
+  function measurementWorkspace(initial) {
+    if (initial) {
+      screenDesk?.destroy();
+      screenDesk = null;
+    }
+    if (!screenDesk) {
+      const keep = canWrite() && state.space === "private";
+      screenDesk = WindDesk.create({
+        initial,
+        archive: keep ? async (name, text, test=null) => {
+          if (pending || state.space !== "private" || !canWrite())
+            throw Error("Return to My research to save this study.");
+          pending = true;
+          try {
+            await commit("import", { file: test || name + ".screen.csv", text });
+          } finally {
+            pending = false;
+          }
+        } : null,
+      });
+    }
+    return screenDesk.el;
+  }
   const icons = {
+    measure: "M3 6h18v12H3zM7 6v4m5-4v7m5-7v4",
     book: "M5 3h14a1 1 0 0 1 1 1v16H6a3 3 0 0 1-3-3V5a2 2 0 0 1 2-2Zm-2 14a3 3 0 0 1 3-3h14M8 3v11",
     weights: "M3 6h17M3 12h17M3 18h17M7 4v4m9 2v4M9 16v4",
     lab: "M9 3h6M10 3v6l-6 10a1.4 1.4 0 0 0 1.3 2h13.4a1.4 1.4 0 0 0 1.3-2L14 9V3M7.5 14H16",
@@ -256,6 +281,7 @@
     return button("record", content || esc(nameOf(record(id))), id, "link");
   }
   function alertLine(c) {
+    if(c.followup)return `<span>${esc(c.title)} · ${esc(c.followup)}</span>`;
     return `<span>${esc(c.title)} · ${esc(statuses[c.before])} → ${esc(statuses[c.after])}${c.leads.length ? ` · ${c.leads.length} new lead${c.leads.length === 1 ? "" : "s"}` : ""}</span>`;
   }
   function nav() {
@@ -309,7 +335,7 @@
     <option value="private" ${state.space === "private" ? "selected" : ""}>My research</option>
     <option value="examples" ${state.space === "examples" ? "selected" : ""}>Examples</option></select>`
     }
-    <nav aria-label="Research tools">${navButton("notebook", "Notebook", "book")}${navButton("pairs", "Combinations", "source")}${navButton("partners", "Estimates", "weights")}${navButton("priority", "Trial priorities", "file")}${navButton("lab", "Retry lab", "lab")}
+    <nav aria-label="Research tools">${navButton("notebook", "Notebook", "book")}${navButton("pairs", "Combinations", "source")}${navButton("partners", "Estimates", "weights")}${navButton("next", "Next measurement", "measure")}${navButton("priority", "Trial priorities", "file")}${navButton("lab", "Retry lab", "lab")}
     ${navButton("evidence", "Evidence", "library")}${navButton("activity", "Activity", "history")}</nav>
     ${pin ? `<div class="group">Projects</div><nav aria-label="Projects">${pin}</nav>` : ""}
     ${group.length > 8 ? button("nav", "All projects", "notebook", "nav") : ""}`;
@@ -351,7 +377,10 @@
       notebook: () => listing(true),
       evidence: () => listing(false),
     };
-    content.innerHTML = pages[state.page]();
+    if (state.page === "next") {
+      const view = measurementWorkspace();
+      if (view.parentElement !== content) content.replaceChildren(view);
+    } else content.innerHTML = pages[state.page]();
     document.body.dataset.ready = "true";
   }
   function empty(title, copy, action = "") {
@@ -1064,6 +1093,8 @@
     ${canWrite() && r.plans.length ? button("capture", "Record a test", "trial", "") : r.plans.length && r.essential.length ? `<p class="micro">${r.essential.length === 1 ? "One source is" : r.essential.length + " sources are"} required across all viable paths</p>` : ""}</section>`;
   }
   function finding(r) {
+    if (r.replications?.some(x=>x.current&&!x.passed))return "The original check passed. The frozen recipe missed a limit on other cases.";
+    if(r.replications?.some(x=>x.current&&x.passed))return "The same recipe passed a follow-up on other case IDs.";
     if (r.bounded) return "Search limit reached. Some combinations may be missing.";
     const p = r.plans[0] || r.partial;
     const pass = p?.trials?.find((x) => x.verdict === "pass");
@@ -1612,6 +1643,7 @@
       test =
         p?.trials?.find((t) => t.verdict === { passed: "pass", failed: "fail" }[r.status]) ||
         p?.trials?.at(-1);
+    const study = r.screen_id && record(r.screen_id)?.screen;
     const packet =
       i.id === "packet" &&
       state.space === "examples" &&
@@ -1624,7 +1656,15 @@
     const changes = state.preview?.changes.find((c) => c.id === i.id);
     const objectives = i.accept || [];
     const uniqueIssues = r.issues.filter((a) => a.id && !(p?.ids || []).includes(a.id));
-    const report = packet
+    const report = study
+      ? `<h2>Latest measurement check</h2><p class="lead">${esc(record(r.screen_id).text)}</p>
+         <p class="muted">${esc(i.observation)}</p>
+         ${canWrite() ? `<div class="actions">${button("continueStudy", "Open measurements " + icon("arrow"), r.screen_id, "main")}</div>` : ""}
+         <p class="micro">The saved proof refers to this table. Validate any blend on fresh cases.</p>
+         ${r.replications?.length?`<div class="divider"><h2>Checks on different cases</h2>
+             ${r.replications.map(x=>`<p>${linkRecord(x.id,x.current?"Current recipe":"Earlier recipe")} · ${esc(record(x.id)?.text)}</p>`).join("")}</div>`:""}
+         ${r.followup_filename?`<details><summary>Watch for a follow-up</summary><p>Place a complete table of new cases in the private inbox with this name. It identifies this exact recipe.</p><code>${esc(r.followup_filename)}</code></details>`:""}`
+      : packet
       ? signalChart(measured, packet.words, packet.site + " · Temperature")
       : `<div class="spread"><h2>${r.status === "noted" ? "Original observation" : "Requirements"}</h2><span class="micro">${r.plan_count ? r.plan_count + " viable or tested " + (r.plan_count === 1 ? "path" : "paths") : ""}</span></div>
      ${p ? tableProof(p.proof, p.gaps) : `<p class="lead">${esc(i.observation)}</p>`}
@@ -2756,6 +2796,11 @@
       navigate(a === "case" ? "case" : id, a === "case" ? id : null);
       return;
     }
+    if (a === "continueStudy" && canWrite() && record(id)?.screen) {
+      const owner = state.book.ideas.find(r=>r.screen_id===id);
+      measurementWorkspace({...record(id).screen, laterFile: owner?.followup_filename});
+      return navigate("next");
+    }
     if (a === "estimates") return estimatesForm();
     if (a === "partnerStage") {
       partnerStage = Number(id);
@@ -3009,7 +3054,7 @@
         "Import records",
         "importForm",
         `<p>Import a project, notebook export or literature feed. Use a different ID for corrected records.</p><label>File
-    <input type="file" name="file" required accept=".json,.jsonl,.ndjson,.xml,.atom,.rss,.md,.txt,.csv,.ris,.pdf"></label><p class="micro">Up to 8 MB. Each file is saved in one transaction. A text PDF becomes unreviewed page references. Check the original before using its numbers.</p>`,
+    <input type="file" name="file" required accept=".json,.jsonl,.ndjson,.xml,.atom,.rss,.md,.txt,.csv,.ris,.pdf"></label><p class="micro">Up to 8 MB. Each file is saved in one transaction. Screening tables and follow-ups stay in the private notebook and are included in backups. A text PDF becomes unreviewed page references. Check the original before using its numbers.</p>`,
         "Import",
       );
       return;
@@ -3134,6 +3179,8 @@
       guarded(async () => {
         ownQueue = null;
         ownEstimates = null;
+        screenDesk?.destroy();
+        screenDesk = null;
         state.space = f.value;
         state.latest = null;
         state.through = null;

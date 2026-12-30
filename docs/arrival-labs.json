@@ -1,0 +1,84 @@
+{
+  "repository": "usnistgov/jarvis_leaderboard",
+  "commit": "57afc55f94c8a6f4562f73a3173968cd4b2f83b1",
+  "property": "co2_RM_8852",
+  "truth": {
+    "path": "jarvis_leaderboard/benchmarks/EXP/Spectra/nist_isodb_co2_RM_8852.json.zip",
+    "size": 747,
+    "blob": "a5d751d97c8ea50842fe46ceb0af0ca6b3474369"
+  },
+  "models": [
+    {
+      "name": "Lab01",
+      "path": "jarvis_leaderboard/contributions/10.1007s10450-018-9958-x.Lab01/EXP-Spectra-co2_RM_8852-nist_isodb-test-multimae.csv.zip",
+      "size": 913,
+      "blob": "e44147b24a1a2254213e0162b440ea681f08dd70"
+    },
+    {
+      "name": "Lab02",
+      "path": "jarvis_leaderboard/contributions/10.1007s10450-018-9958-x.Lab02/EXP-Spectra-co2_RM_8852-nist_isodb-test-multimae.csv.zip",
+      "size": 1298,
+      "blob": "c114114517c2048ee6c0158be212631c1b929e72"
+    },
+    {
+      "name": "Lab03",
+      "path": "jarvis_leaderboard/contributions/10.1007s10450-018-9958-x.Lab03/EXP-Spectra-co2_RM_8852-nist_isodb-test-multimae.csv.zip",
+      "size": 1169,
+      "blob": "5991ba4d8c11430be2a2ceea11c72375bc67b619"
+    },
+    {
+      "name": "Lab04",
+      "path": "jarvis_leaderboard/contributions/10.1007s10450-018-9958-x.Lab04/EXP-Spectra-co2_RM_8852-nist_isodb-test-multimae.csv.zip",
+      "size": 933,
+      "blob": "22a6b72b8a88bff0e3ae893b95e7b2c9cbe7bce3"
+    },
+    {
+      "name": "Lab05",
+      "path": "jarvis_leaderboard/contributions/10.1007s10450-018-9958-x.Lab05/EXP-Spectra-co2_RM_8852-nist_isodb-test-multimae.csv.zip",
+      "size": 1167,
+      "blob": "0a40b24ee9496fafe9108448895c4f5ad5235383"
+    },
+    {
+      "name": "Lab06",
+      "path": "jarvis_leaderboard/contributions/10.1007s10450-018-9958-x.Lab06/EXP-Spectra-co2_RM_8852-nist_isodb-test-multimae.csv.zip",
+      "size": 1349,
+      "blob": "007aed2206bc91bc0fcfc9d31d1bffa452b2f1cd"
+    },
+    {
+      "name": "Lab07",
+      "path": "jarvis_leaderboard/contributions/10.1007s10450-018-9958-x.Lab07/EXP-Spectra-co2_RM_8852-nist_isodb-test-multimae.csv.zip",
+      "size": 1042,
+      "blob": "acc6cb8df84b2f55a199d22739fdcf3b4be775db"
+    },
+    {
+      "name": "Lab08",
+      "path": "jarvis_leaderboard/contributions/10.1007s10450-018-9958-x.Lab08/EXP-Spectra-co2_RM_8852-nist_isodb-test-multimae.csv.zip",
+      "size": 1275,
+      "blob": "f11f4655e92d9268b56da438c17bbf982663bd05"
+    },
+    {
+      "name": "Lab09",
+      "path": "jarvis_leaderboard/contributions/10.1007s10450-018-9958-x.Lab09/EXP-Spectra-co2_RM_8852-nist_isodb-test-multimae.csv.zip",
+      "size": 1267,
+      "blob": "02714beb32c94ad2e1ef81dcb32c7b4717409e95"
+    },
+    {
+      "name": "Lab10",
+      "path": "jarvis_leaderboard/contributions/10.1007s10450-018-9958-x.Lab10/EXP-Spectra-co2_RM_8852-nist_isodb-test-multimae.csv.zip",
+      "size": 453,
+      "blob": "7ef7fe9ceec101263366ffc3b00f7df84536b708"
+    },
+    {
+      "name": "Lab11",
+      "path": "jarvis_leaderboard/contributions/10.1007s10450-018-9958-x.Lab11/EXP-Spectra-co2_RM_8852-nist_isodb-test-multimae.csv.zip",
+      "size": 917,
+      "blob": "e8f133a7f2a90e1bac2ad36b325204fb203fa33a"
+    },
+    {
+      "name": "Lab13",
+      "path": "jarvis_leaderboard/contributions/10.1007s10450-018-9958-x.Lab13/EXP-Spectra-co2_RM_8852-nist_isodb-test-multimae.csv.zip",
+      "size": 800,
+      "blob": "0e2f76ef58019d25d8612a9c870ebfd81c89edd8"
+    }
+  ]
+}

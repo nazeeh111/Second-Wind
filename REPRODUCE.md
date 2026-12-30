@@ -13,6 +13,70 @@ python3 -B -m secondwind prioritize .work/simulation.jsonl --objective interacti
 
 The generated reader is `Second Wind.html`. The simulation uses a seeded random walk, a missing marker and a coarse integer scale. It tests a genuine encode and decode but carries no data from a sensor. Use `node tests/interface.cjs` after building the reader to exercise both the offline JavaScript and a local Python child process. Supply Node.js 24 and jsdom 29 on the module path. Tests of PDF intake require Swift with PDFKit on macOS or `pypdf`. `python3 -B -m tests.loopback -v` additionally tests a temporary loopback port if permitted.
 
+## Prove which measurements matter
+
+Run these checks from a clean copy. The first commands are offline. The examples are authored illustrations. Node 24 is sufficient for the numerical and isolated worker checks. The interface tests use jsdom 29 on the module path.
+
+```sh
+python3 -B -m secondwind screen examples/calibration.csv
+python3 -B -m secondwind screen examples/calibration.csv --pair A7 B2
+python3 -B -m secondwind screen examples/calibration.csv --design
+python3 -B -m unittest tests.test_early tests.test_regions tests.test_design tests.test_followthrough tests.test_replication tests.test_screen_http tests.test_screen_workflow tests.test_replay_sources
+node tests/screen.cjs
+node tests/regions.cjs
+node tests/design.cjs
+node tests/check_receipts.cjs
+node tests/worker.cjs
+node tests/screen_ui.cjs
+python3 -B -m lab.decision_chart
+```
+
+### One verifiable archived case
+
+```sh
+python3 -B -m lab.relive --download
+node tests/relive.cjs
+base=.work/arrival/replay-2
+python3 -B -m secondwind screen "$base/study.screen.csv" --verify "$base/cost.proof.json"
+python3 -B -m secondwind screen "$base/study.screen.csv" --verify "$base/study.proof.json"
+python3 -B -m secondwind screen "$base/study.screen.csv" --answers "$base/study.readings.csv"
+python3 -B -m secondwind screen "$base/after.screen.csv" --verify "$base/after.proof.json" --later "$base/other.screen.csv"
+```
+
+Open the generated `Open replay.html` in this folder. The first two verifications need only the partially known table. They do not read the returned values. A request with two blank spaces goes in `request.csv`. The next check uses the archived reply for this exact panel. The final check holds its weights fixed. The recipe misses the lower group in the follow-up. The replay refuses to overwrite different files. Choose a fresh directory with `--out` after modifying the reader. The generated files carry actual source predictions. Do not publish that directory.
+
+### Full measurement studies
+
+Every source belongs to the pinned [JARVIS leaderboard revision](https://github.com/usnistgov/jarvis_leaderboard/tree/57afc55f94c8a6f4562f73a3173968cd4b2f83b1). Only `--download` contacts the source. Supply `--folder PATH` instead on the Python input and reconstruction steps for a prefilled local archive. Name each ZIP by its full Git blob identifier followed by `.zip`, as in the [first](docs/arrival-sources.json), [curve](docs/arrival-labs.json) and [follow-up](docs/transfer-sources.json) manifests. Check the identity and uncompressed size before reading. No upstream code is executed. The default cache is `.work/arrival/sources`.
+
+Run these steps in order. They regenerate results in place. Keep the ignored unrounded inputs, requests and intermediate traces local. Use `python3 -B -m lab.precision` on a clean checkout with the pinned sources to repeat the original-decimal check without recreating all the traces.
+
+```sh
+python3 -B -m lab.early_study --download
+python3 -B -m lab.transfer_screen --download
+python3 -B -m lab.arrival_audit
+python3 -B -m lab.arrival_audit --transfer
+node tests/screen.cjs --study
+node tests/screen.cjs --transfer
+python3 -B -m lab.arrival_audit --verify-browser
+python3 -B -m lab.arrival_audit --verify-browser --transfer
+python3 -B -m lab.region_study
+node tests/regions.cjs --study
+python3 -B -m lab.region_study --verify-browser
+python3 -B -m lab.design_study
+node tests/design.cjs --study
+python3 -B -m lab.design_study --verify-browser
+node tests/check_receipts.cjs --study
+python3 -B -m lab.precision
+for n in 1 2 3 4 5 6 7 8
+do
+  python3 -B -m lab.relive --case "$n"
+done
+node tests/relive.cjs --all
+```
+
+The study files store aggregates and identities of the private transcripts. The browser arithmetic is checked on 228 and 1,024 reconstructed starting tables across the two information regimes. The follow-up checks cover 136 paired maps and 802 decisions about pricing singles and pairs, totaling 2,190 certificates. The plans are local records with no independent time seal. [Results, sources and limitations](docs/measurement-results.md) · [How to read a certificate](docs/decision-map.md)
+
 ## Recheck the combinations of estimates
 
 The [quick check](docs/four.md) uses archived forecasts from [Lago et al.](https://doi.org/10.1016/j.apenergy.2021.116983). Use a writable source checkout. The default demo runs offline. The download flags request only the pinned public inputs and send no notebook information. Keep the raw CSVs and derived proof transcripts under the ignored `.work/` directory.

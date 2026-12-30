@@ -25,7 +25,11 @@ def active_at(events, as_of=None, *, include_withdrawals=False):
     # one earlier lead, so this relation cannot form chains or cycles.
     leads = {e["id"] for e in active if e.get("grade") == "lead"}
     leads.difference_update(e["target"] for e in active if e["type"] == "challenge")
-    return [e for e in reversed(active) if "from_lead" not in e or e["from_lead"] in leads]
+    parents = {e["id"] for e in active if "screen" in e}
+    parents.difference_update(e["target"] for e in active if e["type"] == "challenge")
+    return [e for e in reversed(active)
+            if ("from_lead" not in e or e["from_lead"] in leads)
+            and ("replication" not in e or e["replication"]["parent"] in parents)]
 
 
 @dataclass(frozen=True)

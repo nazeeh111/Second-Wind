@@ -38,7 +38,20 @@ def inspect(events, as_of=None):
     for item in live:
         if item["type"] == "idea":
             answer = Search(index, item).run()
-            if "photometry" in item:
+            if item["id"].startswith("next.") and item.get("source", "").startswith(
+                "Local panel · "
+            ):
+                from .screen_watch import latest
+                from .replication import filename,reviews
+
+                answer["screen_id"] = latest(index, item)
+                answer["replications"]=reviews(index,item["id"],answer["screen_id"])
+                if answer["screen_id"]:
+                    src=index.by_id[answer["screen_id"]]["screen"]
+                    if src["proof"]["state"] in ("already","reopened"):
+                        answer["followup_filename"]=filename(src)
+                answer["questions"] = []
+            elif "photometry" in item:
                 from .transits import timing_checks, timing_outcomes
 
                 answer["timing_checks"] = timing_checks(answer, index)
@@ -82,7 +95,9 @@ def changes(before, after):
         def leaders(r):
             hits = [k["id"] for k in r.get("leads", [])[:3] if k["score"] >= 0.18]
             hits.extend(
-                k["id"] for kind in ("analogies", "experience", "mentions") for k in r.get(kind, [])
+                k["id"]
+                for kind in ("analogies", "experience", "mentions")
+                for k in r.get(kind, [])
             )
             if r.get("origin_state") == "active":
                 hits.append(r["idea"]["origin"])
@@ -107,6 +122,8 @@ def changes(before, after):
             or lost_leads
             or old.get("plan_count") != new.get("plan_count")
             or old.get("bounded") != new.get("bounded")
+            or old.get("screen_id") != new.get("screen_id")
+            or old.get("replications") != new.get("replications")
         ):
             alerts.append(
                 dict(
@@ -120,6 +137,10 @@ def changes(before, after):
                     lost=removed,
                     leads=found,
                     retired=lost_leads,
+                    **({"followup": ("Later check withdrawn" if len(new.get("replications",[]))<len(old.get("replications",[]))
+                                     else "Later check passed" if new["replications"][-1]["passed"]
+                                     else "Later check missed a limit")}
+                       if [r["id"] for r in old.get("replications",[])] != [r["id"] for r in new.get("replications",[])] else {}),
                 )
             )
     return alerts
@@ -131,7 +152,9 @@ class Journal:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         with self.transaction(True) as db:
             version = db.execute("PRAGMA user_version").fetchone()[0]
-            tables = {x[0] for x in db.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+            tables = {
+                x[0] for x in db.execute("SELECT name FROM sqlite_master WHERE type='table'")
+            }
             if not version and not tables:
                 db.execute(
                     "CREATE TABLE events(seq INTEGER PRIMARY KEY, id TEXT UNIQUE NOT NULL, "
@@ -205,7 +228,9 @@ class Journal:
                         and canonical(old) == canonical({**e, "date": old["date"]})
                     ):
                         continue
-                    raise Conflict(f"Record {key} already has different content. Append a new ID.")
+                    raise Conflict(
+                        f"Record {key} already has different content. Append a new ID."
+                    )
                 relate(e, existing)
                 if e["type"] == "trial":
                     scene = active_at(list(existing.values()), e["date"])
@@ -298,7 +323,9 @@ class Journal:
         with self.transaction() as db:
             rows = self.records(db, through)
         n = rows[-1][0] if rows else 0
-        check(type(revision) is int and 0 <= revision <= n, "Choose a valid earlier record number.")
+        check(
+            type(revision) is int and 0 <= revision <= n, "Choose a valid earlier record number."
+        )
         before = [e for j, e, _ in rows if j <= revision]
         after = [e for _, e, _ in rows]
         return changes(inspect(before, before_date), inspect(after, cutoff)) + changes_in_cases(

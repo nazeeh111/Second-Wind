@@ -67,4 +67,7 @@ selected-packets.json
 
 # Private calibration panels and mathematical receipts
 *.partners.csv
+*.screen.csv
+*.readings.csv
+*.later.csv
 *.proof.json
